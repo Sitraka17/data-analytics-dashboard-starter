@@ -1,0 +1,1021 @@
+week,category,supplier,store,units_ordered,units_received,units_sold,unit_cost_eur,unit_price_eur,purchase_cost_eur,revenue_eur,lead_time_days,on_time,stockout_days
+2025-12-29,Kitchenware,Supplier A - Portugal,Paris,104,104,99,14,34,1456,3366,20,1,0
+2025-12-29,Kitchenware,Supplier A - Portugal,Lille,51,51,48,14,34,714,1632,19,1,0
+2025-12-29,Kitchenware,Supplier A - Portugal,Marseille,84,84,80,14,34,1176,2720,20,1,0
+2025-12-29,Kitchenware,Supplier A - Portugal,Milan,62,62,59,14,34,868,2006,24,1,0
+2025-12-29,Bedding,Supplier B - Turkey,Paris,170,170,162,22,53,3740,8586,29,1,0
+2025-12-29,Bedding,Supplier B - Turkey,Lille,87,87,83,22,53,1914,4399,27,1,0
+2025-12-29,Bedding,Supplier B - Turkey,Marseille,98,98,93,22,53,2156,4929,28,1,0
+2025-12-29,Bedding,Supplier B - Turkey,Milan,104,104,99,22,53,2288,5247,30,1,0
+2025-12-29,Small appliances,Supplier C - China,Paris,94,68,81,38,91,3572,7371,48,0,3
+2025-12-29,Small appliances,Supplier C - China,Lille,55,55,52,38,91,2090,4732,46,1,0
+2025-12-29,Small appliances,Supplier C - China,Marseille,58,58,55,38,91,2204,5005,48,1,0
+2025-12-29,Small appliances,Supplier C - China,Milan,70,70,66,38,91,2660,6006,48,1,0
+2025-12-29,Garden,Supplier D - Poland,Paris,34,34,32,17,41,578,1312,12,1,0
+2025-12-29,Garden,Supplier D - Poland,Lille,18,18,17,17,41,306,697,16,1,0
+2025-12-29,Garden,Supplier D - Poland,Marseille,18,18,17,17,41,306,697,16,1,0
+2025-12-29,Garden,Supplier D - Poland,Milan,24,24,23,17,41,408,943,14,1,0
+2025-12-29,Storage boxes,Supplier E - France,Paris,186,186,177,6,14,1116,2478,8,1,0
+2025-12-29,Storage boxes,Supplier E - France,Lille,92,92,88,6,14,552,1232,9,1,0
+2025-12-29,Storage boxes,Supplier E - France,Marseille,97,97,92,6,14,582,1288,10,1,0
+2025-12-29,Storage boxes,Supplier E - France,Milan,122,69,86,6,14,732,1204,11,0,5
+2026-01-05,Kitchenware,Supplier A - Portugal,Paris,90,90,85,14,34,1260,2890,22,1,0
+2026-01-05,Kitchenware,Supplier A - Portugal,Lille,49,49,46,14,34,686,1564,23,1,0
+2026-01-05,Kitchenware,Supplier A - Portugal,Marseille,60,60,57,14,34,840,1938,22,1,0
+2026-01-05,Kitchenware,Supplier A - Portugal,Milan,68,68,65,14,34,952,2210,24,1,0
+2026-01-05,Bedding,Supplier B - Turkey,Paris,155,155,148,22,53,3410,7844,29,1,0
+2026-01-05,Bedding,Supplier B - Turkey,Lille,90,90,86,22,53,1980,4558,29,1,0
+2026-01-05,Bedding,Supplier B - Turkey,Marseille,105,105,100,22,53,2310,5300,26,1,0
+2026-01-05,Bedding,Supplier B - Turkey,Milan,115,115,110,22,53,2530,5830,27,1,0
+2026-01-05,Small appliances,Supplier C - China,Paris,105,105,100,38,91,3990,9100,46,1,0
+2026-01-05,Small appliances,Supplier C - China,Lille,54,54,52,38,91,2052,4732,43,1,0
+2026-01-05,Small appliances,Supplier C - China,Marseille,64,64,61,38,91,2432,5551,43,1,0
+2026-01-05,Small appliances,Supplier C - China,Milan,75,54,65,38,91,2850,5915,48,0,3
+2026-01-05,Garden,Supplier D - Poland,Paris,31,31,30,17,41,527,1230,16,1,0
+2026-01-05,Garden,Supplier D - Poland,Lille,12,12,12,17,41,204,492,16,1,0
+2026-01-05,Garden,Supplier D - Poland,Marseille,16,16,15,17,41,272,615,12,1,0
+2026-01-05,Garden,Supplier D - Poland,Milan,21,21,20,17,41,357,820,15,1,0
+2026-01-05,Storage boxes,Supplier E - France,Paris,155,88,110,6,14,930,1540,12,0,5
+2026-01-05,Storage boxes,Supplier E - France,Lille,96,96,91,6,14,576,1274,5,1,0
+2026-01-05,Storage boxes,Supplier E - France,Marseille,108,108,103,6,14,648,1442,5,1,0
+2026-01-05,Storage boxes,Supplier E - France,Milan,111,111,106,6,14,666,1484,10,1,0
+2026-01-12,Kitchenware,Supplier A - Portugal,Paris,96,96,92,14,34,1344,3128,24,1,0
+2026-01-12,Kitchenware,Supplier A - Portugal,Lille,57,57,54,14,34,798,1836,22,1,0
+2026-01-12,Kitchenware,Supplier A - Portugal,Marseille,50,50,47,14,34,700,1598,22,1,0
+2026-01-12,Kitchenware,Supplier A - Portugal,Milan,68,68,65,14,34,952,2210,24,1,0
+2026-01-12,Bedding,Supplier B - Turkey,Paris,157,157,150,22,53,3454,7950,26,1,0
+2026-01-12,Bedding,Supplier B - Turkey,Lille,104,104,99,22,53,2288,5247,28,1,0
+2026-01-12,Bedding,Supplier B - Turkey,Marseille,97,97,93,22,53,2134,4929,28,1,0
+2026-01-12,Bedding,Supplier B - Turkey,Milan,119,119,113,22,53,2618,5989,31,1,0
+2026-01-12,Small appliances,Supplier C - China,Paris,101,101,96,38,91,3838,8736,47,1,0
+2026-01-12,Small appliances,Supplier C - China,Lille,46,46,44,38,91,1748,4004,47,1,0
+2026-01-12,Small appliances,Supplier C - China,Marseille,64,64,61,38,91,2432,5551,48,1,0
+2026-01-12,Small appliances,Supplier C - China,Milan,65,65,62,38,91,2470,5642,48,1,0
+2026-01-12,Garden,Supplier D - Poland,Paris,32,32,31,17,41,544,1271,12,1,0
+2026-01-12,Garden,Supplier D - Poland,Lille,16,16,15,17,41,272,615,14,1,0
+2026-01-12,Garden,Supplier D - Poland,Marseille,18,18,17,17,41,306,697,16,1,0
+2026-01-12,Garden,Supplier D - Poland,Milan,20,20,19,17,41,340,779,16,1,0
+2026-01-12,Storage boxes,Supplier E - France,Paris,161,161,153,6,14,966,2142,10,1,0
+2026-01-12,Storage boxes,Supplier E - France,Lille,87,87,83,6,14,522,1162,5,1,0
+2026-01-12,Storage boxes,Supplier E - France,Marseille,98,98,93,6,14,588,1302,6,1,0
+2026-01-12,Storage boxes,Supplier E - France,Milan,102,75,90,6,14,612,1260,14,0,3
+2026-01-19,Kitchenware,Supplier A - Portugal,Paris,115,115,110,14,34,1610,3740,24,1,0
+2026-01-19,Kitchenware,Supplier A - Portugal,Lille,66,66,63,14,34,924,2142,21,1,0
+2026-01-19,Kitchenware,Supplier A - Portugal,Marseille,65,65,62,14,34,910,2108,19,1,0
+2026-01-19,Kitchenware,Supplier A - Portugal,Milan,76,76,73,14,34,1064,2482,20,1,0
+2026-01-19,Bedding,Supplier B - Turkey,Paris,130,130,124,22,53,2860,6572,26,1,0
+2026-01-19,Bedding,Supplier B - Turkey,Lille,61,34,43,22,53,1342,2279,30,0,5
+2026-01-19,Bedding,Supplier B - Turkey,Marseille,79,79,75,22,53,1738,3975,30,1,0
+2026-01-19,Bedding,Supplier B - Turkey,Milan,73,73,69,22,53,1606,3657,31,1,0
+2026-01-19,Small appliances,Supplier C - China,Paris,138,110,130,38,91,5244,11830,50,0,2
+2026-01-19,Small appliances,Supplier C - China,Lille,82,82,78,38,91,3116,7098,48,1,0
+2026-01-19,Small appliances,Supplier C - China,Marseille,75,75,71,38,91,2850,6461,46,1,0
+2026-01-19,Small appliances,Supplier C - China,Milan,83,83,79,38,91,3154,7189,47,1,0
+2026-01-19,Garden,Supplier D - Poland,Paris,36,36,34,17,41,612,1394,13,1,0
+2026-01-19,Garden,Supplier D - Poland,Lille,23,23,22,17,41,391,902,15,1,0
+2026-01-19,Garden,Supplier D - Poland,Marseille,20,20,19,17,41,340,779,16,1,0
+2026-01-19,Garden,Supplier D - Poland,Milan,29,29,28,17,41,493,1148,15,1,0
+2026-01-19,Storage boxes,Supplier E - France,Paris,130,130,124,6,14,780,1736,10,1,0
+2026-01-19,Storage boxes,Supplier E - France,Lille,79,79,75,6,14,474,1050,10,1,0
+2026-01-19,Storage boxes,Supplier E - France,Marseille,83,83,79,6,14,498,1106,9,1,0
+2026-01-19,Storage boxes,Supplier E - France,Milan,86,86,82,6,14,516,1148,10,1,0
+2026-01-26,Kitchenware,Supplier A - Portugal,Paris,120,120,115,14,34,1680,3910,20,1,0
+2026-01-26,Kitchenware,Supplier A - Portugal,Lille,73,73,70,14,34,1022,2380,20,1,0
+2026-01-26,Kitchenware,Supplier A - Portugal,Marseille,67,67,64,14,34,938,2176,21,1,0
+2026-01-26,Kitchenware,Supplier A - Portugal,Milan,87,87,82,14,34,1218,2788,24,1,0
+2026-01-26,Bedding,Supplier B - Turkey,Paris,107,107,102,22,53,2354,5406,28,1,0
+2026-01-26,Bedding,Supplier B - Turkey,Lille,71,71,67,22,53,1562,3551,26,1,0
+2026-01-26,Bedding,Supplier B - Turkey,Marseille,69,69,65,22,53,1518,3445,30,1,0
+2026-01-26,Bedding,Supplier B - Turkey,Milan,84,84,80,22,53,1848,4240,31,1,0
+2026-01-26,Small appliances,Supplier C - China,Paris,129,129,122,38,91,4902,11102,46,1,0
+2026-01-26,Small appliances,Supplier C - China,Lille,66,66,63,38,91,2508,5733,47,1,0
+2026-01-26,Small appliances,Supplier C - China,Marseille,68,68,65,38,91,2584,5915,44,1,0
+2026-01-26,Small appliances,Supplier C - China,Milan,89,89,85,38,91,3382,7735,47,1,0
+2026-01-26,Garden,Supplier D - Poland,Paris,38,38,36,17,41,646,1476,16,1,0
+2026-01-26,Garden,Supplier D - Poland,Lille,20,20,19,17,41,340,779,14,1,0
+2026-01-26,Garden,Supplier D - Poland,Marseille,25,25,24,17,41,425,984,12,1,0
+2026-01-26,Garden,Supplier D - Poland,Milan,24,24,22,17,41,408,902,15,1,0
+2026-01-26,Storage boxes,Supplier E - France,Paris,144,144,137,6,14,864,1918,9,1,0
+2026-01-26,Storage boxes,Supplier E - France,Lille,67,67,64,6,14,402,896,5,1,0
+2026-01-26,Storage boxes,Supplier E - France,Marseille,81,81,77,6,14,486,1078,6,1,0
+2026-01-26,Storage boxes,Supplier E - France,Milan,96,96,91,6,14,576,1274,8,1,0
+2026-02-02,Kitchenware,Supplier A - Portugal,Paris,109,109,104,14,34,1526,3536,24,1,0
+2026-02-02,Kitchenware,Supplier A - Portugal,Lille,83,83,79,14,34,1162,2686,20,1,0
+2026-02-02,Kitchenware,Supplier A - Portugal,Marseille,74,74,71,14,34,1036,2414,23,1,0
+2026-02-02,Kitchenware,Supplier A - Portugal,Milan,89,89,85,14,34,1246,2890,24,1,0
+2026-02-02,Bedding,Supplier B - Turkey,Paris,132,132,125,22,53,2904,6625,26,1,0
+2026-02-02,Bedding,Supplier B - Turkey,Lille,79,79,75,22,53,1738,3975,29,1,0
+2026-02-02,Bedding,Supplier B - Turkey,Marseille,92,62,75,22,53,2024,3975,31,0,4
+2026-02-02,Bedding,Supplier B - Turkey,Milan,88,88,84,22,53,1936,4452,28,1,0
+2026-02-02,Small appliances,Supplier C - China,Paris,133,133,127,38,91,5054,11557,45,1,0
+2026-02-02,Small appliances,Supplier C - China,Lille,71,71,68,38,91,2698,6188,47,1,0
+2026-02-02,Small appliances,Supplier C - China,Marseille,72,72,69,38,91,2736,6279,47,1,0
+2026-02-02,Small appliances,Supplier C - China,Milan,76,76,72,38,91,2888,6552,48,1,0
+2026-02-02,Garden,Supplier D - Poland,Paris,41,41,39,17,41,697,1599,14,1,0
+2026-02-02,Garden,Supplier D - Poland,Lille,18,12,15,17,41,306,615,21,0,4
+2026-02-02,Garden,Supplier D - Poland,Marseille,21,21,20,17,41,357,820,15,1,0
+2026-02-02,Garden,Supplier D - Poland,Milan,26,26,25,17,41,442,1025,15,1,0
+2026-02-02,Storage boxes,Supplier E - France,Paris,137,137,130,6,14,822,1820,10,1,0
+2026-02-02,Storage boxes,Supplier E - France,Lille,75,75,71,6,14,450,994,8,1,0
+2026-02-02,Storage boxes,Supplier E - France,Marseille,79,79,76,6,14,474,1064,10,1,0
+2026-02-02,Storage boxes,Supplier E - France,Milan,91,91,87,6,14,546,1218,7,1,0
+2026-02-09,Kitchenware,Supplier A - Portugal,Paris,115,115,110,14,34,1610,3740,21,1,0
+2026-02-09,Kitchenware,Supplier A - Portugal,Lille,69,69,66,14,34,966,2244,22,1,0
+2026-02-09,Kitchenware,Supplier A - Portugal,Marseille,69,42,52,14,34,966,1768,26,0,5
+2026-02-09,Kitchenware,Supplier A - Portugal,Milan,106,106,101,14,34,1484,3434,23,1,0
+2026-02-09,Bedding,Supplier B - Turkey,Paris,151,151,144,22,53,3322,7632,27,1,0
+2026-02-09,Bedding,Supplier B - Turkey,Lille,71,71,68,22,53,1562,3604,31,1,0
+2026-02-09,Bedding,Supplier B - Turkey,Marseille,77,77,73,22,53,1694,3869,27,1,0
+2026-02-09,Bedding,Supplier B - Turkey,Milan,98,98,94,22,53,2156,4982,27,1,0
+2026-02-09,Small appliances,Supplier C - China,Paris,144,144,137,38,91,5472,12467,46,1,0
+2026-02-09,Small appliances,Supplier C - China,Lille,69,69,65,38,91,2622,5915,46,1,0
+2026-02-09,Small appliances,Supplier C - China,Marseille,61,61,58,38,91,2318,5278,44,1,0
+2026-02-09,Small appliances,Supplier C - China,Milan,101,80,94,38,91,3838,8554,46,0,2
+2026-02-09,Garden,Supplier D - Poland,Paris,42,42,40,17,41,714,1640,16,1,0
+2026-02-09,Garden,Supplier D - Poland,Lille,20,20,19,17,41,340,779,12,1,0
+2026-02-09,Garden,Supplier D - Poland,Marseille,18,18,17,17,41,306,697,16,1,0
+2026-02-09,Garden,Supplier D - Poland,Milan,29,19,23,17,41,493,943,20,0,4
+2026-02-09,Storage boxes,Supplier E - France,Paris,130,130,124,6,14,780,1736,6,1,0
+2026-02-09,Storage boxes,Supplier E - France,Lille,67,67,64,6,14,402,896,7,1,0
+2026-02-09,Storage boxes,Supplier E - France,Marseille,79,79,75,6,14,474,1050,10,1,0
+2026-02-09,Storage boxes,Supplier E - France,Milan,86,86,82,6,14,516,1148,9,1,0
+2026-02-16,Kitchenware,Supplier A - Portugal,Paris,131,131,125,14,34,1834,4250,20,1,0
+2026-02-16,Kitchenware,Supplier A - Portugal,Lille,74,74,70,14,34,1036,2380,24,1,0
+2026-02-16,Kitchenware,Supplier A - Portugal,Marseille,70,70,67,14,34,980,2278,22,1,0
+2026-02-16,Kitchenware,Supplier A - Portugal,Milan,79,79,75,14,34,1106,2550,20,1,0
+2026-02-16,Bedding,Supplier B - Turkey,Paris,115,115,110,22,53,2530,5830,26,1,0
+2026-02-16,Bedding,Supplier B - Turkey,Lille,58,58,56,22,53,1276,2968,31,1,0
+2026-02-16,Bedding,Supplier B - Turkey,Marseille,65,65,62,22,53,1430,3286,27,1,0
+2026-02-16,Bedding,Supplier B - Turkey,Milan,99,99,94,22,53,2178,4982,28,1,0
+2026-02-16,Small appliances,Supplier C - China,Paris,140,140,134,38,91,5320,12194,44,1,0
+2026-02-16,Small appliances,Supplier C - China,Lille,56,56,53,38,91,2128,4823,46,1,0
+2026-02-16,Small appliances,Supplier C - China,Marseille,65,65,62,38,91,2470,5642,43,1,0
+2026-02-16,Small appliances,Supplier C - China,Milan,85,85,81,38,91,3230,7371,43,1,0
+2026-02-16,Garden,Supplier D - Poland,Paris,36,36,34,17,41,612,1394,15,1,0
+2026-02-16,Garden,Supplier D - Poland,Lille,20,20,19,17,41,340,779,14,1,0
+2026-02-16,Garden,Supplier D - Poland,Marseille,23,23,22,17,41,391,902,13,1,0
+2026-02-16,Garden,Supplier D - Poland,Milan,31,31,30,17,41,527,1230,12,1,0
+2026-02-16,Storage boxes,Supplier E - France,Paris,114,114,108,6,14,684,1512,10,1,0
+2026-02-16,Storage boxes,Supplier E - France,Lille,64,64,61,6,14,384,854,8,1,0
+2026-02-16,Storage boxes,Supplier E - France,Marseille,81,81,77,6,14,486,1078,5,1,0
+2026-02-16,Storage boxes,Supplier E - France,Milan,87,87,83,6,14,522,1162,8,1,0
+2026-02-23,Kitchenware,Supplier A - Portugal,Paris,138,138,132,14,34,1932,4488,23,1,0
+2026-02-23,Kitchenware,Supplier A - Portugal,Lille,75,75,71,14,34,1050,2414,21,1,0
+2026-02-23,Kitchenware,Supplier A - Portugal,Marseille,66,66,63,14,34,924,2142,20,1,0
+2026-02-23,Kitchenware,Supplier A - Portugal,Milan,88,88,84,14,34,1232,2856,21,1,0
+2026-02-23,Bedding,Supplier B - Turkey,Paris,129,96,114,22,53,2838,6042,32,0,3
+2026-02-23,Bedding,Supplier B - Turkey,Lille,71,71,68,22,53,1562,3604,28,1,0
+2026-02-23,Bedding,Supplier B - Turkey,Marseille,81,81,77,22,53,1782,4081,31,1,0
+2026-02-23,Bedding,Supplier B - Turkey,Milan,97,97,92,22,53,2134,4876,26,1,0
+2026-02-23,Small appliances,Supplier C - China,Paris,114,114,108,38,91,4332,9828,45,1,0
+2026-02-23,Small appliances,Supplier C - China,Lille,71,43,53,38,91,2698,4823,51,0,5
+2026-02-23,Small appliances,Supplier C - China,Marseille,85,85,81,38,91,3230,7371,43,1,0
+2026-02-23,Small appliances,Supplier C - China,Milan,92,92,88,38,91,3496,8008,45,1,0
+2026-02-23,Garden,Supplier D - Poland,Paris,127,127,121,17,41,2159,4961,15,1,0
+2026-02-23,Garden,Supplier D - Poland,Lille,64,64,61,17,41,1088,2501,12,1,0
+2026-02-23,Garden,Supplier D - Poland,Marseille,71,45,55,17,41,1207,2255,19,0,4
+2026-02-23,Garden,Supplier D - Poland,Milan,100,100,96,17,41,1700,3936,13,1,0
+2026-02-23,Storage boxes,Supplier E - France,Paris,124,124,118,6,14,744,1652,9,1,0
+2026-02-23,Storage boxes,Supplier E - France,Lille,68,68,65,6,14,408,910,10,1,0
+2026-02-23,Storage boxes,Supplier E - France,Marseille,87,64,76,6,14,522,1064,17,0,3
+2026-02-23,Storage boxes,Supplier E - France,Milan,73,73,69,6,14,438,966,8,1,0
+2026-03-02,Kitchenware,Supplier A - Portugal,Paris,127,127,121,14,34,1778,4114,23,1,0
+2026-03-02,Kitchenware,Supplier A - Portugal,Lille,79,79,75,14,34,1106,2550,23,1,0
+2026-03-02,Kitchenware,Supplier A - Portugal,Marseille,61,61,58,14,34,854,1972,19,1,0
+2026-03-02,Kitchenware,Supplier A - Portugal,Milan,102,102,97,14,34,1428,3298,24,1,0
+2026-03-02,Bedding,Supplier B - Turkey,Paris,112,112,106,22,53,2464,5618,28,1,0
+2026-03-02,Bedding,Supplier B - Turkey,Lille,75,75,71,22,53,1650,3763,26,1,0
+2026-03-02,Bedding,Supplier B - Turkey,Marseille,81,81,77,22,53,1782,4081,28,1,0
+2026-03-02,Bedding,Supplier B - Turkey,Milan,82,82,78,22,53,1804,4134,27,1,0
+2026-03-02,Small appliances,Supplier C - China,Paris,95,95,90,38,91,3610,8190,47,1,0
+2026-03-02,Small appliances,Supplier C - China,Lille,74,74,70,38,91,2812,6370,48,1,0
+2026-03-02,Small appliances,Supplier C - China,Marseille,81,81,77,38,91,3078,7007,43,1,0
+2026-03-02,Small appliances,Supplier C - China,Milan,79,79,76,38,91,3002,6916,48,1,0
+2026-03-02,Garden,Supplier D - Poland,Paris,114,114,109,17,41,1938,4469,12,1,0
+2026-03-02,Garden,Supplier D - Poland,Lille,66,66,63,17,41,1122,2583,12,1,0
+2026-03-02,Garden,Supplier D - Poland,Marseille,83,83,79,17,41,1411,3239,13,1,0
+2026-03-02,Garden,Supplier D - Poland,Milan,94,94,89,17,41,1598,3649,14,1,0
+2026-03-02,Storage boxes,Supplier E - France,Paris,118,118,113,6,14,708,1582,6,1,0
+2026-03-02,Storage boxes,Supplier E - France,Lille,68,68,65,6,14,408,910,7,1,0
+2026-03-02,Storage boxes,Supplier E - France,Marseille,78,78,74,6,14,468,1036,8,1,0
+2026-03-02,Storage boxes,Supplier E - France,Milan,86,86,82,6,14,516,1148,8,1,0
+2026-03-09,Kitchenware,Supplier A - Portugal,Paris,135,135,128,14,34,1890,4352,23,1,0
+2026-03-09,Kitchenware,Supplier A - Portugal,Lille,81,81,77,14,34,1134,2618,23,1,0
+2026-03-09,Kitchenware,Supplier A - Portugal,Marseille,64,64,61,14,34,896,2074,24,1,0
+2026-03-09,Kitchenware,Supplier A - Portugal,Milan,95,95,91,14,34,1330,3094,23,1,0
+2026-03-09,Bedding,Supplier B - Turkey,Paris,153,153,146,22,53,3366,7738,26,1,0
+2026-03-09,Bedding,Supplier B - Turkey,Lille,85,51,63,22,53,1870,3339,35,0,5
+2026-03-09,Bedding,Supplier B - Turkey,Marseille,77,57,68,22,53,1694,3604,38,0,3
+2026-03-09,Bedding,Supplier B - Turkey,Milan,80,80,76,22,53,1760,4028,29,1,0
+2026-03-09,Small appliances,Supplier C - China,Paris,111,65,81,38,91,4218,7371,48,0,5
+2026-03-09,Small appliances,Supplier C - China,Lille,68,50,60,38,91,2584,5460,48,0,3
+2026-03-09,Small appliances,Supplier C - China,Marseille,79,79,76,38,91,3002,6916,43,1,0
+2026-03-09,Small appliances,Supplier C - China,Milan,79,79,75,38,91,3002,6825,43,1,0
+2026-03-09,Garden,Supplier D - Poland,Paris,140,140,133,17,41,2380,5453,13,1,0
+2026-03-09,Garden,Supplier D - Poland,Lille,65,65,62,17,41,1105,2542,12,1,0
+2026-03-09,Garden,Supplier D - Poland,Marseille,71,71,67,17,41,1207,2747,15,1,0
+2026-03-09,Garden,Supplier D - Poland,Milan,84,84,80,17,41,1428,3280,14,1,0
+2026-03-09,Storage boxes,Supplier E - France,Paris,142,142,135,6,14,852,1890,8,1,0
+2026-03-09,Storage boxes,Supplier E - France,Lille,77,77,73,6,14,462,1022,10,1,0
+2026-03-09,Storage boxes,Supplier E - France,Marseille,79,52,63,6,14,474,882,11,0,4
+2026-03-09,Storage boxes,Supplier E - France,Milan,82,82,78,6,14,492,1092,9,1,0
+2026-03-16,Kitchenware,Supplier A - Portugal,Paris,118,118,112,14,34,1652,3808,24,1,0
+2026-03-16,Kitchenware,Supplier A - Portugal,Lille,67,67,64,14,34,938,2176,22,1,0
+2026-03-16,Kitchenware,Supplier A - Portugal,Marseille,74,74,70,14,34,1036,2380,23,1,0
+2026-03-16,Kitchenware,Supplier A - Portugal,Milan,88,88,84,14,34,1232,2856,20,1,0
+2026-03-16,Bedding,Supplier B - Turkey,Paris,111,111,106,22,53,2442,5618,27,1,0
+2026-03-16,Bedding,Supplier B - Turkey,Lille,66,66,63,22,53,1452,3339,27,1,0
+2026-03-16,Bedding,Supplier B - Turkey,Marseille,78,78,74,22,53,1716,3922,30,1,0
+2026-03-16,Bedding,Supplier B - Turkey,Milan,96,62,76,22,53,2112,4028,34,0,4
+2026-03-16,Small appliances,Supplier C - China,Paris,134,134,128,38,91,5092,11648,47,1,0
+2026-03-16,Small appliances,Supplier C - China,Lille,79,79,75,38,91,3002,6825,44,1,0
+2026-03-16,Small appliances,Supplier C - China,Marseille,63,63,60,38,91,2394,5460,45,1,0
+2026-03-16,Small appliances,Supplier C - China,Milan,73,73,70,38,91,2774,6370,44,1,0
+2026-03-16,Garden,Supplier D - Poland,Paris,120,89,106,17,41,2040,4346,24,0,3
+2026-03-16,Garden,Supplier D - Poland,Lille,75,58,69,17,41,1275,2829,19,0,3
+2026-03-16,Garden,Supplier D - Poland,Marseille,90,90,86,17,41,1530,3526,13,1,0
+2026-03-16,Garden,Supplier D - Poland,Milan,93,93,88,17,41,1581,3608,17,1,0
+2026-03-16,Storage boxes,Supplier E - France,Paris,116,116,110,6,14,696,1540,6,1,0
+2026-03-16,Storage boxes,Supplier E - France,Lille,61,61,58,6,14,366,812,10,1,0
+2026-03-16,Storage boxes,Supplier E - France,Marseille,83,83,79,6,14,498,1106,10,1,0
+2026-03-16,Storage boxes,Supplier E - France,Milan,83,83,79,6,14,498,1106,6,1,0
+2026-03-23,Kitchenware,Supplier A - Portugal,Paris,133,133,127,14,34,1862,4318,24,1,0
+2026-03-23,Kitchenware,Supplier A - Portugal,Lille,64,64,61,14,34,896,2074,20,1,0
+2026-03-23,Kitchenware,Supplier A - Portugal,Marseille,83,83,79,14,34,1162,2686,22,1,0
+2026-03-23,Kitchenware,Supplier A - Portugal,Milan,83,83,79,14,34,1162,2686,23,1,0
+2026-03-23,Bedding,Supplier B - Turkey,Paris,135,135,129,22,53,2970,6837,29,1,0
+2026-03-23,Bedding,Supplier B - Turkey,Lille,75,75,71,22,53,1650,3763,29,1,0
+2026-03-23,Bedding,Supplier B - Turkey,Marseille,82,82,78,22,53,1804,4134,30,1,0
+2026-03-23,Bedding,Supplier B - Turkey,Milan,81,81,77,22,53,1782,4081,29,1,0
+2026-03-23,Small appliances,Supplier C - China,Paris,119,119,113,38,91,4522,10283,44,1,0
+2026-03-23,Small appliances,Supplier C - China,Lille,79,79,76,38,91,3002,6916,45,1,0
+2026-03-23,Small appliances,Supplier C - China,Marseille,79,79,75,38,91,3002,6825,47,1,0
+2026-03-23,Small appliances,Supplier C - China,Milan,85,85,81,38,91,3230,7371,47,1,0
+2026-03-23,Garden,Supplier D - Poland,Paris,365,365,348,17,41,6205,14268,16,1,0
+2026-03-23,Garden,Supplier D - Poland,Lille,195,195,185,17,41,3315,7585,16,1,0
+2026-03-23,Garden,Supplier D - Poland,Marseille,171,171,163,17,41,2907,6683,16,1,0
+2026-03-23,Garden,Supplier D - Poland,Milan,244,135,170,17,41,4148,6970,17,0,5
+2026-03-23,Storage boxes,Supplier E - France,Paris,130,130,124,6,14,780,1736,8,1,0
+2026-03-23,Storage boxes,Supplier E - France,Lille,64,64,61,6,14,384,854,8,1,0
+2026-03-23,Storage boxes,Supplier E - France,Marseille,79,79,76,6,14,474,1064,9,1,0
+2026-03-23,Storage boxes,Supplier E - France,Milan,95,95,91,6,14,570,1274,8,1,0
+2026-03-30,Kitchenware,Supplier A - Portugal,Paris,127,127,121,14,34,1778,4114,23,1,0
+2026-03-30,Kitchenware,Supplier A - Portugal,Lille,69,69,65,14,34,966,2210,23,1,0
+2026-03-30,Kitchenware,Supplier A - Portugal,Marseille,78,78,74,14,34,1092,2516,23,1,0
+2026-03-30,Kitchenware,Supplier A - Portugal,Milan,79,79,75,14,34,1106,2550,21,1,0
+2026-03-30,Bedding,Supplier B - Turkey,Paris,117,117,111,22,53,2574,5883,31,1,0
+2026-03-30,Bedding,Supplier B - Turkey,Lille,69,52,62,22,53,1518,3286,32,0,3
+2026-03-30,Bedding,Supplier B - Turkey,Marseille,71,71,67,22,53,1562,3551,30,1,0
+2026-03-30,Bedding,Supplier B - Turkey,Milan,74,74,70,22,53,1628,3710,26,1,0
+2026-03-30,Small appliances,Supplier C - China,Paris,151,151,144,38,91,5738,13104,46,1,0
+2026-03-30,Small appliances,Supplier C - China,Lille,87,87,83,38,91,3306,7553,46,1,0
+2026-03-30,Small appliances,Supplier C - China,Marseille,71,71,68,38,91,2698,6188,47,1,0
+2026-03-30,Small appliances,Supplier C - China,Milan,91,91,87,38,91,3458,7917,48,1,0
+2026-03-30,Garden,Supplier D - Poland,Paris,314,314,299,17,41,5338,12259,15,1,0
+2026-03-30,Garden,Supplier D - Poland,Lille,195,195,186,17,41,3315,7626,13,1,0
+2026-03-30,Garden,Supplier D - Poland,Marseille,244,244,232,17,41,4148,9512,14,1,0
+2026-03-30,Garden,Supplier D - Poland,Milan,227,227,217,17,41,3859,8897,15,1,0
+2026-03-30,Storage boxes,Supplier E - France,Paris,126,126,120,6,14,756,1680,8,1,0
+2026-03-30,Storage boxes,Supplier E - France,Lille,67,67,63,6,14,402,882,10,1,0
+2026-03-30,Storage boxes,Supplier E - France,Marseille,73,73,70,6,14,438,980,9,1,0
+2026-03-30,Storage boxes,Supplier E - France,Milan,98,98,94,6,14,588,1316,5,1,0
+2026-04-06,Kitchenware,Supplier A - Portugal,Paris,123,74,92,14,34,1722,3128,23,0,5
+2026-04-06,Kitchenware,Supplier A - Portugal,Lille,72,72,69,14,34,1008,2346,19,1,0
+2026-04-06,Kitchenware,Supplier A - Portugal,Marseille,75,75,71,14,34,1050,2414,22,1,0
+2026-04-06,Kitchenware,Supplier A - Portugal,Milan,73,73,70,14,34,1022,2380,23,1,0
+2026-04-06,Bedding,Supplier B - Turkey,Paris,114,114,109,22,53,2508,5777,28,1,0
+2026-04-06,Bedding,Supplier B - Turkey,Lille,72,72,68,22,53,1584,3604,28,1,0
+2026-04-06,Bedding,Supplier B - Turkey,Marseille,76,76,73,22,53,1672,3869,27,1,0
+2026-04-06,Bedding,Supplier B - Turkey,Milan,93,93,89,22,53,2046,4717,27,1,0
+2026-04-06,Small appliances,Supplier C - China,Paris,107,107,102,41,98,4387,9996,46,1,0
+2026-04-06,Small appliances,Supplier C - China,Lille,75,75,71,41,98,3075,6958,46,1,0
+2026-04-06,Small appliances,Supplier C - China,Marseille,66,66,63,41,98,2706,6174,47,1,0
+2026-04-06,Small appliances,Supplier C - China,Milan,96,96,91,41,98,3936,8918,45,1,0
+2026-04-06,Garden,Supplier D - Poland,Paris,353,199,249,17,41,6001,10209,21,0,5
+2026-04-06,Garden,Supplier D - Poland,Lille,188,188,179,17,41,3196,7339,12,1,0
+2026-04-06,Garden,Supplier D - Poland,Marseille,183,141,167,17,41,3111,6847,17,0,3
+2026-04-06,Garden,Supplier D - Poland,Milan,234,147,180,17,41,3978,7380,22,0,4
+2026-04-06,Storage boxes,Supplier E - France,Paris,117,89,106,6,14,702,1484,13,0,3
+2026-04-06,Storage boxes,Supplier E - France,Lille,72,72,68,6,14,432,952,8,1,0
+2026-04-06,Storage boxes,Supplier E - France,Marseille,77,77,73,6,14,462,1022,10,1,0
+2026-04-06,Storage boxes,Supplier E - France,Milan,99,60,74,6,14,594,1036,10,0,5
+2026-04-13,Kitchenware,Supplier A - Portugal,Paris,117,117,111,14,34,1638,3774,24,1,0
+2026-04-13,Kitchenware,Supplier A - Portugal,Lille,67,67,64,14,34,938,2176,24,1,0
+2026-04-13,Kitchenware,Supplier A - Portugal,Marseille,75,75,71,14,34,1050,2414,21,1,0
+2026-04-13,Kitchenware,Supplier A - Portugal,Milan,83,83,79,14,34,1162,2686,21,1,0
+2026-04-13,Bedding,Supplier B - Turkey,Paris,140,140,133,22,53,3080,7049,28,1,0
+2026-04-13,Bedding,Supplier B - Turkey,Lille,76,47,58,22,53,1672,3074,33,0,4
+2026-04-13,Bedding,Supplier B - Turkey,Marseille,94,94,90,22,53,2068,4770,28,1,0
+2026-04-13,Bedding,Supplier B - Turkey,Milan,86,86,82,22,53,1892,4346,28,1,0
+2026-04-13,Small appliances,Supplier C - China,Paris,139,139,132,41,98,5699,12936,48,1,0
+2026-04-13,Small appliances,Supplier C - China,Lille,67,37,47,41,98,2747,4606,53,0,5
+2026-04-13,Small appliances,Supplier C - China,Marseille,70,70,66,41,98,2870,6468,47,1,0
+2026-04-13,Small appliances,Supplier C - China,Milan,76,76,73,41,98,3116,7154,48,1,0
+2026-04-13,Garden,Supplier D - Poland,Paris,382,382,364,17,41,6494,14924,12,1,0
+2026-04-13,Garden,Supplier D - Poland,Lille,185,185,176,17,41,3145,7216,13,1,0
+2026-04-13,Garden,Supplier D - Poland,Marseille,193,193,183,17,41,3281,7503,13,1,0
+2026-04-13,Garden,Supplier D - Poland,Milan,224,138,170,17,41,3808,6970,17,0,5
+2026-04-13,Storage boxes,Supplier E - France,Paris,116,66,83,6,14,696,1162,13,0,5
+2026-04-13,Storage boxes,Supplier E - France,Lille,75,75,71,6,14,450,994,9,1,0
+2026-04-13,Storage boxes,Supplier E - France,Marseille,85,60,72,6,14,510,1008,17,0,3
+2026-04-13,Storage boxes,Supplier E - France,Milan,94,94,89,6,14,564,1246,9,1,0
+2026-04-20,Kitchenware,Supplier A - Portugal,Paris,156,106,128,14,34,2184,4352,30,0,4
+2026-04-20,Kitchenware,Supplier A - Portugal,Lille,72,72,68,14,34,1008,2312,21,1,0
+2026-04-20,Kitchenware,Supplier A - Portugal,Marseille,74,74,70,14,34,1036,2380,23,1,0
+2026-04-20,Kitchenware,Supplier A - Portugal,Milan,90,90,86,14,34,1260,2924,24,1,0
+2026-04-20,Bedding,Supplier B - Turkey,Paris,157,124,146,22,53,3454,7738,34,0,2
+2026-04-20,Bedding,Supplier B - Turkey,Lille,74,74,70,22,53,1628,3710,31,1,0
+2026-04-20,Bedding,Supplier B - Turkey,Marseille,75,75,72,22,53,1650,3816,28,1,0
+2026-04-20,Bedding,Supplier B - Turkey,Milan,70,70,66,22,53,1540,3498,28,1,0
+2026-04-20,Small appliances,Supplier C - China,Paris,114,114,108,41,98,4674,10584,47,1,0
+2026-04-20,Small appliances,Supplier C - China,Lille,71,71,68,41,98,2911,6664,43,1,0
+2026-04-20,Small appliances,Supplier C - China,Marseille,73,73,69,41,98,2993,6762,43,1,0
+2026-04-20,Small appliances,Supplier C - China,Milan,107,107,102,41,98,4387,9996,46,1,0
+2026-04-20,Garden,Supplier D - Poland,Paris,264,264,252,17,41,4488,10332,14,1,0
+2026-04-20,Garden,Supplier D - Poland,Lille,149,149,142,17,41,2533,5822,14,1,0
+2026-04-20,Garden,Supplier D - Poland,Marseille,224,224,213,17,41,3808,8733,15,1,0
+2026-04-20,Garden,Supplier D - Poland,Milan,205,205,196,17,41,3485,8036,15,1,0
+2026-04-20,Storage boxes,Supplier E - France,Paris,122,122,116,6,14,732,1624,9,1,0
+2026-04-20,Storage boxes,Supplier E - France,Lille,72,72,69,6,14,432,966,7,1,0
+2026-04-20,Storage boxes,Supplier E - France,Marseille,86,56,68,6,14,516,952,12,0,4
+2026-04-20,Storage boxes,Supplier E - France,Milan,88,88,84,6,14,528,1176,8,1,0
+2026-04-27,Kitchenware,Supplier A - Portugal,Paris,146,146,139,14,34,2044,4726,21,1,0
+2026-04-27,Kitchenware,Supplier A - Portugal,Lille,70,70,67,14,34,980,2278,21,1,0
+2026-04-27,Kitchenware,Supplier A - Portugal,Marseille,75,75,71,14,34,1050,2414,19,1,0
+2026-04-27,Kitchenware,Supplier A - Portugal,Milan,94,94,89,14,34,1316,3026,23,1,0
+2026-04-27,Bedding,Supplier B - Turkey,Paris,134,134,127,22,53,2948,6731,26,1,0
+2026-04-27,Bedding,Supplier B - Turkey,Lille,64,64,61,22,53,1408,3233,28,1,0
+2026-04-27,Bedding,Supplier B - Turkey,Marseille,72,72,69,22,53,1584,3657,31,1,0
+2026-04-27,Bedding,Supplier B - Turkey,Milan,91,91,86,22,53,2002,4558,28,1,0
+2026-04-27,Small appliances,Supplier C - China,Paris,116,116,111,41,98,4756,10878,48,1,0
+2026-04-27,Small appliances,Supplier C - China,Lille,61,61,58,41,98,2501,5684,48,1,0
+2026-04-27,Small appliances,Supplier C - China,Marseille,79,79,75,41,98,3239,7350,47,1,0
+2026-04-27,Small appliances,Supplier C - China,Milan,74,74,70,41,98,3034,6860,47,1,0
+2026-04-27,Garden,Supplier D - Poland,Paris,311,184,228,17,41,5287,9348,18,0,5
+2026-04-27,Garden,Supplier D - Poland,Lille,191,191,182,17,41,3247,7462,12,1,0
+2026-04-27,Garden,Supplier D - Poland,Marseille,187,187,178,17,41,3179,7298,17,1,0
+2026-04-27,Garden,Supplier D - Poland,Milan,233,233,222,17,41,3961,9102,15,1,0
+2026-04-27,Storage boxes,Supplier E - France,Paris,120,120,115,6,14,720,1610,6,1,0
+2026-04-27,Storage boxes,Supplier E - France,Lille,68,68,65,6,14,408,910,9,1,0
+2026-04-27,Storage boxes,Supplier E - France,Marseille,81,81,77,6,14,486,1078,10,1,0
+2026-04-27,Storage boxes,Supplier E - France,Milan,79,79,76,6,14,474,1064,5,1,0
+2026-05-04,Kitchenware,Supplier A - Portugal,Paris,104,104,99,14,34,1456,3366,22,1,0
+2026-05-04,Kitchenware,Supplier A - Portugal,Lille,68,68,65,14,34,952,2210,20,1,0
+2026-05-04,Kitchenware,Supplier A - Portugal,Marseille,74,74,71,14,34,1036,2414,20,1,0
+2026-05-04,Kitchenware,Supplier A - Portugal,Milan,93,61,74,14,34,1302,2516,28,0,4
+2026-05-04,Bedding,Supplier B - Turkey,Paris,127,127,121,22,53,2794,6413,28,1,0
+2026-05-04,Bedding,Supplier B - Turkey,Lille,74,74,70,22,53,1628,3710,28,1,0
+2026-05-04,Bedding,Supplier B - Turkey,Marseille,74,74,70,22,53,1628,3710,29,1,0
+2026-05-04,Bedding,Supplier B - Turkey,Milan,78,78,74,22,53,1716,3922,30,1,0
+2026-05-04,Small appliances,Supplier C - China,Paris,123,123,117,41,98,5043,11466,44,1,0
+2026-05-04,Small appliances,Supplier C - China,Lille,78,78,75,41,98,3198,7350,48,1,0
+2026-05-04,Small appliances,Supplier C - China,Marseille,69,69,65,41,98,2829,6370,45,1,0
+2026-05-04,Small appliances,Supplier C - China,Milan,87,87,83,41,98,3567,8134,46,1,0
+2026-05-04,Garden,Supplier D - Poland,Paris,398,398,379,17,41,6766,15539,14,1,0
+2026-05-04,Garden,Supplier D - Poland,Lille,182,182,173,17,41,3094,7093,13,1,0
+2026-05-04,Garden,Supplier D - Poland,Marseille,206,206,196,17,41,3502,8036,12,1,0
+2026-05-04,Garden,Supplier D - Poland,Milan,238,238,227,17,41,4046,9307,15,1,0
+2026-05-04,Storage boxes,Supplier E - France,Paris,142,142,136,6,14,852,1904,8,1,0
+2026-05-04,Storage boxes,Supplier E - France,Lille,94,94,90,6,14,564,1260,10,1,0
+2026-05-04,Storage boxes,Supplier E - France,Marseille,72,72,69,6,14,432,966,8,1,0
+2026-05-04,Storage boxes,Supplier E - France,Milan,74,74,71,6,14,444,994,7,1,0
+2026-05-11,Kitchenware,Supplier A - Portugal,Paris,109,109,104,14,34,1526,3536,23,1,0
+2026-05-11,Kitchenware,Supplier A - Portugal,Lille,68,68,65,14,34,952,2210,21,1,0
+2026-05-11,Kitchenware,Supplier A - Portugal,Marseille,72,72,69,14,34,1008,2346,20,1,0
+2026-05-11,Kitchenware,Supplier A - Portugal,Milan,91,91,87,14,34,1274,2958,19,1,0
+2026-05-11,Bedding,Supplier B - Turkey,Paris,100,100,95,22,53,2200,5035,31,1,0
+2026-05-11,Bedding,Supplier B - Turkey,Lille,58,58,55,22,53,1276,2915,28,1,0
+2026-05-11,Bedding,Supplier B - Turkey,Marseille,75,75,72,22,53,1650,3816,30,1,0
+2026-05-11,Bedding,Supplier B - Turkey,Milan,92,53,66,22,53,2024,3498,31,0,5
+2026-05-11,Small appliances,Supplier C - China,Paris,130,130,124,41,98,5330,12152,46,1,0
+2026-05-11,Small appliances,Supplier C - China,Lille,74,74,70,41,98,3034,6860,47,1,0
+2026-05-11,Small appliances,Supplier C - China,Marseille,78,78,74,41,98,3198,7252,43,1,0
+2026-05-11,Small appliances,Supplier C - China,Milan,88,88,84,41,98,3608,8232,46,1,0
+2026-05-11,Garden,Supplier D - Poland,Paris,360,360,343,17,41,6120,14063,17,1,0
+2026-05-11,Garden,Supplier D - Poland,Lille,171,171,163,17,41,2907,6683,16,1,0
+2026-05-11,Garden,Supplier D - Poland,Marseille,202,202,192,17,41,3434,7872,14,1,0
+2026-05-11,Garden,Supplier D - Poland,Milan,241,241,230,17,41,4097,9430,13,1,0
+2026-05-11,Storage boxes,Supplier E - France,Paris,139,78,98,6,14,834,1372,13,0,5
+2026-05-11,Storage boxes,Supplier E - France,Lille,68,68,65,6,14,408,910,5,1,0
+2026-05-11,Storage boxes,Supplier E - France,Marseille,88,70,83,6,14,528,1162,10,0,2
+2026-05-11,Storage boxes,Supplier E - France,Milan,98,98,93,6,14,588,1302,8,1,0
+2026-05-18,Kitchenware,Supplier A - Portugal,Paris,117,117,111,14,34,1638,3774,19,1,0
+2026-05-18,Kitchenware,Supplier A - Portugal,Lille,77,77,74,14,34,1078,2516,21,1,0
+2026-05-18,Kitchenware,Supplier A - Portugal,Marseille,79,58,69,14,34,1106,2346,23,0,3
+2026-05-18,Kitchenware,Supplier A - Portugal,Milan,86,86,81,14,34,1204,2754,19,1,0
+2026-05-18,Bedding,Supplier B - Turkey,Paris,114,114,108,22,53,2508,5724,27,1,0
+2026-05-18,Bedding,Supplier B - Turkey,Lille,62,62,59,22,53,1364,3127,29,1,0
+2026-05-18,Bedding,Supplier B - Turkey,Marseille,81,81,77,22,53,1782,4081,31,1,0
+2026-05-18,Bedding,Supplier B - Turkey,Milan,80,80,76,22,53,1760,4028,27,1,0
+2026-05-18,Small appliances,Supplier C - China,Paris,122,122,116,41,98,5002,11368,46,1,0
+2026-05-18,Small appliances,Supplier C - China,Lille,76,76,72,41,98,3116,7056,48,1,0
+2026-05-18,Small appliances,Supplier C - China,Marseille,71,71,68,41,98,2911,6664,47,1,0
+2026-05-18,Small appliances,Supplier C - China,Milan,97,97,93,41,98,3977,9114,43,1,0
+2026-05-18,Garden,Supplier D - Poland,Paris,343,246,295,17,41,5831,12095,16,0,3
+2026-05-18,Garden,Supplier D - Poland,Lille,194,194,184,17,41,3298,7544,14,1,0
+2026-05-18,Garden,Supplier D - Poland,Marseille,177,177,169,17,41,3009,6929,16,1,0
+2026-05-18,Garden,Supplier D - Poland,Milan,273,273,260,17,41,4641,10660,15,1,0
+2026-05-18,Storage boxes,Supplier E - France,Paris,136,136,130,6,14,816,1820,9,1,0
+2026-05-18,Storage boxes,Supplier E - France,Lille,68,68,65,6,14,408,910,5,1,0
+2026-05-18,Storage boxes,Supplier E - France,Marseille,64,64,61,6,14,384,854,10,1,0
+2026-05-18,Storage boxes,Supplier E - France,Milan,78,78,75,6,14,468,1050,5,1,0
+2026-05-25,Kitchenware,Supplier A - Portugal,Paris,126,126,120,14,34,1764,4080,19,1,0
+2026-05-25,Kitchenware,Supplier A - Portugal,Lille,68,68,65,14,34,952,2210,24,1,0
+2026-05-25,Kitchenware,Supplier A - Portugal,Marseille,73,73,69,14,34,1022,2346,22,1,0
+2026-05-25,Kitchenware,Supplier A - Portugal,Milan,78,78,75,14,34,1092,2550,22,1,0
+2026-05-25,Bedding,Supplier B - Turkey,Paris,125,125,119,22,53,2750,6307,31,1,0
+2026-05-25,Bedding,Supplier B - Turkey,Lille,73,73,70,22,53,1606,3710,31,1,0
+2026-05-25,Bedding,Supplier B - Turkey,Marseille,77,77,73,22,53,1694,3869,26,1,0
+2026-05-25,Bedding,Supplier B - Turkey,Milan,93,74,87,22,53,2046,4611,36,0,2
+2026-05-25,Small appliances,Supplier C - China,Paris,122,122,116,41,98,5002,11368,45,1,0
+2026-05-25,Small appliances,Supplier C - China,Lille,73,41,51,41,98,2993,4998,52,0,5
+2026-05-25,Small appliances,Supplier C - China,Marseille,80,80,76,41,98,3280,7448,47,1,0
+2026-05-25,Small appliances,Supplier C - China,Milan,76,76,73,41,98,3116,7154,43,1,0
+2026-05-25,Garden,Supplier D - Poland,Paris,321,321,306,17,41,5457,12546,14,1,0
+2026-05-25,Garden,Supplier D - Poland,Lille,192,192,183,17,41,3264,7503,12,1,0
+2026-05-25,Garden,Supplier D - Poland,Marseille,179,179,170,17,41,3043,6970,17,1,0
+2026-05-25,Garden,Supplier D - Poland,Milan,251,251,239,17,41,4267,9799,12,1,0
+2026-05-25,Storage boxes,Supplier E - France,Paris,133,133,127,6,14,798,1778,8,1,0
+2026-05-25,Storage boxes,Supplier E - France,Lille,65,65,62,6,14,390,868,5,1,0
+2026-05-25,Storage boxes,Supplier E - France,Marseille,68,68,65,6,14,408,910,9,1,0
+2026-05-25,Storage boxes,Supplier E - France,Milan,77,55,66,6,14,462,924,12,0,3
+2026-06-01,Kitchenware,Supplier A - Portugal,Paris,140,140,133,14,34,1960,4522,23,1,0
+2026-06-01,Kitchenware,Supplier A - Portugal,Lille,59,35,43,14,34,826,1462,27,0,5
+2026-06-01,Kitchenware,Supplier A - Portugal,Marseille,85,85,81,14,34,1190,2754,20,1,0
+2026-06-01,Kitchenware,Supplier A - Portugal,Milan,92,92,88,14,34,1288,2992,19,1,0
+2026-06-01,Bedding,Supplier B - Turkey,Paris,105,105,100,22,53,2310,5300,30,1,0
+2026-06-01,Bedding,Supplier B - Turkey,Lille,59,59,56,22,53,1298,2968,26,1,0
+2026-06-01,Bedding,Supplier B - Turkey,Marseille,69,51,61,22,53,1518,3233,37,0,3
+2026-06-01,Bedding,Supplier B - Turkey,Milan,99,99,94,22,53,2178,4982,29,1,0
+2026-06-01,Small appliances,Supplier C - China,Paris,124,124,118,41,98,5084,11564,44,1,0
+2026-06-01,Small appliances,Supplier C - China,Lille,79,79,75,41,98,3239,7350,46,1,0
+2026-06-01,Small appliances,Supplier C - China,Marseille,76,76,72,41,98,3116,7056,44,1,0
+2026-06-01,Small appliances,Supplier C - China,Milan,93,93,89,41,98,3813,8722,44,1,0
+2026-06-01,Garden,Supplier D - Poland,Paris,348,278,328,17,41,5916,13448,19,0,2
+2026-06-01,Garden,Supplier D - Poland,Lille,214,214,203,17,41,3638,8323,12,1,0
+2026-06-01,Garden,Supplier D - Poland,Marseille,182,182,174,17,41,3094,7134,17,1,0
+2026-06-01,Garden,Supplier D - Poland,Milan,181,181,172,17,41,3077,7052,17,1,0
+2026-06-01,Storage boxes,Supplier E - France,Paris,127,127,121,6,14,762,1694,10,1,0
+2026-06-01,Storage boxes,Supplier E - France,Lille,72,72,68,6,14,432,952,10,1,0
+2026-06-01,Storage boxes,Supplier E - France,Marseille,78,78,74,6,14,468,1036,8,1,0
+2026-06-01,Storage boxes,Supplier E - France,Milan,84,84,80,6,14,504,1120,8,1,0
+2026-06-08,Kitchenware,Supplier A - Portugal,Paris,118,118,113,14,34,1652,3842,21,1,0
+2026-06-08,Kitchenware,Supplier A - Portugal,Lille,68,68,64,14,34,952,2176,21,1,0
+2026-06-08,Kitchenware,Supplier A - Portugal,Marseille,77,77,73,14,34,1078,2482,22,1,0
+2026-06-08,Kitchenware,Supplier A - Portugal,Milan,73,73,70,14,34,1022,2380,20,1,0
+2026-06-08,Bedding,Supplier B - Turkey,Paris,130,130,124,22,53,2860,6572,30,1,0
+2026-06-08,Bedding,Supplier B - Turkey,Lille,66,51,60,22,53,1452,3180,36,0,3
+2026-06-08,Bedding,Supplier B - Turkey,Marseille,69,69,65,22,53,1518,3445,31,1,0
+2026-06-08,Bedding,Supplier B - Turkey,Milan,89,89,85,22,53,1958,4505,30,1,0
+2026-06-08,Small appliances,Supplier C - China,Paris,114,83,99,41,98,4674,9702,50,0,3
+2026-06-08,Small appliances,Supplier C - China,Lille,68,68,65,41,98,2788,6370,44,1,0
+2026-06-08,Small appliances,Supplier C - China,Marseille,78,78,74,41,98,3198,7252,46,1,0
+2026-06-08,Small appliances,Supplier C - China,Milan,95,95,90,41,98,3895,8820,47,1,0
+2026-06-08,Garden,Supplier D - Poland,Paris,319,319,304,17,41,5423,12464,14,1,0
+2026-06-08,Garden,Supplier D - Poland,Lille,171,171,163,17,41,2907,6683,15,1,0
+2026-06-08,Garden,Supplier D - Poland,Marseille,200,200,190,17,41,3400,7790,14,1,0
+2026-06-08,Garden,Supplier D - Poland,Milan,203,132,161,17,41,3451,6601,20,0,4
+2026-06-08,Storage boxes,Supplier E - France,Paris,110,110,105,6,14,660,1470,7,1,0
+2026-06-08,Storage boxes,Supplier E - France,Lille,65,65,62,6,14,390,868,7,1,0
+2026-06-08,Storage boxes,Supplier E - France,Marseille,91,91,87,6,14,546,1218,8,1,0
+2026-06-08,Storage boxes,Supplier E - France,Milan,81,81,77,6,14,486,1078,7,1,0
+2026-06-15,Kitchenware,Supplier A - Portugal,Paris,114,114,109,14,34,1596,3706,20,1,0
+2026-06-15,Kitchenware,Supplier A - Portugal,Lille,73,73,70,14,34,1022,2380,20,1,0
+2026-06-15,Kitchenware,Supplier A - Portugal,Marseille,69,69,66,14,34,966,2244,21,1,0
+2026-06-15,Kitchenware,Supplier A - Portugal,Milan,96,96,92,14,34,1344,3128,20,1,0
+2026-06-15,Bedding,Supplier B - Turkey,Paris,129,129,123,22,53,2838,6519,31,1,0
+2026-06-15,Bedding,Supplier B - Turkey,Lille,54,54,52,22,53,1188,2756,28,1,0
+2026-06-15,Bedding,Supplier B - Turkey,Marseille,82,82,78,22,53,1804,4134,28,1,0
+2026-06-15,Bedding,Supplier B - Turkey,Milan,89,51,64,22,53,1958,3392,33,0,5
+2026-06-15,Small appliances,Supplier C - China,Paris,139,139,133,41,98,5699,13034,43,1,0
+2026-06-15,Small appliances,Supplier C - China,Lille,77,52,63,41,98,3157,6174,50,0,4
+2026-06-15,Small appliances,Supplier C - China,Marseille,74,74,70,41,98,3034,6860,47,1,0
+2026-06-15,Small appliances,Supplier C - China,Milan,89,61,74,41,98,3649,7252,48,0,4
+2026-06-15,Garden,Supplier D - Poland,Paris,341,341,325,17,41,5797,13325,16,1,0
+2026-06-15,Garden,Supplier D - Poland,Lille,176,176,167,17,41,2992,6847,15,1,0
+2026-06-15,Garden,Supplier D - Poland,Marseille,210,210,200,17,41,3570,8200,13,1,0
+2026-06-15,Garden,Supplier D - Poland,Milan,220,220,210,17,41,3740,8610,12,1,0
+2026-06-15,Storage boxes,Supplier E - France,Paris,117,117,111,6,14,702,1554,8,1,0
+2026-06-15,Storage boxes,Supplier E - France,Lille,70,70,67,6,14,420,938,10,1,0
+2026-06-15,Storage boxes,Supplier E - France,Marseille,75,75,72,6,14,450,1008,10,1,0
+2026-06-15,Storage boxes,Supplier E - France,Milan,81,81,77,6,14,486,1078,9,1,0
+2026-06-22,Kitchenware,Supplier A - Portugal,Paris,125,125,119,14,34,1750,4046,23,1,0
+2026-06-22,Kitchenware,Supplier A - Portugal,Lille,78,78,75,14,34,1092,2550,19,1,0
+2026-06-22,Kitchenware,Supplier A - Portugal,Marseille,86,86,82,14,34,1204,2788,21,1,0
+2026-06-22,Kitchenware,Supplier A - Portugal,Milan,99,99,95,14,34,1386,3230,21,1,0
+2026-06-22,Bedding,Supplier B - Turkey,Paris,129,129,123,22,53,2838,6519,27,1,0
+2026-06-22,Bedding,Supplier B - Turkey,Lille,61,61,58,22,53,1342,3074,31,1,0
+2026-06-22,Bedding,Supplier B - Turkey,Marseille,81,81,77,22,53,1782,4081,30,1,0
+2026-06-22,Bedding,Supplier B - Turkey,Milan,98,98,93,22,53,2156,4929,30,1,0
+2026-06-22,Small appliances,Supplier C - China,Paris,119,119,114,41,98,4879,11172,44,1,0
+2026-06-22,Small appliances,Supplier C - China,Lille,65,65,62,41,98,2665,6076,43,1,0
+2026-06-22,Small appliances,Supplier C - China,Marseille,82,82,78,41,98,3362,7644,48,1,0
+2026-06-22,Small appliances,Supplier C - China,Milan,97,97,92,41,98,3977,9016,46,1,0
+2026-06-22,Garden,Supplier D - Poland,Paris,292,292,278,17,41,4964,11398,17,1,0
+2026-06-22,Garden,Supplier D - Poland,Lille,203,203,193,17,41,3451,7913,12,1,0
+2026-06-22,Garden,Supplier D - Poland,Marseille,208,208,199,17,41,3536,8159,14,1,0
+2026-06-22,Garden,Supplier D - Poland,Milan,239,239,227,17,41,4063,9307,15,1,0
+2026-06-22,Storage boxes,Supplier E - France,Paris,125,125,119,6,14,750,1666,7,1,0
+2026-06-22,Storage boxes,Supplier E - France,Lille,70,70,66,6,14,420,924,9,1,0
+2026-06-22,Storage boxes,Supplier E - France,Marseille,63,63,60,6,14,378,840,6,1,0
+2026-06-22,Storage boxes,Supplier E - France,Milan,97,97,92,6,14,582,1288,7,1,0
+2026-06-29,Kitchenware,Supplier A - Portugal,Paris,111,88,104,14,34,1554,3536,30,0,2
+2026-06-29,Kitchenware,Supplier A - Portugal,Lille,59,59,56,14,34,826,1904,24,1,0
+2026-06-29,Kitchenware,Supplier A - Portugal,Marseille,70,70,66,14,34,980,2244,23,1,0
+2026-06-29,Kitchenware,Supplier A - Portugal,Milan,86,86,82,14,34,1204,2788,24,1,0
+2026-06-29,Bedding,Supplier B - Turkey,Paris,129,81,99,22,53,2838,5247,40,0,4
+2026-06-29,Bedding,Supplier B - Turkey,Lille,74,56,67,22,53,1628,3551,38,0,3
+2026-06-29,Bedding,Supplier B - Turkey,Marseille,61,35,44,22,53,1342,2332,41,0,5
+2026-06-29,Bedding,Supplier B - Turkey,Milan,101,65,79,22,53,2222,4187,40,0,4
+2026-06-29,Small appliances,Supplier C - China,Paris,116,116,110,41,98,4756,10780,45,1,0
+2026-06-29,Small appliances,Supplier C - China,Lille,66,66,63,41,98,2706,6174,46,1,0
+2026-06-29,Small appliances,Supplier C - China,Marseille,70,70,67,41,98,2870,6566,46,1,0
+2026-06-29,Small appliances,Supplier C - China,Milan,92,92,88,41,98,3772,8624,45,1,0
+2026-06-29,Garden,Supplier D - Poland,Paris,109,81,97,17,41,1853,3977,19,0,3
+2026-06-29,Garden,Supplier D - Poland,Lille,77,77,74,17,41,1309,3034,12,1,0
+2026-06-29,Garden,Supplier D - Poland,Marseille,86,86,82,17,41,1462,3362,14,1,0
+2026-06-29,Garden,Supplier D - Poland,Milan,91,91,86,17,41,1547,3526,13,1,0
+2026-06-29,Storage boxes,Supplier E - France,Paris,110,110,104,6,14,660,1456,6,1,0
+2026-06-29,Storage boxes,Supplier E - France,Lille,78,78,74,6,14,468,1036,8,1,0
+2026-06-29,Storage boxes,Supplier E - France,Marseille,79,79,75,6,14,474,1050,6,1,0
+2026-06-29,Storage boxes,Supplier E - France,Milan,97,97,92,6,14,582,1288,10,1,0
+2026-07-06,Kitchenware,Supplier A - Portugal,Paris,127,127,121,14,34,1778,4114,24,1,0
+2026-07-06,Kitchenware,Supplier A - Portugal,Lille,70,70,67,14,34,980,2278,24,1,0
+2026-07-06,Kitchenware,Supplier A - Portugal,Marseille,74,74,70,14,34,1036,2380,24,1,0
+2026-07-06,Kitchenware,Supplier A - Portugal,Milan,105,105,100,14,34,1470,3400,20,1,0
+2026-07-06,Bedding,Supplier B - Turkey,Paris,119,71,88,22,53,2618,4664,40,0,5
+2026-07-06,Bedding,Supplier B - Turkey,Lille,68,53,63,22,53,1496,3339,35,0,3
+2026-07-06,Bedding,Supplier B - Turkey,Marseille,62,49,58,22,53,1364,3074,39,0,2
+2026-07-06,Bedding,Supplier B - Turkey,Milan,76,45,56,22,53,1672,2968,39,0,5
+2026-07-06,Small appliances,Supplier C - China,Paris,115,115,110,41,98,4715,10780,43,1,0
+2026-07-06,Small appliances,Supplier C - China,Lille,64,64,61,41,98,2624,5978,45,1,0
+2026-07-06,Small appliances,Supplier C - China,Marseille,71,71,67,41,98,2911,6566,47,1,0
+2026-07-06,Small appliances,Supplier C - China,Milan,83,83,79,41,98,3403,7742,43,1,0
+2026-07-06,Garden,Supplier D - Poland,Paris,138,138,131,17,41,2346,5371,15,1,0
+2026-07-06,Garden,Supplier D - Poland,Lille,65,65,62,17,41,1105,2542,12,1,0
+2026-07-06,Garden,Supplier D - Poland,Marseille,74,74,70,17,41,1258,2870,14,1,0
+2026-07-06,Garden,Supplier D - Poland,Milan,101,101,96,17,41,1717,3936,15,1,0
+2026-07-06,Storage boxes,Supplier E - France,Paris,131,131,124,6,14,786,1736,7,1,0
+2026-07-06,Storage boxes,Supplier E - France,Lille,63,63,60,6,14,378,840,8,1,0
+2026-07-06,Storage boxes,Supplier E - France,Marseille,66,66,63,6,14,396,882,6,1,0
+2026-07-06,Storage boxes,Supplier E - France,Milan,93,93,88,6,14,558,1232,5,1,0
+2026-07-13,Kitchenware,Supplier A - Portugal,Paris,131,131,125,14,34,1834,4250,19,1,0
+2026-07-13,Kitchenware,Supplier A - Portugal,Lille,83,83,79,14,34,1162,2686,22,1,0
+2026-07-13,Kitchenware,Supplier A - Portugal,Marseille,83,83,79,14,34,1162,2686,20,1,0
+2026-07-13,Kitchenware,Supplier A - Portugal,Milan,77,58,69,14,34,1078,2346,28,0,3
+2026-07-13,Bedding,Supplier B - Turkey,Paris,115,72,88,22,53,2530,4664,44,0,4
+2026-07-13,Bedding,Supplier B - Turkey,Lille,56,31,39,22,53,1232,2067,39,0,5
+2026-07-13,Bedding,Supplier B - Turkey,Marseille,74,52,63,22,53,1628,3339,37,0,3
+2026-07-13,Bedding,Supplier B - Turkey,Milan,87,58,70,22,53,1914,3710,41,0,4
+2026-07-13,Small appliances,Supplier C - China,Paris,138,138,131,41,98,5658,12838,45,1,0
+2026-07-13,Small appliances,Supplier C - China,Lille,80,46,57,41,98,3280,5586,50,0,5
+2026-07-13,Small appliances,Supplier C - China,Marseille,66,66,63,41,98,2706,6174,44,1,0
+2026-07-13,Small appliances,Supplier C - China,Milan,91,91,87,41,98,3731,8526,43,1,0
+2026-07-13,Garden,Supplier D - Poland,Paris,124,124,118,17,41,2108,4838,16,1,0
+2026-07-13,Garden,Supplier D - Poland,Lille,68,68,65,17,41,1156,2665,13,1,0
+2026-07-13,Garden,Supplier D - Poland,Marseille,68,68,64,17,41,1156,2624,13,1,0
+2026-07-13,Garden,Supplier D - Poland,Milan,99,99,94,17,41,1683,3854,15,1,0
+2026-07-13,Storage boxes,Supplier E - France,Paris,108,108,103,6,14,648,1442,8,1,0
+2026-07-13,Storage boxes,Supplier E - France,Lille,80,56,67,6,14,480,938,12,0,4
+2026-07-13,Storage boxes,Supplier E - France,Marseille,74,74,70,6,14,444,980,6,1,0
+2026-07-13,Storage boxes,Supplier E - France,Milan,83,46,58,6,14,498,812,9,0,5
+2026-07-20,Kitchenware,Supplier A - Portugal,Paris,116,116,110,14,34,1624,3740,20,1,0
+2026-07-20,Kitchenware,Supplier A - Portugal,Lille,72,72,69,14,34,1008,2346,23,1,0
+2026-07-20,Kitchenware,Supplier A - Portugal,Marseille,77,43,54,14,34,1078,1836,25,0,5
+2026-07-20,Kitchenware,Supplier A - Portugal,Milan,81,81,77,14,34,1134,2618,19,1,0
+2026-07-20,Bedding,Supplier B - Turkey,Paris,106,77,92,22,53,2332,4876,44,0,3
+2026-07-20,Bedding,Supplier B - Turkey,Lille,77,43,54,22,53,1694,2862,43,0,5
+2026-07-20,Bedding,Supplier B - Turkey,Marseille,65,43,52,22,53,1430,2756,46,0,4
+2026-07-20,Bedding,Supplier B - Turkey,Milan,85,50,62,22,53,1870,3286,37,0,5
+2026-07-20,Small appliances,Supplier C - China,Paris,141,141,135,41,98,5781,13230,47,1,0
+2026-07-20,Small appliances,Supplier C - China,Lille,71,71,68,41,98,2911,6664,45,1,0
+2026-07-20,Small appliances,Supplier C - China,Marseille,67,67,64,41,98,2747,6272,45,1,0
+2026-07-20,Small appliances,Supplier C - China,Milan,82,51,63,41,98,3362,6174,47,0,4
+2026-07-20,Garden,Supplier D - Poland,Paris,114,114,109,17,41,1938,4469,12,1,0
+2026-07-20,Garden,Supplier D - Poland,Lille,66,66,63,17,41,1122,2583,17,1,0
+2026-07-20,Garden,Supplier D - Poland,Marseille,69,69,66,17,41,1173,2706,12,1,0
+2026-07-20,Garden,Supplier D - Poland,Milan,90,90,86,17,41,1530,3526,17,1,0
+2026-07-20,Storage boxes,Supplier E - France,Paris,148,148,141,6,14,888,1974,9,1,0
+2026-07-20,Storage boxes,Supplier E - France,Lille,70,70,67,6,14,420,938,5,1,0
+2026-07-20,Storage boxes,Supplier E - France,Marseille,93,93,88,6,14,558,1232,8,1,0
+2026-07-20,Storage boxes,Supplier E - France,Milan,94,94,89,6,14,564,1246,5,1,0
+2026-07-27,Kitchenware,Supplier A - Portugal,Paris,116,116,111,14,34,1624,3774,20,1,0
+2026-07-27,Kitchenware,Supplier A - Portugal,Lille,69,69,66,14,34,966,2244,19,1,0
+2026-07-27,Kitchenware,Supplier A - Portugal,Marseille,66,66,63,14,34,924,2142,24,1,0
+2026-07-27,Kitchenware,Supplier A - Portugal,Milan,93,93,88,14,34,1302,2992,23,1,0
+2026-07-27,Bedding,Supplier B - Turkey,Paris,132,99,118,22,53,2904,6254,37,0,3
+2026-07-27,Bedding,Supplier B - Turkey,Lille,76,54,65,22,53,1672,3445,46,0,3
+2026-07-27,Bedding,Supplier B - Turkey,Marseille,80,51,62,22,53,1760,3286,35,0,4
+2026-07-27,Bedding,Supplier B - Turkey,Milan,99,55,69,22,53,2178,3657,45,0,5
+2026-07-27,Small appliances,Supplier C - China,Paris,115,115,109,41,98,4715,10682,48,1,0
+2026-07-27,Small appliances,Supplier C - China,Lille,62,62,59,41,98,2542,5782,43,1,0
+2026-07-27,Small appliances,Supplier C - China,Marseille,81,81,78,41,98,3321,7644,45,1,0
+2026-07-27,Small appliances,Supplier C - China,Milan,86,86,82,41,98,3526,8036,47,1,0
+2026-07-27,Garden,Supplier D - Poland,Paris,119,119,114,17,41,2023,4674,12,1,0
+2026-07-27,Garden,Supplier D - Poland,Lille,57,57,55,17,41,969,2255,15,1,0
+2026-07-27,Garden,Supplier D - Poland,Marseille,67,67,63,17,41,1139,2583,14,1,0
+2026-07-27,Garden,Supplier D - Poland,Milan,93,93,88,17,41,1581,3608,13,1,0
+2026-07-27,Storage boxes,Supplier E - France,Paris,130,130,124,6,14,780,1736,9,1,0
+2026-07-27,Storage boxes,Supplier E - France,Lille,71,71,68,6,14,426,952,10,1,0
+2026-07-27,Storage boxes,Supplier E - France,Marseille,72,72,69,6,14,432,966,10,1,0
+2026-07-27,Storage boxes,Supplier E - France,Milan,91,91,87,6,14,546,1218,7,1,0
+2026-08-03,Kitchenware,Supplier A - Portugal,Paris,123,123,117,14,34,1722,3978,20,1,0
+2026-08-03,Kitchenware,Supplier A - Portugal,Lille,75,75,71,14,34,1050,2414,24,1,0
+2026-08-03,Kitchenware,Supplier A - Portugal,Marseille,89,89,85,14,34,1246,2890,23,1,0
+2026-08-03,Kitchenware,Supplier A - Portugal,Milan,96,96,92,14,34,1344,3128,19,1,0
+2026-08-03,Bedding,Supplier B - Turkey,Paris,129,97,115,22,53,2838,6095,43,0,3
+2026-08-03,Bedding,Supplier B - Turkey,Lille,62,41,50,22,53,1364,2650,38,0,4
+2026-08-03,Bedding,Supplier B - Turkey,Marseille,79,55,66,22,53,1738,3498,41,0,4
+2026-08-03,Bedding,Supplier B - Turkey,Milan,94,60,73,22,53,2068,3869,38,0,4
+2026-08-03,Small appliances,Supplier C - China,Paris,119,119,114,41,98,4879,11172,48,1,0
+2026-08-03,Small appliances,Supplier C - China,Lille,61,61,58,41,98,2501,5684,46,1,0
+2026-08-03,Small appliances,Supplier C - China,Marseille,76,76,72,41,98,3116,7056,43,1,0
+2026-08-03,Small appliances,Supplier C - China,Milan,88,88,84,41,98,3608,8232,46,1,0
+2026-08-03,Garden,Supplier D - Poland,Paris,132,132,126,17,41,2244,5166,16,1,0
+2026-08-03,Garden,Supplier D - Poland,Lille,73,73,70,17,41,1241,2870,15,1,0
+2026-08-03,Garden,Supplier D - Poland,Marseille,67,67,64,17,41,1139,2624,17,1,0
+2026-08-03,Garden,Supplier D - Poland,Milan,78,78,75,17,41,1326,3075,12,1,0
+2026-08-03,Storage boxes,Supplier E - France,Paris,110,110,105,6,14,660,1470,10,1,0
+2026-08-03,Storage boxes,Supplier E - France,Lille,65,65,62,6,14,390,868,8,1,0
+2026-08-03,Storage boxes,Supplier E - France,Marseille,76,76,73,6,14,456,1022,6,1,0
+2026-08-03,Storage boxes,Supplier E - France,Milan,90,90,86,6,14,540,1204,8,1,0
+2026-08-10,Kitchenware,Supplier A - Portugal,Paris,124,75,93,14,34,1736,3162,26,0,5
+2026-08-10,Kitchenware,Supplier A - Portugal,Lille,66,66,62,14,34,924,2108,21,1,0
+2026-08-10,Kitchenware,Supplier A - Portugal,Marseille,61,61,58,14,34,854,1972,22,1,0
+2026-08-10,Kitchenware,Supplier A - Portugal,Milan,92,92,87,14,34,1288,2958,20,1,0
+2026-08-10,Bedding,Supplier B - Turkey,Paris,149,94,115,22,53,3278,6095,42,0,4
+2026-08-10,Bedding,Supplier B - Turkey,Lille,59,45,53,22,53,1298,2809,45,0,3
+2026-08-10,Bedding,Supplier B - Turkey,Marseille,79,62,73,22,53,1738,3869,38,0,3
+2026-08-10,Bedding,Supplier B - Turkey,Milan,89,62,75,22,53,1958,3975,37,0,4
+2026-08-10,Small appliances,Supplier C - China,Paris,117,117,111,41,98,4797,10878,46,1,0
+2026-08-10,Small appliances,Supplier C - China,Lille,74,74,71,41,98,3034,6958,47,1,0
+2026-08-10,Small appliances,Supplier C - China,Marseille,59,59,56,41,98,2419,5488,48,1,0
+2026-08-10,Small appliances,Supplier C - China,Milan,101,101,96,41,98,4141,9408,44,1,0
+2026-08-10,Garden,Supplier D - Poland,Paris,119,119,114,17,41,2023,4674,14,1,0
+2026-08-10,Garden,Supplier D - Poland,Lille,66,66,63,17,41,1122,2583,13,1,0
+2026-08-10,Garden,Supplier D - Poland,Marseille,81,81,77,17,41,1377,3157,12,1,0
+2026-08-10,Garden,Supplier D - Poland,Milan,84,84,80,17,41,1428,3280,13,1,0
+2026-08-10,Storage boxes,Supplier E - France,Paris,120,120,114,6,14,720,1596,6,1,0
+2026-08-10,Storage boxes,Supplier E - France,Lille,61,61,58,6,14,366,812,6,1,0
+2026-08-10,Storage boxes,Supplier E - France,Marseille,81,81,77,6,14,486,1078,6,1,0
+2026-08-10,Storage boxes,Supplier E - France,Milan,99,99,94,6,14,594,1316,6,1,0
+2026-08-17,Kitchenware,Supplier A - Portugal,Paris,123,123,118,14,34,1722,4012,21,1,0
+2026-08-17,Kitchenware,Supplier A - Portugal,Lille,61,61,58,14,34,854,1972,24,1,0
+2026-08-17,Kitchenware,Supplier A - Portugal,Marseille,74,74,70,14,34,1036,2380,20,1,0
+2026-08-17,Kitchenware,Supplier A - Portugal,Milan,94,94,89,14,34,1316,3026,22,1,0
+2026-08-17,Bedding,Supplier B - Turkey,Paris,202,124,153,22,53,4444,8109,44,0,5
+2026-08-17,Bedding,Supplier B - Turkey,Lille,108,71,86,22,53,2376,4558,39,0,4
+2026-08-17,Bedding,Supplier B - Turkey,Marseille,112,65,81,22,53,2464,4293,45,0,5
+2026-08-17,Bedding,Supplier B - Turkey,Milan,153,112,134,22,53,3366,7102,38,0,3
+2026-08-17,Small appliances,Supplier C - China,Paris,128,128,122,41,98,5248,11956,43,1,0
+2026-08-17,Small appliances,Supplier C - China,Lille,72,72,68,41,98,2952,6664,47,1,0
+2026-08-17,Small appliances,Supplier C - China,Marseille,70,70,66,41,98,2870,6468,43,1,0
+2026-08-17,Small appliances,Supplier C - China,Milan,71,71,68,41,98,2911,6664,44,1,0
+2026-08-17,Garden,Supplier D - Poland,Paris,108,108,103,17,41,1836,4223,17,1,0
+2026-08-17,Garden,Supplier D - Poland,Lille,67,67,64,17,41,1139,2624,17,1,0
+2026-08-17,Garden,Supplier D - Poland,Marseille,74,74,71,17,41,1258,2911,13,1,0
+2026-08-17,Garden,Supplier D - Poland,Milan,92,92,88,17,41,1564,3608,16,1,0
+2026-08-17,Storage boxes,Supplier E - France,Paris,135,135,128,6,14,810,1792,6,1,0
+2026-08-17,Storage boxes,Supplier E - France,Lille,64,64,61,6,14,384,854,8,1,0
+2026-08-17,Storage boxes,Supplier E - France,Marseille,67,67,64,6,14,402,896,10,1,0
+2026-08-17,Storage boxes,Supplier E - France,Milan,105,105,100,6,14,630,1400,5,1,0
+2026-08-24,Kitchenware,Supplier A - Portugal,Paris,109,109,103,14,34,1526,3502,24,1,0
+2026-08-24,Kitchenware,Supplier A - Portugal,Lille,56,56,53,14,34,784,1802,19,1,0
+2026-08-24,Kitchenware,Supplier A - Portugal,Marseille,75,75,71,14,34,1050,2414,22,1,0
+2026-08-24,Kitchenware,Supplier A - Portugal,Milan,97,97,92,14,34,1358,3128,23,1,0
+2026-08-24,Bedding,Supplier B - Turkey,Paris,204,153,182,22,53,4488,9646,42,0,3
+2026-08-24,Bedding,Supplier B - Turkey,Lille,110,69,85,22,53,2420,4505,41,0,4
+2026-08-24,Bedding,Supplier B - Turkey,Marseille,127,78,96,22,53,2794,5088,39,0,5
+2026-08-24,Bedding,Supplier B - Turkey,Milan,127,84,102,22,53,2794,5406,37,0,4
+2026-08-24,Small appliances,Supplier C - China,Paris,139,139,132,41,98,5699,12936,44,1,0
+2026-08-24,Small appliances,Supplier C - China,Lille,67,67,64,41,98,2747,6272,48,1,0
+2026-08-24,Small appliances,Supplier C - China,Marseille,93,93,89,41,98,3813,8722,44,1,0
+2026-08-24,Small appliances,Supplier C - China,Milan,73,73,69,41,98,2993,6762,44,1,0
+2026-08-24,Garden,Supplier D - Poland,Paris,136,136,129,17,41,2312,5289,17,1,0
+2026-08-24,Garden,Supplier D - Poland,Lille,66,66,63,17,41,1122,2583,15,1,0
+2026-08-24,Garden,Supplier D - Poland,Marseille,75,75,71,17,41,1275,2911,12,1,0
+2026-08-24,Garden,Supplier D - Poland,Milan,106,106,101,17,41,1802,4141,16,1,0
+2026-08-24,Storage boxes,Supplier E - France,Paris,110,110,105,6,14,660,1470,10,1,0
+2026-08-24,Storage boxes,Supplier E - France,Lille,60,60,57,6,14,360,798,7,1,0
+2026-08-24,Storage boxes,Supplier E - France,Marseille,73,73,70,6,14,438,980,6,1,0
+2026-08-24,Storage boxes,Supplier E - France,Milan,84,84,80,6,14,504,1120,7,1,0
+2026-08-31,Kitchenware,Supplier A - Portugal,Paris,120,82,99,14,34,1680,3366,24,0,4
+2026-08-31,Kitchenware,Supplier A - Portugal,Lille,76,76,72,14,34,1064,2448,24,1,0
+2026-08-31,Kitchenware,Supplier A - Portugal,Marseille,66,66,63,14,34,924,2142,24,1,0
+2026-08-31,Kitchenware,Supplier A - Portugal,Milan,102,102,97,14,34,1428,3298,22,1,0
+2026-08-31,Bedding,Supplier B - Turkey,Paris,216,150,181,22,53,4752,9593,38,0,4
+2026-08-31,Bedding,Supplier B - Turkey,Lille,104,77,92,22,53,2288,4876,40,0,3
+2026-08-31,Bedding,Supplier B - Turkey,Marseille,114,91,107,22,53,2508,5671,39,0,2
+2026-08-31,Bedding,Supplier B - Turkey,Milan,119,66,83,22,53,2618,4399,44,0,5
+2026-08-31,Small appliances,Supplier C - China,Paris,139,139,133,41,98,5699,13034,44,1,0
+2026-08-31,Small appliances,Supplier C - China,Lille,84,84,80,41,98,3444,7840,46,1,0
+2026-08-31,Small appliances,Supplier C - China,Marseille,74,74,71,41,98,3034,6958,45,1,0
+2026-08-31,Small appliances,Supplier C - China,Milan,78,78,75,41,98,3198,7350,48,1,0
+2026-08-31,Garden,Supplier D - Poland,Paris,124,99,117,17,41,2108,4797,21,0,2
+2026-08-31,Garden,Supplier D - Poland,Lille,74,74,71,17,41,1258,2911,12,1,0
+2026-08-31,Garden,Supplier D - Poland,Marseille,64,64,61,17,41,1088,2501,15,1,0
+2026-08-31,Garden,Supplier D - Poland,Milan,93,93,89,17,41,1581,3649,13,1,0
+2026-08-31,Storage boxes,Supplier E - France,Paris,115,88,104,6,14,690,1456,15,0,3
+2026-08-31,Storage boxes,Supplier E - France,Lille,57,57,54,6,14,342,756,8,1,0
+2026-08-31,Storage boxes,Supplier E - France,Marseille,82,82,78,6,14,492,1092,7,1,0
+2026-08-31,Storage boxes,Supplier E - France,Milan,91,91,86,6,14,546,1204,7,1,0
+2026-09-07,Kitchenware,Supplier A - Portugal,Paris,126,126,120,14,34,1764,4080,19,1,0
+2026-09-07,Kitchenware,Supplier A - Portugal,Lille,64,64,61,14,34,896,2074,22,1,0
+2026-09-07,Kitchenware,Supplier A - Portugal,Marseille,77,77,74,14,34,1078,2516,19,1,0
+2026-09-07,Kitchenware,Supplier A - Portugal,Milan,94,94,90,14,34,1316,3060,19,1,0
+2026-09-07,Bedding,Supplier B - Turkey,Paris,185,138,164,22,53,4070,8692,42,0,3
+2026-09-07,Bedding,Supplier B - Turkey,Lille,91,64,77,22,53,2002,4081,42,0,3
+2026-09-07,Bedding,Supplier B - Turkey,Marseille,114,64,80,22,53,2508,4240,43,0,5
+2026-09-07,Bedding,Supplier B - Turkey,Milan,143,113,133,22,53,3146,7049,39,0,2
+2026-09-07,Small appliances,Supplier C - China,Paris,107,107,102,41,98,4387,9996,48,1,0
+2026-09-07,Small appliances,Supplier C - China,Lille,76,76,72,41,98,3116,7056,46,1,0
+2026-09-07,Small appliances,Supplier C - China,Marseille,74,74,71,41,98,3034,6958,45,1,0
+2026-09-07,Small appliances,Supplier C - China,Milan,87,87,83,41,98,3567,8134,48,1,0
+2026-09-07,Garden,Supplier D - Poland,Paris,112,112,107,17,41,1904,4387,17,1,0
+2026-09-07,Garden,Supplier D - Poland,Lille,79,79,76,17,41,1343,3116,12,1,0
+2026-09-07,Garden,Supplier D - Poland,Marseille,80,80,76,17,41,1360,3116,12,1,0
+2026-09-07,Garden,Supplier D - Poland,Milan,79,79,75,17,41,1343,3075,15,1,0
+2026-09-07,Storage boxes,Supplier E - France,Paris,136,136,130,6,14,816,1820,5,1,0
+2026-09-07,Storage boxes,Supplier E - France,Lille,64,64,61,6,14,384,854,10,1,0
+2026-09-07,Storage boxes,Supplier E - France,Marseille,78,78,74,6,14,468,1036,8,1,0
+2026-09-07,Storage boxes,Supplier E - France,Milan,87,87,82,6,14,522,1148,9,1,0
+2026-09-14,Kitchenware,Supplier A - Portugal,Paris,134,134,128,14,34,1876,4352,21,1,0
+2026-09-14,Kitchenware,Supplier A - Portugal,Lille,74,74,70,14,34,1036,2380,22,1,0
+2026-09-14,Kitchenware,Supplier A - Portugal,Marseille,80,80,76,14,34,1120,2584,24,1,0
+2026-09-14,Kitchenware,Supplier A - Portugal,Milan,74,74,71,14,34,1036,2414,19,1,0
+2026-09-14,Bedding,Supplier B - Turkey,Paris,128,99,117,22,53,2816,6201,46,0,3
+2026-09-14,Bedding,Supplier B - Turkey,Lille,72,46,56,22,53,1584,2968,43,0,4
+2026-09-14,Bedding,Supplier B - Turkey,Marseille,71,56,66,22,53,1562,3498,43,0,2
+2026-09-14,Bedding,Supplier B - Turkey,Milan,69,50,60,22,53,1518,3180,40,0,3
+2026-09-14,Small appliances,Supplier C - China,Paris,128,128,122,41,98,5248,11956,47,1,0
+2026-09-14,Small appliances,Supplier C - China,Lille,70,70,67,41,98,2870,6566,46,1,0
+2026-09-14,Small appliances,Supplier C - China,Marseille,76,76,72,41,98,3116,7056,44,1,0
+2026-09-14,Small appliances,Supplier C - China,Milan,88,88,84,41,98,3608,8232,46,1,0
+2026-09-14,Garden,Supplier D - Poland,Paris,126,126,120,17,41,2142,4920,12,1,0
+2026-09-14,Garden,Supplier D - Poland,Lille,68,68,65,17,41,1156,2665,13,1,0
+2026-09-14,Garden,Supplier D - Poland,Marseille,77,77,73,17,41,1309,2993,12,1,0
+2026-09-14,Garden,Supplier D - Poland,Milan,87,87,83,17,41,1479,3403,12,1,0
+2026-09-14,Storage boxes,Supplier E - France,Paris,126,126,120,6,14,756,1680,7,1,0
+2026-09-14,Storage boxes,Supplier E - France,Lille,71,71,67,6,14,426,938,10,1,0
+2026-09-14,Storage boxes,Supplier E - France,Marseille,90,90,86,6,14,540,1204,5,1,0
+2026-09-14,Storage boxes,Supplier E - France,Milan,80,80,77,6,14,480,1078,6,1,0
+2026-09-21,Kitchenware,Supplier A - Portugal,Paris,118,118,113,14,34,1652,3842,21,1,0
+2026-09-21,Kitchenware,Supplier A - Portugal,Lille,76,76,72,14,34,1064,2448,22,1,0
+2026-09-21,Kitchenware,Supplier A - Portugal,Marseille,84,84,80,14,34,1176,2720,22,1,0
+2026-09-21,Kitchenware,Supplier A - Portugal,Milan,87,87,83,14,34,1218,2822,21,1,0
+2026-09-21,Bedding,Supplier B - Turkey,Paris,114,114,108,22,53,2508,5724,27,1,0
+2026-09-21,Bedding,Supplier B - Turkey,Lille,70,70,67,22,53,1540,3551,31,1,0
+2026-09-21,Bedding,Supplier B - Turkey,Marseille,80,80,76,22,53,1760,4028,27,1,0
+2026-09-21,Bedding,Supplier B - Turkey,Milan,98,98,94,22,53,2156,4982,31,1,0
+2026-09-21,Small appliances,Supplier C - China,Paris,115,115,109,41,98,4715,10682,46,1,0
+2026-09-21,Small appliances,Supplier C - China,Lille,61,61,58,41,98,2501,5684,48,1,0
+2026-09-21,Small appliances,Supplier C - China,Marseille,72,72,68,41,98,2952,6664,48,1,0
+2026-09-21,Small appliances,Supplier C - China,Milan,83,83,79,41,98,3403,7742,45,1,0
+2026-09-21,Garden,Supplier D - Poland,Paris,126,126,120,17,41,2142,4920,12,1,0
+2026-09-21,Garden,Supplier D - Poland,Lille,78,78,75,17,41,1326,3075,14,1,0
+2026-09-21,Garden,Supplier D - Poland,Marseille,77,77,73,17,41,1309,2993,16,1,0
+2026-09-21,Garden,Supplier D - Poland,Milan,97,67,81,17,41,1649,3321,21,0,4
+2026-09-21,Storage boxes,Supplier E - France,Paris,117,117,111,6,14,702,1554,7,1,0
+2026-09-21,Storage boxes,Supplier E - France,Lille,56,56,53,6,14,336,742,8,1,0
+2026-09-21,Storage boxes,Supplier E - France,Marseille,77,77,73,6,14,462,1022,6,1,0
+2026-09-21,Storage boxes,Supplier E - France,Milan,107,83,98,6,14,642,1372,16,0,3
+2026-09-28,Kitchenware,Supplier A - Portugal,Paris,111,79,95,14,34,1554,3230,28,0,3
+2026-09-28,Kitchenware,Supplier A - Portugal,Lille,73,73,70,14,34,1022,2380,24,1,0
+2026-09-28,Kitchenware,Supplier A - Portugal,Marseille,76,76,73,14,34,1064,2482,23,1,0
+2026-09-28,Kitchenware,Supplier A - Portugal,Milan,101,101,96,14,34,1414,3264,20,1,0
+2026-09-28,Bedding,Supplier B - Turkey,Paris,137,137,130,22,53,3014,6890,30,1,0
+2026-09-28,Bedding,Supplier B - Turkey,Lille,63,63,60,22,53,1386,3180,27,1,0
+2026-09-28,Bedding,Supplier B - Turkey,Marseille,69,69,66,22,53,1518,3498,29,1,0
+2026-09-28,Bedding,Supplier B - Turkey,Milan,94,94,89,22,53,2068,4717,30,1,0
+2026-09-28,Small appliances,Supplier C - China,Paris,111,111,105,41,98,4551,10290,46,1,0
+2026-09-28,Small appliances,Supplier C - China,Lille,77,77,74,41,98,3157,7252,48,1,0
+2026-09-28,Small appliances,Supplier C - China,Marseille,82,82,78,41,98,3362,7644,48,1,0
+2026-09-28,Small appliances,Supplier C - China,Milan,92,92,88,41,98,3772,8624,44,1,0
+2026-09-28,Garden,Supplier D - Poland,Paris,34,34,33,17,41,578,1353,17,1,0
+2026-09-28,Garden,Supplier D - Poland,Lille,18,18,17,17,41,306,697,12,1,0
+2026-09-28,Garden,Supplier D - Poland,Marseille,24,24,22,17,41,408,902,16,1,0
+2026-09-28,Garden,Supplier D - Poland,Milan,28,28,26,17,41,476,1066,12,1,0
+2026-09-28,Storage boxes,Supplier E - France,Paris,116,116,110,6,14,696,1540,5,1,0
+2026-09-28,Storage boxes,Supplier E - France,Lille,72,72,68,6,14,432,952,8,1,0
+2026-09-28,Storage boxes,Supplier E - France,Marseille,70,70,67,6,14,420,938,8,1,0
+2026-09-28,Storage boxes,Supplier E - France,Milan,93,93,88,6,14,558,1232,7,1,0
+2026-10-05,Kitchenware,Supplier A - Portugal,Paris,112,112,107,14,34,1568,3638,19,1,0
+2026-10-05,Kitchenware,Supplier A - Portugal,Lille,62,62,59,14,34,868,2006,20,1,0
+2026-10-05,Kitchenware,Supplier A - Portugal,Marseille,68,68,65,14,34,952,2210,19,1,0
+2026-10-05,Kitchenware,Supplier A - Portugal,Milan,92,92,88,14,34,1288,2992,21,1,0
+2026-10-05,Bedding,Supplier B - Turkey,Paris,125,125,119,22,53,2750,6307,29,1,0
+2026-10-05,Bedding,Supplier B - Turkey,Lille,65,65,62,22,53,1430,3286,31,1,0
+2026-10-05,Bedding,Supplier B - Turkey,Marseille,69,69,66,22,53,1518,3498,28,1,0
+2026-10-05,Bedding,Supplier B - Turkey,Milan,94,57,70,22,53,2068,3710,33,0,5
+2026-10-05,Small appliances,Supplier C - China,Paris,111,111,105,41,98,4551,10290,44,1,0
+2026-10-05,Small appliances,Supplier C - China,Lille,74,74,70,41,98,3034,6860,44,1,0
+2026-10-05,Small appliances,Supplier C - China,Marseille,69,69,65,41,98,2829,6370,47,1,0
+2026-10-05,Small appliances,Supplier C - China,Milan,90,63,76,41,98,3690,7448,51,0,4
+2026-10-05,Garden,Supplier D - Poland,Paris,36,36,35,17,41,612,1435,17,1,0
+2026-10-05,Garden,Supplier D - Poland,Lille,21,21,20,17,41,357,820,14,1,0
+2026-10-05,Garden,Supplier D - Poland,Marseille,23,23,22,17,41,391,902,16,1,0
+2026-10-05,Garden,Supplier D - Poland,Milan,23,23,22,17,41,391,902,12,1,0
+2026-10-05,Storage boxes,Supplier E - France,Paris,113,84,100,6,14,678,1400,10,0,3
+2026-10-05,Storage boxes,Supplier E - France,Lille,75,75,71,6,14,450,994,9,1,0
+2026-10-05,Storage boxes,Supplier E - France,Marseille,68,68,65,6,14,408,910,9,1,0
+2026-10-05,Storage boxes,Supplier E - France,Milan,93,93,89,6,14,558,1246,5,1,0
+2026-10-12,Kitchenware,Supplier A - Portugal,Paris,134,134,128,14,34,1876,4352,24,1,0
+2026-10-12,Kitchenware,Supplier A - Portugal,Lille,77,77,73,14,34,1078,2482,19,1,0
+2026-10-12,Kitchenware,Supplier A - Portugal,Marseille,63,63,60,14,34,882,2040,21,1,0
+2026-10-12,Kitchenware,Supplier A - Portugal,Milan,95,95,91,14,34,1330,3094,23,1,0
+2026-10-12,Bedding,Supplier B - Turkey,Paris,154,154,146,22,53,3388,7738,27,1,0
+2026-10-12,Bedding,Supplier B - Turkey,Lille,68,68,65,22,53,1496,3445,28,1,0
+2026-10-12,Bedding,Supplier B - Turkey,Marseille,71,71,68,22,53,1562,3604,28,1,0
+2026-10-12,Bedding,Supplier B - Turkey,Milan,72,72,68,22,53,1584,3604,26,1,0
+2026-10-12,Small appliances,Supplier C - China,Paris,122,77,94,41,98,5002,9212,50,0,4
+2026-10-12,Small appliances,Supplier C - China,Lille,79,79,76,41,98,3239,7448,43,1,0
+2026-10-12,Small appliances,Supplier C - China,Marseille,76,76,72,41,98,3116,7056,44,1,0
+2026-10-12,Small appliances,Supplier C - China,Milan,85,85,81,41,98,3485,7938,43,1,0
+2026-10-12,Garden,Supplier D - Poland,Paris,41,41,39,17,41,697,1599,14,1,0
+2026-10-12,Garden,Supplier D - Poland,Lille,19,19,18,17,41,323,738,12,1,0
+2026-10-12,Garden,Supplier D - Poland,Marseille,22,22,21,17,41,374,861,16,1,0
+2026-10-12,Garden,Supplier D - Poland,Milan,23,13,16,17,41,391,656,19,0,5
+2026-10-12,Storage boxes,Supplier E - France,Paris,116,116,111,6,14,696,1554,6,1,0
+2026-10-12,Storage boxes,Supplier E - France,Lille,69,69,65,6,14,414,910,5,1,0
+2026-10-12,Storage boxes,Supplier E - France,Marseille,72,72,69,6,14,432,966,10,1,0
+2026-10-12,Storage boxes,Supplier E - France,Milan,89,68,81,6,14,534,1134,11,0,3
+2026-10-19,Kitchenware,Supplier A - Portugal,Paris,116,116,110,14,34,1624,3740,22,1,0
+2026-10-19,Kitchenware,Supplier A - Portugal,Lille,76,43,54,14,34,1064,1836,30,0,5
+2026-10-19,Kitchenware,Supplier A - Portugal,Marseille,75,75,71,14,34,1050,2414,20,1,0
+2026-10-19,Kitchenware,Supplier A - Portugal,Milan,85,85,81,14,34,1190,2754,23,1,0
+2026-10-19,Bedding,Supplier B - Turkey,Paris,117,117,111,22,53,2574,5883,27,1,0
+2026-10-19,Bedding,Supplier B - Turkey,Lille,65,65,62,22,53,1430,3286,31,1,0
+2026-10-19,Bedding,Supplier B - Turkey,Marseille,83,83,79,22,53,1826,4187,30,1,0
+2026-10-19,Bedding,Supplier B - Turkey,Milan,95,65,79,22,53,2090,4187,31,0,4
+2026-10-19,Small appliances,Supplier C - China,Paris,122,122,117,41,98,5002,11466,43,1,0
+2026-10-19,Small appliances,Supplier C - China,Lille,60,60,57,41,98,2460,5586,45,1,0
+2026-10-19,Small appliances,Supplier C - China,Marseille,64,64,61,41,98,2624,5978,44,1,0
+2026-10-19,Small appliances,Supplier C - China,Milan,89,89,85,41,98,3649,8330,47,1,0
+2026-10-19,Garden,Supplier D - Poland,Paris,33,33,32,17,41,561,1312,17,1,0
+2026-10-19,Garden,Supplier D - Poland,Lille,17,17,16,17,41,289,656,15,1,0
+2026-10-19,Garden,Supplier D - Poland,Marseille,23,23,22,17,41,391,902,15,1,0
+2026-10-19,Garden,Supplier D - Poland,Milan,24,24,23,17,41,408,943,15,1,0
+2026-10-19,Storage boxes,Supplier E - France,Paris,141,141,134,6,14,846,1876,9,1,0
+2026-10-19,Storage boxes,Supplier E - France,Lille,62,62,59,6,14,372,826,10,1,0
+2026-10-19,Storage boxes,Supplier E - France,Marseille,89,89,85,6,14,534,1190,5,1,0
+2026-10-19,Storage boxes,Supplier E - France,Milan,87,87,83,6,14,522,1162,9,1,0
+2026-10-26,Kitchenware,Supplier A - Portugal,Paris,135,135,129,14,34,1890,4386,22,1,0
+2026-10-26,Kitchenware,Supplier A - Portugal,Lille,69,69,66,14,34,966,2244,19,1,0
+2026-10-26,Kitchenware,Supplier A - Portugal,Marseille,76,76,72,14,34,1064,2448,23,1,0
+2026-10-26,Kitchenware,Supplier A - Portugal,Milan,81,81,77,14,34,1134,2618,24,1,0
+2026-10-26,Bedding,Supplier B - Turkey,Paris,124,124,118,22,53,2728,6254,28,1,0
+2026-10-26,Bedding,Supplier B - Turkey,Lille,72,72,69,22,53,1584,3657,28,1,0
+2026-10-26,Bedding,Supplier B - Turkey,Marseille,82,82,78,22,53,1804,4134,31,1,0
+2026-10-26,Bedding,Supplier B - Turkey,Milan,91,91,87,22,53,2002,4611,26,1,0
+2026-10-26,Small appliances,Supplier C - China,Paris,116,116,111,41,98,4756,10878,48,1,0
+2026-10-26,Small appliances,Supplier C - China,Lille,79,79,75,41,98,3239,7350,43,1,0
+2026-10-26,Small appliances,Supplier C - China,Marseille,89,59,72,41,98,3649,7056,54,0,4
+2026-10-26,Small appliances,Supplier C - China,Milan,97,97,92,41,98,3977,9016,43,1,0
+2026-10-26,Garden,Supplier D - Poland,Paris,41,41,39,17,41,697,1599,12,1,0
+2026-10-26,Garden,Supplier D - Poland,Lille,21,21,20,17,41,357,820,12,1,0
+2026-10-26,Garden,Supplier D - Poland,Marseille,23,23,22,17,41,391,902,13,1,0
+2026-10-26,Garden,Supplier D - Poland,Milan,22,22,21,17,41,374,861,16,1,0
+2026-10-26,Storage boxes,Supplier E - France,Paris,117,85,102,6,14,702,1428,11,0,3
+2026-10-26,Storage boxes,Supplier E - France,Lille,52,52,50,6,14,312,700,10,1,0
+2026-10-26,Storage boxes,Supplier E - France,Marseille,75,75,71,6,14,450,994,10,1,0
+2026-10-26,Storage boxes,Supplier E - France,Milan,92,92,87,6,14,552,1218,8,1,0
+2026-11-02,Kitchenware,Supplier A - Portugal,Paris,121,121,115,14,34,1694,3910,24,1,0
+2026-11-02,Kitchenware,Supplier A - Portugal,Lille,53,53,50,14,34,742,1700,21,1,0
+2026-11-02,Kitchenware,Supplier A - Portugal,Marseille,81,81,77,14,34,1134,2618,23,1,0
+2026-11-02,Kitchenware,Supplier A - Portugal,Milan,77,77,74,14,34,1078,2516,20,1,0
+2026-11-02,Bedding,Supplier B - Turkey,Paris,140,140,133,22,53,3080,7049,30,1,0
+2026-11-02,Bedding,Supplier B - Turkey,Lille,73,73,69,22,53,1606,3657,28,1,0
+2026-11-02,Bedding,Supplier B - Turkey,Marseille,72,72,68,22,53,1584,3604,30,1,0
+2026-11-02,Bedding,Supplier B - Turkey,Milan,92,92,88,22,53,2024,4664,31,1,0
+2026-11-02,Small appliances,Supplier C - China,Paris,126,126,120,41,98,5166,11760,44,1,0
+2026-11-02,Small appliances,Supplier C - China,Lille,64,45,54,41,98,2624,5292,53,0,3
+2026-11-02,Small appliances,Supplier C - China,Marseille,80,80,76,41,98,3280,7448,43,1,0
+2026-11-02,Small appliances,Supplier C - China,Milan,81,45,57,41,98,3321,5586,55,0,5
+2026-11-02,Garden,Supplier D - Poland,Paris,43,43,41,17,41,731,1681,13,1,0
+2026-11-02,Garden,Supplier D - Poland,Lille,19,19,18,17,41,323,738,14,1,0
+2026-11-02,Garden,Supplier D - Poland,Marseille,23,23,22,17,41,391,902,14,1,0
+2026-11-02,Garden,Supplier D - Poland,Milan,26,26,25,17,41,442,1025,16,1,0
+2026-11-02,Storage boxes,Supplier E - France,Paris,125,125,119,6,14,750,1666,7,1,0
+2026-11-02,Storage boxes,Supplier E - France,Lille,77,77,73,6,14,462,1022,7,1,0
+2026-11-02,Storage boxes,Supplier E - France,Marseille,79,79,75,6,14,474,1050,9,1,0
+2026-11-02,Storage boxes,Supplier E - France,Milan,92,92,87,6,14,552,1218,10,1,0
+2026-11-09,Kitchenware,Supplier A - Portugal,Paris,148,148,140,14,34,2072,4760,22,1,0
+2026-11-09,Kitchenware,Supplier A - Portugal,Lille,78,78,74,14,34,1092,2516,24,1,0
+2026-11-09,Kitchenware,Supplier A - Portugal,Marseille,79,79,76,14,34,1106,2584,19,1,0
+2026-11-09,Kitchenware,Supplier A - Portugal,Milan,96,96,92,14,34,1344,3128,19,1,0
+2026-11-09,Bedding,Supplier B - Turkey,Paris,125,125,119,22,53,2750,6307,31,1,0
+2026-11-09,Bedding,Supplier B - Turkey,Lille,65,65,62,22,53,1430,3286,27,1,0
+2026-11-09,Bedding,Supplier B - Turkey,Marseille,82,82,78,22,53,1804,4134,29,1,0
+2026-11-09,Bedding,Supplier B - Turkey,Milan,87,87,83,22,53,1914,4399,30,1,0
+2026-11-09,Small appliances,Supplier C - China,Paris,138,83,103,41,98,5658,10094,58,0,5
+2026-11-09,Small appliances,Supplier C - China,Lille,64,64,61,41,98,2624,5978,47,1,0
+2026-11-09,Small appliances,Supplier C - China,Marseille,72,57,67,41,98,2952,6566,57,0,2
+2026-11-09,Small appliances,Supplier C - China,Milan,78,78,74,41,98,3198,7252,44,1,0
+2026-11-09,Garden,Supplier D - Poland,Paris,40,40,38,17,41,680,1558,16,1,0
+2026-11-09,Garden,Supplier D - Poland,Lille,20,20,19,17,41,340,779,16,1,0
+2026-11-09,Garden,Supplier D - Poland,Marseille,20,20,19,17,41,340,779,13,1,0
+2026-11-09,Garden,Supplier D - Poland,Milan,25,25,24,17,41,425,984,13,1,0
+2026-11-09,Storage boxes,Supplier E - France,Paris,128,128,122,6,14,768,1708,7,1,0
+2026-11-09,Storage boxes,Supplier E - France,Lille,73,55,65,6,14,438,910,13,0,3
+2026-11-09,Storage boxes,Supplier E - France,Marseille,70,70,67,6,14,420,938,9,1,0
+2026-11-09,Storage boxes,Supplier E - France,Milan,93,93,88,6,14,558,1232,10,1,0
+2026-11-16,Kitchenware,Supplier A - Portugal,Paris,124,124,118,14,34,1736,4012,24,1,0
+2026-11-16,Kitchenware,Supplier A - Portugal,Lille,67,67,64,14,34,938,2176,23,1,0
+2026-11-16,Kitchenware,Supplier A - Portugal,Marseille,80,80,77,14,34,1120,2618,20,1,0
+2026-11-16,Kitchenware,Supplier A - Portugal,Milan,91,91,86,14,34,1274,2924,22,1,0
+2026-11-16,Bedding,Supplier B - Turkey,Paris,131,131,124,22,53,2882,6572,31,1,0
+2026-11-16,Bedding,Supplier B - Turkey,Lille,65,65,62,22,53,1430,3286,29,1,0
+2026-11-16,Bedding,Supplier B - Turkey,Marseille,66,66,63,22,53,1452,3339,29,1,0
+2026-11-16,Bedding,Supplier B - Turkey,Milan,94,94,90,22,53,2068,4770,31,1,0
+2026-11-16,Small appliances,Supplier C - China,Paris,288,288,274,41,98,11808,26852,43,1,0
+2026-11-16,Small appliances,Supplier C - China,Lille,185,105,131,41,98,7585,12838,53,0,5
+2026-11-16,Small appliances,Supplier C - China,Marseille,191,112,139,41,98,7831,13622,57,0,5
+2026-11-16,Small appliances,Supplier C - China,Milan,249,249,237,41,98,10209,23226,48,1,0
+2026-11-16,Garden,Supplier D - Poland,Paris,35,35,33,17,41,595,1353,13,1,0
+2026-11-16,Garden,Supplier D - Poland,Lille,20,20,19,17,41,340,779,14,1,0
+2026-11-16,Garden,Supplier D - Poland,Marseille,24,24,22,17,41,408,902,17,1,0
+2026-11-16,Garden,Supplier D - Poland,Milan,19,19,18,17,41,323,738,17,1,0
+2026-11-16,Storage boxes,Supplier E - France,Paris,142,142,135,6,14,852,1890,10,1,0
+2026-11-16,Storage boxes,Supplier E - France,Lille,70,70,67,6,14,420,938,5,1,0
+2026-11-16,Storage boxes,Supplier E - France,Marseille,75,75,71,6,14,450,994,5,1,0
+2026-11-16,Storage boxes,Supplier E - France,Milan,97,97,92,6,14,582,1288,6,1,0
+2026-11-23,Kitchenware,Supplier A - Portugal,Paris,98,98,93,14,34,1372,3162,19,1,0
+2026-11-23,Kitchenware,Supplier A - Portugal,Lille,70,70,66,14,34,980,2244,22,1,0
+2026-11-23,Kitchenware,Supplier A - Portugal,Marseille,73,57,67,14,34,1022,2278,25,0,3
+2026-11-23,Kitchenware,Supplier A - Portugal,Milan,77,77,73,14,34,1078,2482,23,1,0
+2026-11-23,Bedding,Supplier B - Turkey,Paris,126,126,120,22,53,2772,6360,27,1,0
+2026-11-23,Bedding,Supplier B - Turkey,Lille,80,80,77,22,53,1760,4081,28,1,0
+2026-11-23,Bedding,Supplier B - Turkey,Marseille,75,53,64,22,53,1650,3392,34,0,3
+2026-11-23,Bedding,Supplier B - Turkey,Milan,83,83,79,22,53,1826,4187,28,1,0
+2026-11-23,Small appliances,Supplier C - China,Paris,346,346,330,41,98,14186,32340,47,1,0
+2026-11-23,Small appliances,Supplier C - China,Lille,196,196,187,41,98,8036,18326,43,1,0
+2026-11-23,Small appliances,Supplier C - China,Marseille,165,165,157,41,98,6765,15386,48,1,0
+2026-11-23,Small appliances,Supplier C - China,Milan,200,115,144,41,98,8200,14112,56,0,5
+2026-11-23,Garden,Supplier D - Poland,Paris,33,33,31,17,41,561,1271,16,1,0
+2026-11-23,Garden,Supplier D - Poland,Lille,21,21,20,17,41,357,820,13,1,0
+2026-11-23,Garden,Supplier D - Poland,Marseille,20,20,19,17,41,340,779,13,1,0
+2026-11-23,Garden,Supplier D - Poland,Milan,24,24,23,17,41,408,943,16,1,0
+2026-11-23,Storage boxes,Supplier E - France,Paris,111,111,106,6,14,666,1484,6,1,0
+2026-11-23,Storage boxes,Supplier E - France,Lille,61,61,58,6,14,366,812,10,1,0
+2026-11-23,Storage boxes,Supplier E - France,Marseille,82,82,78,6,14,492,1092,8,1,0
+2026-11-23,Storage boxes,Supplier E - France,Milan,75,75,71,6,14,450,994,9,1,0
+2026-11-30,Kitchenware,Supplier A - Portugal,Paris,119,119,114,14,34,1666,3876,19,1,0
+2026-11-30,Kitchenware,Supplier A - Portugal,Lille,82,82,78,14,34,1148,2652,20,1,0
+2026-11-30,Kitchenware,Supplier A - Portugal,Marseille,70,70,66,14,34,980,2244,19,1,0
+2026-11-30,Kitchenware,Supplier A - Portugal,Milan,70,70,67,14,34,980,2278,24,1,0
+2026-11-30,Bedding,Supplier B - Turkey,Paris,112,112,106,22,53,2464,5618,28,1,0
+2026-11-30,Bedding,Supplier B - Turkey,Lille,65,50,59,22,53,1430,3127,36,0,3
+2026-11-30,Bedding,Supplier B - Turkey,Marseille,75,75,71,22,53,1650,3763,26,1,0
+2026-11-30,Bedding,Supplier B - Turkey,Milan,85,85,81,22,53,1870,4293,29,1,0
+2026-11-30,Small appliances,Supplier C - China,Paris,289,289,275,41,98,11849,26950,47,1,0
+2026-11-30,Small appliances,Supplier C - China,Lille,155,105,127,41,98,6355,12446,58,0,4
+2026-11-30,Small appliances,Supplier C - China,Marseille,182,182,174,41,98,7462,17052,47,1,0
+2026-11-30,Small appliances,Supplier C - China,Milan,215,215,205,41,98,8815,20090,43,1,0
+2026-11-30,Garden,Supplier D - Poland,Paris,33,33,31,17,41,561,1271,16,1,0
+2026-11-30,Garden,Supplier D - Poland,Lille,20,20,19,17,41,340,779,17,1,0
+2026-11-30,Garden,Supplier D - Poland,Marseille,23,23,22,17,41,391,902,13,1,0
+2026-11-30,Garden,Supplier D - Poland,Milan,21,21,20,17,41,357,820,14,1,0
+2026-11-30,Storage boxes,Supplier E - France,Paris,132,132,126,6,14,792,1764,9,1,0
+2026-11-30,Storage boxes,Supplier E - France,Lille,73,73,69,6,14,438,966,7,1,0
+2026-11-30,Storage boxes,Supplier E - France,Marseille,69,69,65,6,14,414,910,6,1,0
+2026-11-30,Storage boxes,Supplier E - France,Milan,87,87,83,6,14,522,1162,7,1,0
+2026-12-07,Kitchenware,Supplier A - Portugal,Paris,128,128,121,14,34,1792,4114,20,1,0
+2026-12-07,Kitchenware,Supplier A - Portugal,Lille,77,77,73,14,34,1078,2482,22,1,0
+2026-12-07,Kitchenware,Supplier A - Portugal,Marseille,77,77,73,14,34,1078,2482,22,1,0
+2026-12-07,Kitchenware,Supplier A - Portugal,Milan,88,88,84,14,34,1232,2856,20,1,0
+2026-12-07,Bedding,Supplier B - Turkey,Paris,114,114,108,22,53,2508,5724,30,1,0
+2026-12-07,Bedding,Supplier B - Turkey,Lille,74,74,71,22,53,1628,3763,28,1,0
+2026-12-07,Bedding,Supplier B - Turkey,Marseille,72,72,69,22,53,1584,3657,29,1,0
+2026-12-07,Bedding,Supplier B - Turkey,Milan,91,56,69,22,53,2002,3657,32,0,5
+2026-12-07,Small appliances,Supplier C - China,Paris,285,285,271,41,98,11685,26558,44,1,0
+2026-12-07,Small appliances,Supplier C - China,Lille,154,154,147,41,98,6314,14406,48,1,0
+2026-12-07,Small appliances,Supplier C - China,Marseille,196,196,186,41,98,8036,18228,45,1,0
+2026-12-07,Small appliances,Supplier C - China,Milan,213,213,203,41,98,8733,19894,44,1,0
+2026-12-07,Garden,Supplier D - Poland,Paris,42,24,30,17,41,714,1230,20,0,5
+2026-12-07,Garden,Supplier D - Poland,Lille,19,12,15,17,41,323,615,19,0,4
+2026-12-07,Garden,Supplier D - Poland,Marseille,21,16,19,17,41,357,779,19,0,3
+2026-12-07,Garden,Supplier D - Poland,Milan,24,24,23,17,41,408,943,13,1,0
+2026-12-07,Storage boxes,Supplier E - France,Paris,124,124,118,6,14,744,1652,9,1,0
+2026-12-07,Storage boxes,Supplier E - France,Lille,72,72,68,6,14,432,952,8,1,0
+2026-12-07,Storage boxes,Supplier E - France,Marseille,75,75,71,6,14,450,994,8,1,0
+2026-12-07,Storage boxes,Supplier E - France,Milan,89,89,85,6,14,534,1190,6,1,0
+2026-12-14,Kitchenware,Supplier A - Portugal,Paris,118,118,112,14,34,1652,3808,20,1,0
+2026-12-14,Kitchenware,Supplier A - Portugal,Lille,65,65,62,14,34,910,2108,20,1,0
+2026-12-14,Kitchenware,Supplier A - Portugal,Marseille,82,82,78,14,34,1148,2652,22,1,0
+2026-12-14,Kitchenware,Supplier A - Portugal,Milan,103,103,98,14,34,1442,3332,24,1,0
+2026-12-14,Bedding,Supplier B - Turkey,Paris,116,116,111,22,53,2552,5883,28,1,0
+2026-12-14,Bedding,Supplier B - Turkey,Lille,65,65,62,22,53,1430,3286,26,1,0
+2026-12-14,Bedding,Supplier B - Turkey,Marseille,75,75,71,22,53,1650,3763,26,1,0
+2026-12-14,Bedding,Supplier B - Turkey,Milan,89,89,85,22,53,1958,4505,29,1,0
+2026-12-14,Small appliances,Supplier C - China,Paris,312,312,297,41,98,12792,29106,47,1,0
+2026-12-14,Small appliances,Supplier C - China,Lille,156,156,149,41,98,6396,14602,44,1,0
+2026-12-14,Small appliances,Supplier C - China,Marseille,138,138,132,41,98,5658,12936,47,1,0
+2026-12-14,Small appliances,Supplier C - China,Milan,255,255,243,41,98,10455,23814,47,1,0
+2026-12-14,Garden,Supplier D - Poland,Paris,31,31,30,17,41,527,1230,16,1,0
+2026-12-14,Garden,Supplier D - Poland,Lille,21,21,20,17,41,357,820,12,1,0
+2026-12-14,Garden,Supplier D - Poland,Marseille,24,24,23,17,41,408,943,13,1,0
+2026-12-14,Garden,Supplier D - Poland,Milan,30,30,28,17,41,510,1148,12,1,0
+2026-12-14,Storage boxes,Supplier E - France,Paris,103,103,98,6,14,618,1372,6,1,0
+2026-12-14,Storage boxes,Supplier E - France,Lille,71,71,67,6,14,426,938,10,1,0
+2026-12-14,Storage boxes,Supplier E - France,Marseille,73,73,70,6,14,438,980,10,1,0
+2026-12-14,Storage boxes,Supplier E - France,Milan,98,98,93,6,14,588,1302,7,1,0

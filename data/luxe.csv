@@ -1,0 +1,2041 @@
+week,category,city,channel,orders,revenue_eur,avg_price_eur,returns,stockout_days
+2025-12-29,Serum,Paris,Boutique,37,6808,184,0,0
+2025-12-29,Night cream,Paris,Boutique,33,4884,148,0,0
+2025-12-29,Eye contour,Paris,Boutique,20,2380,119,0,0
+2025-12-29,Cleansing oil,Paris,Boutique,36,2376,66,0,0
+2025-12-29,Gift set,Paris,Boutique,5,1195,239,0,0
+2025-12-29,Serum,Paris,Online,26,4706,181,1,0
+2025-12-29,Night cream,Paris,Online,26,3900,150,2,0
+2025-12-29,Eye contour,Paris,Online,15,1770,118,1,0
+2025-12-29,Cleansing oil,Paris,Online,22,1474,67,1,0
+2025-12-29,Gift set,Paris,Online,3,714,238,0,1
+2025-12-29,Serum,Milan,Boutique,27,4914,182,0,0
+2025-12-29,Night cream,Milan,Boutique,25,3725,149,0,0
+2025-12-29,Eye contour,Milan,Boutique,17,2006,118,0,0
+2025-12-29,Cleansing oil,Milan,Boutique,26,1742,67,0,0
+2025-12-29,Gift set,Milan,Boutique,4,952,238,0,0
+2025-12-29,Serum,Milan,Online,21,3843,183,1,0
+2025-12-29,Night cream,Milan,Online,17,2516,148,1,0
+2025-12-29,Eye contour,Milan,Online,13,1560,120,1,0
+2025-12-29,Cleansing oil,Milan,Online,16,1072,67,1,0
+2025-12-29,Gift set,Milan,Online,2,472,236,0,0
+2025-12-29,Serum,Marseille,Boutique,15,2700,180,0,0
+2025-12-29,Night cream,Marseille,Boutique,13,1924,148,0,0
+2025-12-29,Eye contour,Marseille,Boutique,9,1062,118,0,0
+2025-12-29,Cleansing oil,Marseille,Boutique,14,952,68,0,0
+2025-12-29,Gift set,Marseille,Boutique,2,478,239,0,0
+2025-12-29,Serum,Marseille,Online,10,1840,184,1,0
+2025-12-29,Night cream,Marseille,Online,10,1490,149,1,0
+2025-12-29,Eye contour,Marseille,Online,6,702,117,0,0
+2025-12-29,Cleansing oil,Marseille,Online,10,670,67,0,0
+2025-12-29,Gift set,Marseille,Online,1,237,237,0,1
+2025-12-29,Serum,Lille,Boutique,13,2379,183,0,0
+2025-12-29,Night cream,Lille,Boutique,9,1341,149,0,0
+2025-12-29,Eye contour,Lille,Boutique,7,833,119,0,0
+2025-12-29,Cleansing oil,Lille,Boutique,12,804,67,0,0
+2025-12-29,Gift set,Lille,Boutique,1,239,239,0,0
+2025-12-29,Serum,Lille,Online,8,1464,183,1,0
+2025-12-29,Night cream,Lille,Online,7,1029,147,1,0
+2025-12-29,Eye contour,Lille,Online,5,585,117,0,0
+2025-12-29,Cleansing oil,Lille,Online,8,536,67,0,0
+2025-12-29,Gift set,Lille,Online,1,233,233,0,0
+2026-01-05,Serum,Paris,Boutique,40,7200,180,1,0
+2026-01-05,Night cream,Paris,Boutique,35,5215,149,0,0
+2026-01-05,Eye contour,Paris,Boutique,21,2499,119,0,0
+2026-01-05,Cleansing oil,Paris,Boutique,38,2546,67,0,0
+2026-01-05,Gift set,Paris,Boutique,5,1195,239,0,0
+2026-01-05,Serum,Paris,Online,29,5220,180,2,0
+2026-01-05,Night cream,Paris,Online,24,3576,149,1,0
+2026-01-05,Eye contour,Paris,Online,17,1989,117,1,0
+2026-01-05,Cleansing oil,Paris,Online,24,1584,66,1,0
+2026-01-05,Gift set,Paris,Online,4,940,235,0,0
+2026-01-05,Serum,Milan,Boutique,27,4887,181,0,0
+2026-01-05,Night cream,Milan,Boutique,25,3725,149,0,0
+2026-01-05,Eye contour,Milan,Boutique,17,2040,120,0,0
+2026-01-05,Cleansing oil,Milan,Boutique,25,1675,67,0,0
+2026-01-05,Gift set,Milan,Boutique,3,705,235,0,0
+2026-01-05,Serum,Milan,Online,17,3111,183,1,0
+2026-01-05,Night cream,Milan,Online,16,2368,148,1,0
+2026-01-05,Eye contour,Milan,Online,10,1170,117,1,0
+2026-01-05,Cleansing oil,Milan,Online,18,1188,66,1,0
+2026-01-05,Gift set,Milan,Online,3,714,238,0,0
+2026-01-05,Serum,Marseille,Boutique,15,2760,184,0,0
+2026-01-05,Night cream,Marseille,Boutique,13,1911,147,0,0
+2026-01-05,Eye contour,Marseille,Boutique,10,1180,118,0,0
+2026-01-05,Cleansing oil,Marseille,Boutique,13,858,66,0,0
+2026-01-05,Gift set,Marseille,Boutique,2,470,235,0,0
+2026-01-05,Serum,Marseille,Online,10,1830,183,1,0
+2026-01-05,Night cream,Marseille,Online,8,1184,148,1,0
+2026-01-05,Eye contour,Marseille,Online,6,714,119,0,0
+2026-01-05,Cleansing oil,Marseille,Online,10,680,68,1,0
+2026-01-05,Gift set,Marseille,Online,1,236,236,0,0
+2026-01-05,Serum,Lille,Boutique,12,2208,184,0,0
+2026-01-05,Night cream,Lille,Boutique,12,1764,147,0,0
+2026-01-05,Eye contour,Lille,Boutique,6,714,119,0,0
+2026-01-05,Cleansing oil,Lille,Boutique,12,792,66,0,0
+2026-01-05,Gift set,Lille,Boutique,1,233,233,0,0
+2026-01-05,Serum,Lille,Online,8,1456,182,0,0
+2026-01-05,Night cream,Lille,Online,7,1036,148,0,0
+2026-01-05,Eye contour,Lille,Online,5,595,119,0,0
+2026-01-05,Cleansing oil,Lille,Online,8,536,67,0,0
+2026-01-05,Gift set,Lille,Online,1,235,235,0,0
+2026-01-12,Serum,Paris,Boutique,58,10614,183,1,0
+2026-01-12,Night cream,Paris,Boutique,40,5880,147,1,0
+2026-01-12,Eye contour,Paris,Boutique,29,3364,116,1,0
+2026-01-12,Cleansing oil,Paris,Boutique,55,3740,68,1,0
+2026-01-12,Gift set,Paris,Boutique,8,1888,236,0,0
+2026-01-12,Serum,Paris,Online,35,6335,181,3,0
+2026-01-12,Night cream,Paris,Online,31,4588,148,2,0
+2026-01-12,Eye contour,Paris,Online,23,2737,119,1,0
+2026-01-12,Cleansing oil,Paris,Online,33,2244,68,3,0
+2026-01-12,Gift set,Paris,Online,4,956,239,0,0
+2026-01-12,Serum,Milan,Boutique,39,7098,182,1,0
+2026-01-12,Night cream,Milan,Boutique,31,4619,149,1,0
+2026-01-12,Eye contour,Milan,Boutique,20,2360,118,0,1
+2026-01-12,Cleansing oil,Milan,Boutique,41,2747,67,1,0
+2026-01-12,Gift set,Milan,Boutique,5,1180,236,0,0
+2026-01-12,Serum,Milan,Online,27,4887,181,1,0
+2026-01-12,Night cream,Milan,Online,17,2482,146,1,1
+2026-01-12,Eye contour,Milan,Online,14,1652,118,1,0
+2026-01-12,Cleansing oil,Milan,Online,25,1675,67,1,0
+2026-01-12,Gift set,Milan,Online,3,717,239,0,0
+2026-01-12,Serum,Marseille,Boutique,22,4004,182,0,0
+2026-01-12,Night cream,Marseille,Boutique,17,2482,146,0,0
+2026-01-12,Eye contour,Marseille,Boutique,12,1392,116,0,0
+2026-01-12,Cleansing oil,Marseille,Boutique,17,1122,66,0,0
+2026-01-12,Gift set,Marseille,Boutique,3,708,236,0,0
+2026-01-12,Serum,Marseille,Online,17,3094,182,1,0
+2026-01-12,Night cream,Marseille,Online,10,1460,146,1,0
+2026-01-12,Eye contour,Marseille,Online,9,1071,119,1,0
+2026-01-12,Cleansing oil,Marseille,Online,15,990,66,1,0
+2026-01-12,Gift set,Marseille,Online,2,476,238,0,0
+2026-01-12,Serum,Lille,Boutique,15,2760,184,0,0
+2026-01-12,Night cream,Lille,Boutique,13,1911,147,0,0
+2026-01-12,Eye contour,Lille,Boutique,9,1062,118,0,0
+2026-01-12,Cleansing oil,Lille,Boutique,17,1156,68,0,0
+2026-01-12,Gift set,Lille,Boutique,2,468,234,0,0
+2026-01-12,Serum,Lille,Online,10,1810,181,1,0
+2026-01-12,Night cream,Lille,Online,10,1470,147,1,0
+2026-01-12,Eye contour,Lille,Online,7,819,117,0,0
+2026-01-12,Cleansing oil,Lille,Online,10,670,67,1,0
+2026-01-12,Gift set,Lille,Online,1,238,238,0,0
+2026-01-19,Serum,Paris,Boutique,61,11163,183,1,0
+2026-01-19,Night cream,Paris,Boutique,37,5439,147,0,0
+2026-01-19,Eye contour,Paris,Boutique,30,3540,118,0,0
+2026-01-19,Cleansing oil,Paris,Boutique,49,3283,67,0,0
+2026-01-19,Gift set,Paris,Boutique,6,1410,235,0,0
+2026-01-19,Serum,Paris,Online,39,7020,180,3,0
+2026-01-19,Night cream,Paris,Online,32,4736,148,2,0
+2026-01-19,Eye contour,Paris,Online,21,2457,117,1,0
+2026-01-19,Cleansing oil,Paris,Online,36,2412,67,2,0
+2026-01-19,Gift set,Paris,Online,5,1185,237,0,0
+2026-01-19,Serum,Milan,Boutique,35,6405,183,0,0
+2026-01-19,Night cream,Milan,Boutique,30,4410,147,0,0
+2026-01-19,Eye contour,Milan,Boutique,21,2520,120,0,0
+2026-01-19,Cleansing oil,Milan,Boutique,27,1809,67,0,0
+2026-01-19,Gift set,Milan,Boutique,5,1195,239,0,0
+2026-01-19,Serum,Milan,Online,32,5760,180,2,0
+2026-01-19,Night cream,Milan,Online,22,3234,147,2,0
+2026-01-19,Eye contour,Milan,Online,14,1638,117,1,0
+2026-01-19,Cleansing oil,Milan,Online,28,1876,67,2,0
+2026-01-19,Gift set,Milan,Online,3,705,235,0,0
+2026-01-19,Serum,Marseille,Boutique,19,3439,181,0,0
+2026-01-19,Night cream,Marseille,Boutique,17,2482,146,0,0
+2026-01-19,Eye contour,Marseille,Boutique,12,1440,120,0,0
+2026-01-19,Cleansing oil,Marseille,Boutique,20,1340,67,0,0
+2026-01-19,Gift set,Marseille,Boutique,3,702,234,0,0
+2026-01-19,Serum,Marseille,Online,16,2912,182,1,0
+2026-01-19,Night cream,Marseille,Online,12,1776,148,1,0
+2026-01-19,Eye contour,Marseille,Online,7,840,120,0,0
+2026-01-19,Cleansing oil,Marseille,Online,13,871,67,1,0
+2026-01-19,Gift set,Marseille,Online,2,468,234,0,0
+2026-01-19,Serum,Lille,Boutique,18,3240,180,0,0
+2026-01-19,Night cream,Lille,Boutique,14,2044,146,0,0
+2026-01-19,Eye contour,Lille,Boutique,9,1053,117,0,0
+2026-01-19,Cleansing oil,Lille,Boutique,16,1056,66,0,0
+2026-01-19,Gift set,Lille,Boutique,2,468,234,0,0
+2026-01-19,Serum,Lille,Online,11,2002,182,1,0
+2026-01-19,Night cream,Lille,Online,9,1314,146,0,0
+2026-01-19,Eye contour,Lille,Online,7,833,119,0,0
+2026-01-19,Cleansing oil,Lille,Online,10,660,66,0,0
+2026-01-19,Gift set,Lille,Online,2,472,236,0,0
+2026-01-26,Serum,Paris,Boutique,57,10545,185,0,0
+2026-01-26,Night cream,Paris,Boutique,46,6900,150,0,0
+2026-01-26,Eye contour,Paris,Boutique,33,3960,120,0,0
+2026-01-26,Cleansing oil,Paris,Boutique,45,3060,68,1,0
+2026-01-26,Gift set,Paris,Boutique,7,1638,234,0,0
+2026-01-26,Serum,Paris,Online,35,6405,183,2,0
+2026-01-26,Night cream,Paris,Online,30,4500,150,2,0
+2026-01-26,Eye contour,Paris,Online,18,2160,120,1,1
+2026-01-26,Cleansing oil,Paris,Online,35,2345,67,1,0
+2026-01-26,Gift set,Paris,Online,4,956,239,0,0
+2026-01-26,Serum,Milan,Boutique,43,7869,183,1,0
+2026-01-26,Night cream,Milan,Boutique,35,5180,148,0,0
+2026-01-26,Eye contour,Milan,Boutique,21,2457,117,0,0
+2026-01-26,Cleansing oil,Milan,Boutique,33,2211,67,1,0
+2026-01-26,Gift set,Milan,Boutique,5,1175,235,0,0
+2026-01-26,Serum,Milan,Online,28,5040,180,2,0
+2026-01-26,Night cream,Milan,Online,20,2960,148,1,0
+2026-01-26,Eye contour,Milan,Online,16,1856,116,1,0
+2026-01-26,Cleansing oil,Milan,Online,26,1742,67,1,0
+2026-01-26,Gift set,Milan,Online,3,714,238,0,0
+2026-01-26,Serum,Marseille,Boutique,24,4416,184,0,0
+2026-01-26,Night cream,Marseille,Boutique,19,2812,148,0,0
+2026-01-26,Eye contour,Marseille,Boutique,11,1298,118,0,0
+2026-01-26,Cleansing oil,Marseille,Boutique,17,1139,67,0,0
+2026-01-26,Gift set,Marseille,Boutique,3,711,237,0,0
+2026-01-26,Serum,Marseille,Online,12,2220,185,1,1
+2026-01-26,Night cream,Marseille,Online,10,1470,147,1,1
+2026-01-26,Eye contour,Marseille,Online,8,944,118,1,0
+2026-01-26,Cleansing oil,Marseille,Online,11,748,68,0,1
+2026-01-26,Gift set,Marseille,Online,2,468,234,0,0
+2026-01-26,Serum,Lille,Boutique,16,2880,180,0,0
+2026-01-26,Night cream,Lille,Boutique,13,1898,146,0,0
+2026-01-26,Eye contour,Lille,Boutique,9,1080,120,0,0
+2026-01-26,Cleansing oil,Lille,Boutique,13,884,68,0,0
+2026-01-26,Gift set,Lille,Boutique,2,478,239,0,0
+2026-01-26,Serum,Lille,Online,9,1665,185,1,1
+2026-01-26,Night cream,Lille,Online,10,1500,150,1,0
+2026-01-26,Eye contour,Lille,Online,6,720,120,0,0
+2026-01-26,Cleansing oil,Lille,Online,11,737,67,1,0
+2026-01-26,Gift set,Lille,Online,1,237,237,0,1
+2026-02-02,Serum,Paris,Boutique,61,11102,182,1,0
+2026-02-02,Night cream,Paris,Boutique,46,6808,148,0,0
+2026-02-02,Eye contour,Paris,Boutique,28,3304,118,0,0
+2026-02-02,Cleansing oil,Paris,Boutique,47,3149,67,0,1
+2026-02-02,Gift set,Paris,Boutique,7,1659,237,0,0
+2026-02-02,Serum,Paris,Online,41,7421,181,3,0
+2026-02-02,Night cream,Paris,Online,33,4917,149,1,0
+2026-02-02,Eye contour,Paris,Online,22,2640,120,2,0
+2026-02-02,Cleansing oil,Paris,Online,31,2077,67,2,0
+2026-02-02,Gift set,Paris,Online,5,1170,234,0,0
+2026-02-02,Serum,Milan,Boutique,43,7826,182,0,0
+2026-02-02,Night cream,Milan,Boutique,31,4557,147,0,0
+2026-02-02,Eye contour,Milan,Boutique,21,2478,118,0,0
+2026-02-02,Cleansing oil,Milan,Boutique,34,2278,67,0,0
+2026-02-02,Gift set,Milan,Boutique,5,1200,240,0,0
+2026-02-02,Serum,Milan,Online,30,5490,183,2,0
+2026-02-02,Night cream,Milan,Online,18,2664,148,1,0
+2026-02-02,Eye contour,Milan,Online,16,1872,117,1,0
+2026-02-02,Cleansing oil,Milan,Online,24,1584,66,1,0
+2026-02-02,Gift set,Milan,Online,4,936,234,0,0
+2026-02-02,Serum,Marseille,Boutique,18,3312,184,0,1
+2026-02-02,Night cream,Marseille,Boutique,16,2352,147,0,0
+2026-02-02,Eye contour,Marseille,Boutique,11,1287,117,0,0
+2026-02-02,Cleansing oil,Marseille,Boutique,16,1072,67,0,0
+2026-02-02,Gift set,Marseille,Boutique,2,468,234,0,0
+2026-02-02,Serum,Marseille,Online,15,2760,184,1,0
+2026-02-02,Night cream,Marseille,Online,11,1606,146,1,0
+2026-02-02,Eye contour,Marseille,Online,8,952,119,0,0
+2026-02-02,Cleansing oil,Marseille,Online,13,884,68,1,0
+2026-02-02,Gift set,Marseille,Online,2,478,239,0,0
+2026-02-02,Serum,Lille,Boutique,18,3258,181,0,0
+2026-02-02,Night cream,Lille,Boutique,14,2072,148,0,0
+2026-02-02,Eye contour,Lille,Boutique,9,1062,118,0,0
+2026-02-02,Cleansing oil,Lille,Boutique,15,1005,67,0,0
+2026-02-02,Gift set,Lille,Boutique,2,474,237,0,0
+2026-02-02,Serum,Lille,Online,11,1991,181,1,0
+2026-02-02,Night cream,Lille,Online,8,1176,147,0,0
+2026-02-02,Eye contour,Lille,Online,6,708,118,0,0
+2026-02-02,Cleansing oil,Lille,Online,12,816,68,1,0
+2026-02-02,Gift set,Lille,Online,1,239,239,0,0
+2026-02-09,Serum,Paris,Boutique,49,8967,183,0,1
+2026-02-09,Night cream,Paris,Boutique,46,6762,147,0,0
+2026-02-09,Eye contour,Paris,Boutique,28,3276,117,0,1
+2026-02-09,Cleansing oil,Paris,Boutique,50,3350,67,1,0
+2026-02-09,Gift set,Paris,Boutique,6,1434,239,0,0
+2026-02-09,Serum,Paris,Online,40,7240,181,2,0
+2026-02-09,Night cream,Paris,Online,32,4768,149,2,0
+2026-02-09,Eye contour,Paris,Online,22,2596,118,1,0
+2026-02-09,Cleansing oil,Paris,Online,34,2278,67,3,0
+2026-02-09,Gift set,Paris,Online,5,1200,240,0,0
+2026-02-09,Serum,Milan,Boutique,41,7503,183,0,0
+2026-02-09,Night cream,Milan,Boutique,31,4557,147,0,0
+2026-02-09,Eye contour,Milan,Boutique,22,2596,118,0,0
+2026-02-09,Cleansing oil,Milan,Boutique,26,1742,67,0,0
+2026-02-09,Gift set,Milan,Boutique,5,1195,239,0,0
+2026-02-09,Serum,Milan,Online,29,5249,181,2,0
+2026-02-09,Night cream,Milan,Online,22,3278,149,1,0
+2026-02-09,Eye contour,Milan,Online,14,1652,118,1,0
+2026-02-09,Cleansing oil,Milan,Online,28,1876,67,2,0
+2026-02-09,Gift set,Milan,Online,3,702,234,0,0
+2026-02-09,Serum,Marseille,Boutique,17,3077,181,0,1
+2026-02-09,Night cream,Marseille,Boutique,16,2336,146,0,0
+2026-02-09,Eye contour,Marseille,Boutique,11,1298,118,0,0
+2026-02-09,Cleansing oil,Marseille,Boutique,19,1292,68,0,0
+2026-02-09,Gift set,Marseille,Boutique,2,470,235,0,0
+2026-02-09,Serum,Marseille,Online,14,2562,183,1,0
+2026-02-09,Night cream,Marseille,Online,11,1606,146,1,0
+2026-02-09,Eye contour,Marseille,Online,8,944,118,1,0
+2026-02-09,Cleansing oil,Marseille,Online,12,816,68,1,0
+2026-02-09,Gift set,Marseille,Online,2,470,235,0,0
+2026-02-09,Serum,Lille,Boutique,15,2760,184,0,0
+2026-02-09,Night cream,Lille,Boutique,14,2086,149,0,0
+2026-02-09,Eye contour,Lille,Boutique,9,1080,120,0,0
+2026-02-09,Cleansing oil,Lille,Boutique,14,924,66,0,1
+2026-02-09,Gift set,Lille,Boutique,2,480,240,0,0
+2026-02-09,Serum,Lille,Online,10,1830,183,1,0
+2026-02-09,Night cream,Lille,Online,9,1323,147,0,0
+2026-02-09,Eye contour,Lille,Online,7,840,120,1,0
+2026-02-09,Cleansing oil,Lille,Online,9,603,67,0,0
+2026-02-09,Gift set,Lille,Online,1,237,237,0,0
+2026-02-16,Serum,Paris,Boutique,53,9699,183,1,0
+2026-02-16,Night cream,Paris,Boutique,52,7800,150,0,0
+2026-02-16,Eye contour,Paris,Boutique,26,3042,117,0,0
+2026-02-16,Cleansing oil,Paris,Boutique,36,2412,67,0,1
+2026-02-16,Gift set,Paris,Boutique,6,1428,238,0,0
+2026-02-16,Serum,Paris,Online,41,7544,184,2,0
+2026-02-16,Night cream,Paris,Online,31,4526,146,2,0
+2026-02-16,Eye contour,Paris,Online,19,2261,119,1,0
+2026-02-16,Cleansing oil,Paris,Online,34,2278,67,1,0
+2026-02-16,Gift set,Paris,Online,5,1175,235,0,0
+2026-02-16,Serum,Milan,Boutique,40,7200,180,0,0
+2026-02-16,Night cream,Milan,Boutique,34,5032,148,0,0
+2026-02-16,Eye contour,Milan,Boutique,20,2340,117,0,0
+2026-02-16,Cleansing oil,Milan,Boutique,40,2680,67,0,0
+2026-02-16,Gift set,Milan,Boutique,5,1190,238,0,0
+2026-02-16,Serum,Milan,Online,28,5152,184,2,0
+2026-02-16,Night cream,Milan,Online,21,3108,148,2,0
+2026-02-16,Eye contour,Milan,Online,19,2280,120,1,0
+2026-02-16,Cleansing oil,Milan,Online,29,1914,66,2,0
+2026-02-16,Gift set,Milan,Online,3,720,240,0,0
+2026-02-16,Serum,Marseille,Boutique,24,4416,184,0,0
+2026-02-16,Night cream,Marseille,Boutique,19,2793,147,0,0
+2026-02-16,Eye contour,Marseille,Boutique,13,1521,117,0,0
+2026-02-16,Cleansing oil,Marseille,Boutique,16,1072,67,0,0
+2026-02-16,Gift set,Marseille,Boutique,2,474,237,0,1
+2026-02-16,Serum,Marseille,Online,15,2775,185,1,0
+2026-02-16,Night cream,Marseille,Online,11,1606,146,1,0
+2026-02-16,Eye contour,Marseille,Online,8,944,118,1,0
+2026-02-16,Cleansing oil,Marseille,Online,15,1020,68,1,0
+2026-02-16,Gift set,Marseille,Online,2,474,237,0,0
+2026-02-16,Serum,Lille,Boutique,14,2562,183,0,0
+2026-02-16,Night cream,Lille,Boutique,13,1911,147,0,0
+2026-02-16,Eye contour,Lille,Boutique,8,960,120,0,0
+2026-02-16,Cleansing oil,Lille,Boutique,14,952,68,0,0
+2026-02-16,Gift set,Lille,Boutique,2,468,234,0,0
+2026-02-16,Serum,Lille,Online,12,2184,182,1,0
+2026-02-16,Night cream,Lille,Online,9,1323,147,1,0
+2026-02-16,Eye contour,Lille,Online,6,714,119,0,0
+2026-02-16,Cleansing oil,Lille,Online,10,670,67,1,0
+2026-02-16,Gift set,Lille,Online,1,236,236,0,0
+2026-02-23,Serum,Paris,Boutique,53,9646,182,1,0
+2026-02-23,Night cream,Paris,Boutique,46,6900,150,0,0
+2026-02-23,Eye contour,Paris,Boutique,29,3451,119,0,0
+2026-02-23,Cleansing oil,Paris,Boutique,43,2838,66,0,0
+2026-02-23,Gift set,Paris,Boutique,7,1666,238,0,0
+2026-02-23,Serum,Paris,Online,40,7280,182,3,0
+2026-02-23,Night cream,Paris,Online,27,4023,149,1,1
+2026-02-23,Eye contour,Paris,Online,26,3042,117,2,0
+2026-02-23,Cleansing oil,Paris,Online,33,2244,68,2,0
+2026-02-23,Gift set,Paris,Online,5,1190,238,0,0
+2026-02-23,Serum,Milan,Boutique,39,7020,180,1,0
+2026-02-23,Night cream,Milan,Boutique,31,4557,147,0,0
+2026-02-23,Eye contour,Milan,Boutique,22,2574,117,0,0
+2026-02-23,Cleansing oil,Milan,Boutique,40,2680,67,0,0
+2026-02-23,Gift set,Milan,Boutique,4,952,238,0,0
+2026-02-23,Serum,Milan,Online,29,5220,180,2,0
+2026-02-23,Night cream,Milan,Online,24,3552,148,1,0
+2026-02-23,Eye contour,Milan,Online,18,2088,116,1,0
+2026-02-23,Cleansing oil,Milan,Online,30,1980,66,2,0
+2026-02-23,Gift set,Milan,Online,3,699,233,0,0
+2026-02-23,Serum,Marseille,Boutique,20,3600,180,0,1
+2026-02-23,Night cream,Marseille,Boutique,16,2368,148,0,0
+2026-02-23,Eye contour,Marseille,Boutique,10,1180,118,0,1
+2026-02-23,Cleansing oil,Marseille,Boutique,19,1273,67,0,0
+2026-02-23,Gift set,Marseille,Boutique,2,478,239,0,0
+2026-02-23,Serum,Marseille,Online,16,2896,181,1,0
+2026-02-23,Night cream,Marseille,Online,12,1800,150,1,1
+2026-02-23,Eye contour,Marseille,Online,8,952,119,0,0
+2026-02-23,Cleansing oil,Marseille,Online,12,804,67,1,1
+2026-02-23,Gift set,Marseille,Online,2,468,234,0,0
+2026-02-23,Serum,Lille,Boutique,14,2520,180,0,0
+2026-02-23,Night cream,Lille,Boutique,12,1752,146,0,0
+2026-02-23,Eye contour,Lille,Boutique,9,1062,118,0,0
+2026-02-23,Cleansing oil,Lille,Boutique,13,871,67,0,0
+2026-02-23,Gift set,Lille,Boutique,2,478,239,0,0
+2026-02-23,Serum,Lille,Online,11,1991,181,1,0
+2026-02-23,Night cream,Lille,Online,11,1606,146,1,0
+2026-02-23,Eye contour,Lille,Online,6,720,120,0,0
+2026-02-23,Cleansing oil,Lille,Online,11,748,68,1,0
+2026-02-23,Gift set,Lille,Online,1,238,238,0,0
+2026-03-02,Serum,Paris,Boutique,54,9720,180,0,0
+2026-03-02,Night cream,Paris,Boutique,52,7748,149,0,0
+2026-03-02,Eye contour,Paris,Boutique,31,3720,120,1,0
+2026-03-02,Cleansing oil,Paris,Boutique,45,2970,66,0,0
+2026-03-02,Gift set,Paris,Boutique,7,1680,240,0,0
+2026-03-02,Serum,Paris,Online,43,7740,180,2,0
+2026-03-02,Night cream,Paris,Online,31,4619,149,2,0
+2026-03-02,Eye contour,Paris,Online,20,2320,116,1,0
+2026-03-02,Cleansing oil,Paris,Online,36,2412,67,2,0
+2026-03-02,Gift set,Paris,Online,5,1190,238,0,0
+2026-03-02,Serum,Milan,Boutique,40,7200,180,0,0
+2026-03-02,Night cream,Milan,Boutique,30,4500,150,0,0
+2026-03-02,Eye contour,Milan,Boutique,20,2340,117,0,0
+2026-03-02,Cleansing oil,Milan,Boutique,33,2178,66,1,0
+2026-03-02,Gift set,Milan,Boutique,5,1170,234,0,0
+2026-03-02,Serum,Milan,Online,28,5040,180,1,0
+2026-03-02,Night cream,Milan,Online,21,3066,146,1,0
+2026-03-02,Eye contour,Milan,Online,15,1770,118,1,0
+2026-03-02,Cleansing oil,Milan,Online,21,1428,68,2,0
+2026-03-02,Gift set,Milan,Online,4,932,233,0,0
+2026-03-02,Serum,Marseille,Boutique,22,3960,180,0,0
+2026-03-02,Night cream,Marseille,Boutique,16,2352,147,0,0
+2026-03-02,Eye contour,Marseille,Boutique,10,1180,118,0,1
+2026-03-02,Cleansing oil,Marseille,Boutique,20,1340,67,0,0
+2026-03-02,Gift set,Marseille,Boutique,3,708,236,0,0
+2026-03-02,Serum,Marseille,Online,16,2880,180,1,0
+2026-03-02,Night cream,Marseille,Online,13,1950,150,1,0
+2026-03-02,Eye contour,Marseille,Online,9,1080,120,1,0
+2026-03-02,Cleansing oil,Marseille,Online,13,871,67,1,0
+2026-03-02,Gift set,Marseille,Online,2,476,238,0,0
+2026-03-02,Serum,Lille,Boutique,16,2896,181,0,0
+2026-03-02,Night cream,Lille,Boutique,13,1924,148,0,0
+2026-03-02,Eye contour,Lille,Boutique,9,1053,117,0,0
+2026-03-02,Cleansing oil,Lille,Boutique,12,816,68,0,1
+2026-03-02,Gift set,Lille,Boutique,2,470,235,0,0
+2026-03-02,Serum,Lille,Online,12,2196,183,1,0
+2026-03-02,Night cream,Lille,Online,10,1490,149,1,0
+2026-03-02,Eye contour,Lille,Online,7,819,117,0,0
+2026-03-02,Cleansing oil,Lille,Online,11,737,67,1,0
+2026-03-02,Gift set,Lille,Online,1,234,234,0,0
+2026-03-09,Serum,Paris,Boutique,57,10260,180,0,0
+2026-03-09,Night cream,Paris,Boutique,43,6364,148,1,0
+2026-03-09,Eye contour,Paris,Boutique,25,2975,119,0,0
+2026-03-09,Cleansing oil,Paris,Boutique,50,3350,67,0,0
+2026-03-09,Gift set,Paris,Boutique,7,1659,237,0,0
+2026-03-09,Serum,Paris,Online,45,8145,181,3,0
+2026-03-09,Night cream,Paris,Online,32,4768,149,2,0
+2026-03-09,Eye contour,Paris,Online,21,2499,119,1,0
+2026-03-09,Cleansing oil,Paris,Online,33,2178,66,2,0
+2026-03-09,Gift set,Paris,Online,4,944,236,0,0
+2026-03-09,Serum,Milan,Boutique,39,7059,181,0,0
+2026-03-09,Night cream,Milan,Boutique,28,4200,150,0,0
+2026-03-09,Eye contour,Milan,Boutique,21,2457,117,0,0
+2026-03-09,Cleansing oil,Milan,Boutique,38,2584,68,1,0
+2026-03-09,Gift set,Milan,Boutique,4,936,234,0,0
+2026-03-09,Serum,Milan,Online,28,5096,182,1,0
+2026-03-09,Night cream,Milan,Online,20,2920,146,1,0
+2026-03-09,Eye contour,Milan,Online,14,1652,118,1,0
+2026-03-09,Cleansing oil,Milan,Online,29,1943,67,2,0
+2026-03-09,Gift set,Milan,Online,3,705,235,0,1
+2026-03-09,Serum,Marseille,Boutique,20,3620,181,0,0
+2026-03-09,Night cream,Marseille,Boutique,18,2628,146,0,0
+2026-03-09,Eye contour,Marseille,Boutique,11,1287,117,0,0
+2026-03-09,Cleansing oil,Marseille,Boutique,18,1206,67,0,0
+2026-03-09,Gift set,Marseille,Boutique,3,708,236,0,0
+2026-03-09,Serum,Marseille,Online,12,2196,183,1,1
+2026-03-09,Night cream,Marseille,Online,12,1788,149,1,0
+2026-03-09,Eye contour,Marseille,Online,8,928,116,0,0
+2026-03-09,Cleansing oil,Marseille,Online,12,816,68,1,0
+2026-03-09,Gift set,Marseille,Online,2,470,235,0,0
+2026-03-09,Serum,Lille,Boutique,18,3312,184,0,0
+2026-03-09,Night cream,Lille,Boutique,14,2058,147,0,0
+2026-03-09,Eye contour,Lille,Boutique,8,952,119,0,0
+2026-03-09,Cleansing oil,Lille,Boutique,15,990,66,0,0
+2026-03-09,Gift set,Lille,Boutique,2,466,233,0,0
+2026-03-09,Serum,Lille,Online,12,2220,185,1,0
+2026-03-09,Night cream,Lille,Online,9,1341,149,1,0
+2026-03-09,Eye contour,Lille,Online,7,819,117,0,0
+2026-03-09,Cleansing oil,Lille,Online,10,660,66,0,0
+2026-03-09,Gift set,Lille,Online,1,234,234,0,0
+2026-03-16,Serum,Paris,Boutique,50,9250,185,0,0
+2026-03-16,Night cream,Paris,Boutique,46,6716,146,0,0
+2026-03-16,Eye contour,Paris,Boutique,32,3808,119,0,0
+2026-03-16,Cleansing oil,Paris,Boutique,54,3564,66,1,0
+2026-03-16,Gift set,Paris,Boutique,7,1638,234,0,0
+2026-03-16,Serum,Paris,Online,35,6300,180,2,0
+2026-03-16,Night cream,Paris,Online,30,4380,146,2,0
+2026-03-16,Eye contour,Paris,Online,21,2478,118,1,0
+2026-03-16,Cleansing oil,Paris,Online,34,2244,66,1,0
+2026-03-16,Gift set,Paris,Online,4,932,233,0,0
+2026-03-16,Serum,Milan,Boutique,39,7176,184,0,0
+2026-03-16,Night cream,Milan,Boutique,32,4736,148,0,0
+2026-03-16,Eye contour,Milan,Boutique,22,2618,119,0,0
+2026-03-16,Cleansing oil,Milan,Boutique,35,2380,68,0,0
+2026-03-16,Gift set,Milan,Boutique,5,1165,233,0,0
+2026-03-16,Serum,Milan,Online,31,5611,181,2,0
+2026-03-16,Night cream,Milan,Online,25,3700,148,2,0
+2026-03-16,Eye contour,Milan,Online,13,1547,119,1,0
+2026-03-16,Cleansing oil,Milan,Online,22,1452,66,1,0
+2026-03-16,Gift set,Milan,Online,4,960,240,0,0
+2026-03-16,Serum,Marseille,Boutique,25,4525,181,0,0
+2026-03-16,Night cream,Marseille,Boutique,16,2352,147,0,0
+2026-03-16,Eye contour,Marseille,Boutique,12,1404,117,0,0
+2026-03-16,Cleansing oil,Marseille,Boutique,21,1407,67,0,0
+2026-03-16,Gift set,Marseille,Boutique,3,717,239,0,0
+2026-03-16,Serum,Marseille,Online,14,2562,183,1,0
+2026-03-16,Night cream,Marseille,Online,12,1776,148,1,0
+2026-03-16,Eye contour,Marseille,Online,8,936,117,0,0
+2026-03-16,Cleansing oil,Marseille,Online,14,938,67,1,0
+2026-03-16,Gift set,Marseille,Online,2,480,240,0,0
+2026-03-16,Serum,Lille,Boutique,17,3094,182,0,0
+2026-03-16,Night cream,Lille,Boutique,13,1898,146,0,0
+2026-03-16,Eye contour,Lille,Boutique,8,944,118,0,0
+2026-03-16,Cleansing oil,Lille,Boutique,15,1005,67,0,0
+2026-03-16,Gift set,Lille,Boutique,2,470,235,0,0
+2026-03-16,Serum,Lille,Online,13,2366,182,1,0
+2026-03-16,Night cream,Lille,Online,9,1323,147,0,0
+2026-03-16,Eye contour,Lille,Online,7,826,118,0,0
+2026-03-16,Cleansing oil,Lille,Online,11,737,67,1,0
+2026-03-16,Gift set,Lille,Online,2,470,235,0,0
+2026-03-23,Serum,Paris,Boutique,48,8880,185,0,0
+2026-03-23,Night cream,Paris,Boutique,35,5145,147,0,1
+2026-03-23,Eye contour,Paris,Boutique,28,3304,118,0,0
+2026-03-23,Cleansing oil,Paris,Boutique,43,2881,67,0,0
+2026-03-23,Gift set,Paris,Boutique,7,1652,236,0,0
+2026-03-23,Serum,Paris,Online,38,6954,183,3,0
+2026-03-23,Night cream,Paris,Online,30,4440,148,2,1
+2026-03-23,Eye contour,Paris,Online,21,2520,120,1,0
+2026-03-23,Cleansing oil,Paris,Online,37,2479,67,2,0
+2026-03-23,Gift set,Paris,Online,4,944,236,0,0
+2026-03-23,Serum,Milan,Boutique,38,6840,180,0,0
+2026-03-23,Night cream,Milan,Boutique,34,4998,147,0,0
+2026-03-23,Eye contour,Milan,Boutique,22,2640,120,0,0
+2026-03-23,Cleansing oil,Milan,Boutique,37,2516,68,0,0
+2026-03-23,Gift set,Milan,Boutique,5,1165,233,0,0
+2026-03-23,Serum,Milan,Online,28,5124,183,2,0
+2026-03-23,Night cream,Milan,Online,22,3256,148,1,0
+2026-03-23,Eye contour,Milan,Online,16,1872,117,1,0
+2026-03-23,Cleansing oil,Milan,Online,26,1742,67,2,0
+2026-03-23,Gift set,Milan,Online,3,705,235,0,0
+2026-03-23,Serum,Marseille,Boutique,23,4255,185,0,0
+2026-03-23,Night cream,Marseille,Boutique,17,2550,150,0,0
+2026-03-23,Eye contour,Marseille,Boutique,11,1309,119,0,0
+2026-03-23,Cleansing oil,Marseille,Boutique,17,1139,67,0,0
+2026-03-23,Gift set,Marseille,Boutique,3,705,235,0,0
+2026-03-23,Serum,Marseille,Online,16,2880,180,1,0
+2026-03-23,Night cream,Marseille,Online,13,1911,147,1,0
+2026-03-23,Eye contour,Marseille,Online,8,936,117,0,0
+2026-03-23,Cleansing oil,Marseille,Online,14,952,68,1,0
+2026-03-23,Gift set,Marseille,Online,2,474,237,0,1
+2026-03-23,Serum,Lille,Boutique,12,2172,181,0,0
+2026-03-23,Night cream,Lille,Boutique,13,1898,146,0,0
+2026-03-23,Eye contour,Lille,Boutique,8,936,117,0,0
+2026-03-23,Cleansing oil,Lille,Boutique,17,1156,68,0,0
+2026-03-23,Gift set,Lille,Boutique,2,470,235,0,0
+2026-03-23,Serum,Lille,Online,11,1991,181,1,0
+2026-03-23,Night cream,Lille,Online,9,1332,148,1,0
+2026-03-23,Eye contour,Lille,Online,7,826,118,1,0
+2026-03-23,Cleansing oil,Lille,Online,11,748,68,1,0
+2026-03-23,Gift set,Lille,Online,1,234,234,0,0
+2026-03-30,Serum,Paris,Boutique,65,11960,184,1,0
+2026-03-30,Night cream,Paris,Boutique,43,6278,146,0,0
+2026-03-30,Eye contour,Paris,Boutique,30,3480,116,0,0
+2026-03-30,Cleansing oil,Paris,Boutique,51,3468,68,0,1
+2026-03-30,Gift set,Paris,Boutique,6,1434,239,0,0
+2026-03-30,Serum,Paris,Online,47,8648,184,2,0
+2026-03-30,Night cream,Paris,Online,34,5066,149,3,0
+2026-03-30,Eye contour,Paris,Online,20,2340,117,1,0
+2026-03-30,Cleansing oil,Paris,Online,30,2040,68,1,0
+2026-03-30,Gift set,Paris,Online,5,1200,240,0,0
+2026-03-30,Serum,Milan,Boutique,27,4995,185,0,3
+2026-03-30,Night cream,Milan,Boutique,29,4234,146,0,0
+2026-03-30,Eye contour,Milan,Boutique,23,2691,117,0,0
+2026-03-30,Cleansing oil,Milan,Boutique,38,2584,68,0,0
+2026-03-30,Gift set,Milan,Boutique,5,1175,235,0,0
+2026-03-30,Serum,Milan,Online,17,3060,180,1,2
+2026-03-30,Night cream,Milan,Online,20,2980,149,1,1
+2026-03-30,Eye contour,Milan,Online,15,1755,117,1,0
+2026-03-30,Cleansing oil,Milan,Online,29,1914,66,1,0
+2026-03-30,Gift set,Milan,Online,3,699,233,0,0
+2026-03-30,Serum,Marseille,Boutique,20,3620,181,0,0
+2026-03-30,Night cream,Marseille,Boutique,18,2628,146,0,0
+2026-03-30,Eye contour,Marseille,Boutique,12,1428,119,0,0
+2026-03-30,Cleansing oil,Marseille,Boutique,19,1254,66,0,0
+2026-03-30,Gift set,Marseille,Boutique,2,472,236,0,0
+2026-03-30,Serum,Marseille,Online,13,2405,185,1,1
+2026-03-30,Night cream,Marseille,Online,12,1752,146,1,0
+2026-03-30,Eye contour,Marseille,Online,7,826,118,0,0
+2026-03-30,Cleansing oil,Marseille,Online,13,884,68,1,0
+2026-03-30,Gift set,Marseille,Online,2,476,238,0,0
+2026-03-30,Serum,Lille,Boutique,14,2576,184,0,0
+2026-03-30,Night cream,Lille,Boutique,12,1752,146,0,0
+2026-03-30,Eye contour,Lille,Boutique,10,1170,117,0,0
+2026-03-30,Cleansing oil,Lille,Boutique,13,871,67,0,0
+2026-03-30,Gift set,Lille,Boutique,2,476,238,0,0
+2026-03-30,Serum,Lille,Online,12,2220,185,1,0
+2026-03-30,Night cream,Lille,Online,9,1323,147,1,0
+2026-03-30,Eye contour,Lille,Online,6,714,119,0,0
+2026-03-30,Cleansing oil,Lille,Online,11,726,66,1,0
+2026-03-30,Gift set,Lille,Online,1,237,237,0,0
+2026-04-06,Serum,Paris,Boutique,53,9593,181,0,0
+2026-04-06,Night cream,Paris,Boutique,47,6862,146,0,0
+2026-04-06,Eye contour,Paris,Boutique,24,2832,118,0,0
+2026-04-06,Cleansing oil,Paris,Boutique,47,3196,68,0,0
+2026-04-06,Gift set,Paris,Boutique,7,1659,237,0,0
+2026-04-06,Serum,Paris,Online,39,7020,180,3,0
+2026-04-06,Night cream,Paris,Online,33,4917,149,1,0
+2026-04-06,Eye contour,Paris,Online,23,2760,120,2,0
+2026-04-06,Cleansing oil,Paris,Online,44,2948,67,2,0
+2026-04-06,Gift set,Paris,Online,5,1175,235,0,0
+2026-04-06,Serum,Milan,Boutique,26,4758,183,0,3
+2026-04-06,Night cream,Milan,Boutique,32,4800,150,0,0
+2026-04-06,Eye contour,Milan,Boutique,21,2457,117,0,0
+2026-04-06,Cleansing oil,Milan,Boutique,35,2310,66,1,0
+2026-04-06,Gift set,Milan,Boutique,5,1165,233,0,0
+2026-04-06,Serum,Milan,Online,21,3885,185,2,2
+2026-04-06,Night cream,Milan,Online,19,2812,148,1,1
+2026-04-06,Eye contour,Milan,Online,17,2040,120,1,0
+2026-04-06,Cleansing oil,Milan,Online,26,1742,67,2,0
+2026-04-06,Gift set,Milan,Online,4,952,238,0,0
+2026-04-06,Serum,Marseille,Boutique,21,3780,180,0,0
+2026-04-06,Night cream,Marseille,Boutique,18,2664,148,0,0
+2026-04-06,Eye contour,Marseille,Boutique,12,1404,117,0,0
+2026-04-06,Cleansing oil,Marseille,Boutique,21,1407,67,0,0
+2026-04-06,Gift set,Marseille,Boutique,2,468,234,0,0
+2026-04-06,Serum,Marseille,Online,15,2745,183,1,0
+2026-04-06,Night cream,Marseille,Online,11,1606,146,1,0
+2026-04-06,Eye contour,Marseille,Online,9,1062,118,1,0
+2026-04-06,Cleansing oil,Marseille,Online,15,990,66,1,0
+2026-04-06,Gift set,Marseille,Online,2,478,239,0,0
+2026-04-06,Serum,Lille,Boutique,15,2745,183,0,1
+2026-04-06,Night cream,Lille,Boutique,12,1764,147,0,0
+2026-04-06,Eye contour,Lille,Boutique,7,819,117,0,1
+2026-04-06,Cleansing oil,Lille,Boutique,15,1020,68,0,0
+2026-04-06,Gift set,Lille,Boutique,2,466,233,0,0
+2026-04-06,Serum,Lille,Online,12,2184,182,1,0
+2026-04-06,Night cream,Lille,Online,9,1323,147,0,0
+2026-04-06,Eye contour,Lille,Online,8,944,118,1,0
+2026-04-06,Cleansing oil,Lille,Online,11,726,66,1,0
+2026-04-06,Gift set,Lille,Online,1,240,240,0,0
+2026-04-13,Serum,Paris,Boutique,49,8918,182,0,0
+2026-04-13,Night cream,Paris,Boutique,47,7050,150,1,0
+2026-04-13,Eye contour,Paris,Boutique,31,3658,118,0,0
+2026-04-13,Cleansing oil,Paris,Boutique,53,3551,67,1,0
+2026-04-13,Gift set,Paris,Boutique,6,1428,238,0,1
+2026-04-13,Serum,Paris,Online,38,7030,185,3,0
+2026-04-13,Night cream,Paris,Online,31,4557,147,2,0
+2026-04-13,Eye contour,Paris,Online,23,2691,117,1,0
+2026-04-13,Cleansing oil,Paris,Online,32,2144,67,2,0
+2026-04-13,Gift set,Paris,Online,5,1185,237,0,0
+2026-04-13,Serum,Milan,Boutique,31,5611,181,0,3
+2026-04-13,Night cream,Milan,Boutique,29,4350,150,1,0
+2026-04-13,Eye contour,Milan,Boutique,23,2691,117,0,0
+2026-04-13,Cleansing oil,Milan,Boutique,35,2380,68,0,0
+2026-04-13,Gift set,Milan,Boutique,5,1185,237,0,0
+2026-04-13,Serum,Milan,Online,16,2880,180,1,4
+2026-04-13,Night cream,Milan,Online,22,3234,147,1,0
+2026-04-13,Eye contour,Milan,Online,16,1904,119,1,0
+2026-04-13,Cleansing oil,Milan,Online,26,1716,66,2,0
+2026-04-13,Gift set,Milan,Online,3,714,238,0,0
+2026-04-13,Serum,Marseille,Boutique,19,3420,180,0,0
+2026-04-13,Night cream,Marseille,Boutique,15,2220,148,0,0
+2026-04-13,Eye contour,Marseille,Boutique,11,1309,119,0,0
+2026-04-13,Cleansing oil,Marseille,Boutique,18,1224,68,0,0
+2026-04-13,Gift set,Marseille,Boutique,3,720,240,0,0
+2026-04-13,Serum,Marseille,Online,17,3128,184,1,0
+2026-04-13,Night cream,Marseille,Online,11,1617,147,1,0
+2026-04-13,Eye contour,Marseille,Online,9,1071,119,0,0
+2026-04-13,Cleansing oil,Marseille,Online,14,938,67,1,0
+2026-04-13,Gift set,Marseille,Online,2,478,239,0,0
+2026-04-13,Serum,Lille,Boutique,17,3060,180,0,0
+2026-04-13,Night cream,Lille,Boutique,13,1950,150,0,0
+2026-04-13,Eye contour,Lille,Boutique,8,936,117,0,0
+2026-04-13,Cleansing oil,Lille,Boutique,15,1005,67,0,0
+2026-04-13,Gift set,Lille,Boutique,2,478,239,0,0
+2026-04-13,Serum,Lille,Online,11,2002,182,0,0
+2026-04-13,Night cream,Lille,Online,10,1460,146,0,0
+2026-04-13,Eye contour,Lille,Online,6,720,120,0,1
+2026-04-13,Cleansing oil,Lille,Online,11,737,67,1,0
+2026-04-13,Gift set,Lille,Online,1,239,239,0,0
+2026-04-20,Serum,Paris,Boutique,63,11529,183,1,0
+2026-04-20,Night cream,Paris,Boutique,38,5548,146,1,0
+2026-04-20,Eye contour,Paris,Boutique,31,3720,120,0,0
+2026-04-20,Cleansing oil,Paris,Boutique,47,3102,66,1,0
+2026-04-20,Gift set,Paris,Boutique,7,1673,239,0,0
+2026-04-20,Serum,Paris,Online,43,7912,184,2,0
+2026-04-20,Night cream,Paris,Online,35,5250,150,2,0
+2026-04-20,Eye contour,Paris,Online,23,2737,119,2,0
+2026-04-20,Cleansing oil,Paris,Online,32,2144,67,2,0
+2026-04-20,Gift set,Paris,Online,4,956,239,0,0
+2026-04-20,Serum,Milan,Boutique,33,6006,182,0,2
+2026-04-20,Night cream,Milan,Boutique,33,4851,147,0,0
+2026-04-20,Eye contour,Milan,Boutique,24,2832,118,0,0
+2026-04-20,Cleansing oil,Milan,Boutique,38,2546,67,1,0
+2026-04-20,Gift set,Milan,Boutique,5,1190,238,0,0
+2026-04-20,Serum,Milan,Online,20,3660,183,1,3
+2026-04-20,Night cream,Milan,Online,24,3504,146,2,0
+2026-04-20,Eye contour,Milan,Online,14,1638,117,1,0
+2026-04-20,Cleansing oil,Milan,Online,25,1700,68,1,0
+2026-04-20,Gift set,Milan,Online,4,956,239,0,0
+2026-04-20,Serum,Marseille,Boutique,20,3640,182,0,0
+2026-04-20,Night cream,Marseille,Boutique,18,2664,148,0,0
+2026-04-20,Eye contour,Marseille,Boutique,12,1428,119,0,0
+2026-04-20,Cleansing oil,Marseille,Boutique,17,1156,68,0,0
+2026-04-20,Gift set,Marseille,Boutique,2,474,237,0,0
+2026-04-20,Serum,Marseille,Online,14,2520,180,1,0
+2026-04-20,Night cream,Marseille,Online,12,1776,148,1,0
+2026-04-20,Eye contour,Marseille,Online,8,936,117,0,0
+2026-04-20,Cleansing oil,Marseille,Online,13,884,68,1,0
+2026-04-20,Gift set,Marseille,Online,2,478,239,0,0
+2026-04-20,Serum,Lille,Boutique,16,2944,184,0,0
+2026-04-20,Night cream,Lille,Boutique,11,1617,147,0,0
+2026-04-20,Eye contour,Lille,Boutique,9,1062,118,0,0
+2026-04-20,Cleansing oil,Lille,Boutique,15,1005,67,0,0
+2026-04-20,Gift set,Lille,Boutique,2,480,240,0,0
+2026-04-20,Serum,Lille,Online,11,2013,183,1,0
+2026-04-20,Night cream,Lille,Online,9,1314,146,0,0
+2026-04-20,Eye contour,Lille,Online,6,708,118,0,0
+2026-04-20,Cleansing oil,Lille,Online,11,748,68,1,0
+2026-04-20,Gift set,Lille,Online,1,235,235,0,0
+2026-04-27,Serum,Paris,Boutique,51,9384,184,0,0
+2026-04-27,Night cream,Paris,Boutique,44,6424,146,0,0
+2026-04-27,Eye contour,Paris,Boutique,29,3393,117,0,0
+2026-04-27,Cleansing oil,Paris,Boutique,51,3417,67,0,0
+2026-04-27,Gift set,Paris,Boutique,7,1645,235,0,0
+2026-04-27,Serum,Paris,Online,41,7462,182,2,0
+2026-04-27,Night cream,Paris,Online,32,4672,146,2,0
+2026-04-27,Eye contour,Paris,Online,24,2808,117,2,0
+2026-04-27,Cleansing oil,Paris,Online,34,2244,66,2,1
+2026-04-27,Gift set,Paris,Online,4,952,238,0,1
+2026-04-27,Serum,Milan,Boutique,30,5490,183,1,2
+2026-04-27,Night cream,Milan,Boutique,33,4818,146,0,0
+2026-04-27,Eye contour,Milan,Boutique,22,2574,117,0,0
+2026-04-27,Cleansing oil,Milan,Boutique,34,2278,67,0,0
+2026-04-27,Gift set,Milan,Boutique,5,1190,238,0,0
+2026-04-27,Serum,Milan,Online,20,3600,180,1,3
+2026-04-27,Night cream,Milan,Online,20,2940,147,1,1
+2026-04-27,Eye contour,Milan,Online,12,1416,118,1,1
+2026-04-27,Cleansing oil,Milan,Online,25,1700,68,2,0
+2026-04-27,Gift set,Milan,Online,3,702,234,0,0
+2026-04-27,Serum,Marseille,Boutique,20,3660,183,0,0
+2026-04-27,Night cream,Marseille,Boutique,14,2072,148,0,0
+2026-04-27,Eye contour,Marseille,Boutique,11,1298,118,0,0
+2026-04-27,Cleansing oil,Marseille,Boutique,19,1254,66,0,0
+2026-04-27,Gift set,Marseille,Boutique,2,476,238,0,0
+2026-04-27,Serum,Marseille,Online,16,2944,184,1,0
+2026-04-27,Night cream,Marseille,Online,12,1776,148,0,1
+2026-04-27,Eye contour,Marseille,Online,9,1062,118,1,0
+2026-04-27,Cleansing oil,Marseille,Online,12,816,68,1,0
+2026-04-27,Gift set,Marseille,Online,2,468,234,0,0
+2026-04-27,Serum,Lille,Boutique,17,3128,184,0,0
+2026-04-27,Night cream,Lille,Boutique,13,1911,147,0,0
+2026-04-27,Eye contour,Lille,Boutique,10,1200,120,0,0
+2026-04-27,Cleansing oil,Lille,Boutique,15,990,66,0,0
+2026-04-27,Gift set,Lille,Boutique,2,480,240,0,0
+2026-04-27,Serum,Lille,Online,12,2208,184,1,0
+2026-04-27,Night cream,Lille,Online,10,1470,147,1,0
+2026-04-27,Eye contour,Lille,Online,8,944,118,1,0
+2026-04-27,Cleansing oil,Lille,Online,10,660,66,0,0
+2026-04-27,Gift set,Lille,Online,1,238,238,0,0
+2026-05-04,Serum,Paris,Boutique,47,8413,179,1,0
+2026-05-04,Night cream,Paris,Boutique,46,6900,150,1,0
+2026-05-04,Eye contour,Paris,Boutique,30,3540,118,0,0
+2026-05-04,Cleansing oil,Paris,Boutique,55,3630,66,0,0
+2026-05-04,Gift set,Paris,Boutique,7,1659,237,0,0
+2026-05-04,Serum,Paris,Online,48,8688,181,4,0
+2026-05-04,Night cream,Paris,Online,30,4410,147,2,0
+2026-05-04,Eye contour,Paris,Online,25,2975,119,2,0
+2026-05-04,Cleansing oil,Paris,Online,34,2244,66,2,0
+2026-05-04,Gift set,Paris,Online,4,960,240,0,0
+2026-05-04,Serum,Milan,Boutique,43,7783,181,0,2
+2026-05-04,Night cream,Milan,Boutique,48,7152,149,0,0
+2026-05-04,Eye contour,Milan,Boutique,29,3422,118,0,0
+2026-05-04,Cleansing oil,Milan,Boutique,49,3332,68,1,0
+2026-05-04,Gift set,Milan,Boutique,7,1673,239,0,0
+2026-05-04,Serum,Milan,Online,29,5365,185,1,3
+2026-05-04,Night cream,Milan,Online,31,4526,146,2,0
+2026-05-04,Eye contour,Milan,Online,22,2596,118,2,0
+2026-05-04,Cleansing oil,Milan,Online,34,2278,67,3,1
+2026-05-04,Gift set,Milan,Online,5,1180,236,0,0
+2026-05-04,Serum,Marseille,Boutique,21,3801,181,0,0
+2026-05-04,Night cream,Marseille,Boutique,18,2682,149,0,0
+2026-05-04,Eye contour,Marseille,Boutique,11,1309,119,0,0
+2026-05-04,Cleansing oil,Marseille,Boutique,18,1206,67,0,0
+2026-05-04,Gift set,Marseille,Boutique,2,466,233,0,0
+2026-05-04,Serum,Marseille,Online,17,3111,183,1,0
+2026-05-04,Night cream,Marseille,Online,12,1752,146,1,0
+2026-05-04,Eye contour,Marseille,Online,9,1062,118,1,0
+2026-05-04,Cleansing oil,Marseille,Online,12,816,68,1,0
+2026-05-04,Gift set,Marseille,Online,2,476,238,0,0
+2026-05-04,Serum,Lille,Boutique,17,3077,181,0,0
+2026-05-04,Night cream,Lille,Boutique,12,1764,147,0,0
+2026-05-04,Eye contour,Lille,Boutique,8,952,119,0,0
+2026-05-04,Cleansing oil,Lille,Boutique,14,938,67,0,1
+2026-05-04,Gift set,Lille,Boutique,2,470,235,0,0
+2026-05-04,Serum,Lille,Online,12,2196,183,1,0
+2026-05-04,Night cream,Lille,Online,10,1500,150,1,0
+2026-05-04,Eye contour,Lille,Online,6,708,118,0,0
+2026-05-04,Cleansing oil,Lille,Online,12,816,68,1,0
+2026-05-04,Gift set,Lille,Online,1,236,236,0,1
+2026-05-11,Serum,Paris,Boutique,60,10800,180,1,0
+2026-05-11,Night cream,Paris,Boutique,41,5986,146,0,0
+2026-05-11,Eye contour,Paris,Boutique,28,3276,117,1,0
+2026-05-11,Cleansing oil,Paris,Boutique,55,3685,67,1,0
+2026-05-11,Gift set,Paris,Boutique,7,1652,236,0,0
+2026-05-11,Serum,Paris,Online,40,7240,181,2,0
+2026-05-11,Night cream,Paris,Online,33,4917,149,2,0
+2026-05-11,Eye contour,Paris,Online,25,2900,116,1,0
+2026-05-11,Cleansing oil,Paris,Online,36,2376,66,2,0
+2026-05-11,Gift set,Paris,Online,5,1175,235,0,0
+2026-05-11,Serum,Milan,Boutique,27,4941,183,0,3
+2026-05-11,Night cream,Milan,Boutique,30,4500,150,0,0
+2026-05-11,Eye contour,Milan,Boutique,23,2737,119,0,0
+2026-05-11,Cleansing oil,Milan,Boutique,37,2479,67,0,0
+2026-05-11,Gift set,Milan,Boutique,4,944,236,0,0
+2026-05-11,Serum,Milan,Online,19,3496,184,1,3
+2026-05-11,Night cream,Milan,Online,23,3404,148,2,0
+2026-05-11,Eye contour,Milan,Online,15,1800,120,1,0
+2026-05-11,Cleansing oil,Milan,Online,23,1518,66,1,0
+2026-05-11,Gift set,Milan,Online,4,948,237,0,0
+2026-05-11,Serum,Marseille,Boutique,20,3600,180,0,0
+2026-05-11,Night cream,Marseille,Boutique,16,2368,148,0,0
+2026-05-11,Eye contour,Marseille,Boutique,11,1320,120,0,0
+2026-05-11,Cleansing oil,Marseille,Boutique,20,1340,67,0,0
+2026-05-11,Gift set,Marseille,Boutique,3,711,237,0,0
+2026-05-11,Serum,Marseille,Online,16,2944,184,1,0
+2026-05-11,Night cream,Marseille,Online,12,1776,148,1,0
+2026-05-11,Eye contour,Marseille,Online,9,1071,119,1,0
+2026-05-11,Cleansing oil,Marseille,Online,15,1020,68,1,0
+2026-05-11,Gift set,Marseille,Online,2,480,240,0,0
+2026-05-11,Serum,Lille,Boutique,17,3145,185,0,0
+2026-05-11,Night cream,Lille,Boutique,12,1800,150,0,0
+2026-05-11,Eye contour,Lille,Boutique,9,1062,118,0,0
+2026-05-11,Cleansing oil,Lille,Boutique,17,1139,67,0,0
+2026-05-11,Gift set,Lille,Boutique,2,472,236,0,1
+2026-05-11,Serum,Lille,Online,10,1800,180,1,0
+2026-05-11,Night cream,Lille,Online,10,1500,150,1,0
+2026-05-11,Eye contour,Lille,Online,6,714,119,0,0
+2026-05-11,Cleansing oil,Lille,Online,10,660,66,1,0
+2026-05-11,Gift set,Lille,Online,1,238,238,0,0
+2026-05-18,Serum,Paris,Boutique,75,13650,182,1,0
+2026-05-18,Night cream,Paris,Boutique,65,9750,150,1,0
+2026-05-18,Eye contour,Paris,Boutique,41,4879,119,0,0
+2026-05-18,Cleansing oil,Paris,Boutique,67,4422,66,1,0
+2026-05-18,Gift set,Paris,Boutique,11,2563,233,0,0
+2026-05-18,Serum,Paris,Online,59,10915,185,4,0
+2026-05-18,Night cream,Paris,Online,49,7203,147,2,0
+2026-05-18,Eye contour,Paris,Online,33,3927,119,2,0
+2026-05-18,Cleansing oil,Paris,Online,48,3216,67,4,1
+2026-05-18,Gift set,Paris,Online,6,1398,233,0,1
+2026-05-18,Serum,Milan,Boutique,27,4887,181,0,2
+2026-05-18,Night cream,Milan,Boutique,31,4619,149,0,0
+2026-05-18,Eye contour,Milan,Boutique,23,2737,119,0,0
+2026-05-18,Cleansing oil,Milan,Boutique,36,2376,66,0,0
+2026-05-18,Gift set,Milan,Boutique,4,960,240,0,0
+2026-05-18,Serum,Milan,Online,16,2944,184,1,4
+2026-05-18,Night cream,Milan,Online,22,3256,148,1,0
+2026-05-18,Eye contour,Milan,Online,15,1755,117,1,0
+2026-05-18,Cleansing oil,Milan,Online,26,1768,68,2,0
+2026-05-18,Gift set,Milan,Online,4,956,239,0,0
+2026-05-18,Serum,Marseille,Boutique,26,4680,180,0,0
+2026-05-18,Night cream,Marseille,Boutique,25,3750,150,0,0
+2026-05-18,Eye contour,Marseille,Boutique,16,1872,117,0,0
+2026-05-18,Cleansing oil,Marseille,Boutique,23,1564,68,0,0
+2026-05-18,Gift set,Marseille,Boutique,3,705,235,0,1
+2026-05-18,Serum,Marseille,Online,24,4440,185,1,0
+2026-05-18,Night cream,Marseille,Online,17,2482,146,1,0
+2026-05-18,Eye contour,Marseille,Online,11,1309,119,1,0
+2026-05-18,Cleansing oil,Marseille,Online,20,1360,68,1,0
+2026-05-18,Gift set,Marseille,Online,2,478,239,0,0
+2026-05-18,Serum,Lille,Boutique,25,4625,185,0,0
+2026-05-18,Night cream,Lille,Boutique,21,3150,150,0,0
+2026-05-18,Eye contour,Lille,Boutique,13,1521,117,0,0
+2026-05-18,Cleansing oil,Lille,Boutique,23,1541,67,0,0
+2026-05-18,Gift set,Lille,Boutique,3,714,238,0,0
+2026-05-18,Serum,Lille,Online,17,3060,180,1,0
+2026-05-18,Night cream,Lille,Online,14,2086,149,1,0
+2026-05-18,Eye contour,Lille,Online,8,944,118,0,1
+2026-05-18,Cleansing oil,Lille,Online,14,938,67,1,0
+2026-05-18,Gift set,Lille,Online,2,468,234,0,0
+2026-05-25,Serum,Paris,Boutique,59,10797,183,1,0
+2026-05-25,Night cream,Paris,Boutique,38,5586,147,0,1
+2026-05-25,Eye contour,Paris,Boutique,29,3422,118,0,0
+2026-05-25,Cleansing oil,Paris,Boutique,52,3432,66,1,0
+2026-05-25,Gift set,Paris,Boutique,7,1631,233,0,0
+2026-05-25,Serum,Paris,Online,38,7030,185,2,0
+2026-05-25,Night cream,Paris,Online,29,4234,146,1,0
+2026-05-25,Eye contour,Paris,Online,22,2618,119,2,0
+2026-05-25,Cleansing oil,Paris,Online,35,2380,68,2,0
+2026-05-25,Gift set,Paris,Online,5,1180,236,0,0
+2026-05-25,Serum,Milan,Boutique,26,4810,185,0,3
+2026-05-25,Night cream,Milan,Boutique,33,4851,147,0,0
+2026-05-25,Eye contour,Milan,Boutique,20,2360,118,0,0
+2026-05-25,Cleansing oil,Milan,Boutique,34,2244,66,0,0
+2026-05-25,Gift set,Milan,Boutique,5,1170,234,0,0
+2026-05-25,Serum,Milan,Online,19,3439,181,1,3
+2026-05-25,Night cream,Milan,Online,24,3504,146,2,0
+2026-05-25,Eye contour,Milan,Online,16,1904,119,1,0
+2026-05-25,Cleansing oil,Milan,Online,23,1541,67,1,0
+2026-05-25,Gift set,Milan,Online,3,711,237,0,0
+2026-05-25,Serum,Marseille,Boutique,25,4625,185,0,0
+2026-05-25,Night cream,Marseille,Boutique,15,2250,150,0,0
+2026-05-25,Eye contour,Marseille,Boutique,12,1428,119,0,0
+2026-05-25,Cleansing oil,Marseille,Boutique,21,1428,68,0,0
+2026-05-25,Gift set,Marseille,Boutique,2,466,233,0,0
+2026-05-25,Serum,Marseille,Online,15,2745,183,1,0
+2026-05-25,Night cream,Marseille,Online,14,2100,150,1,0
+2026-05-25,Eye contour,Marseille,Online,9,1053,117,1,0
+2026-05-25,Cleansing oil,Marseille,Online,13,884,68,1,0
+2026-05-25,Gift set,Marseille,Online,2,472,236,0,0
+2026-05-25,Serum,Lille,Boutique,17,3077,181,0,0
+2026-05-25,Night cream,Lille,Boutique,14,2086,149,0,1
+2026-05-25,Eye contour,Lille,Boutique,9,1071,119,0,0
+2026-05-25,Cleansing oil,Lille,Boutique,13,884,68,0,0
+2026-05-25,Gift set,Lille,Boutique,2,468,234,0,0
+2026-05-25,Serum,Lille,Online,14,2562,183,1,0
+2026-05-25,Night cream,Lille,Online,10,1470,147,0,0
+2026-05-25,Eye contour,Lille,Online,8,936,117,1,0
+2026-05-25,Cleansing oil,Lille,Online,12,792,66,1,0
+2026-05-25,Gift set,Lille,Online,1,237,237,0,1
+2026-06-01,Serum,Paris,Boutique,55,9955,181,0,0
+2026-06-01,Night cream,Paris,Boutique,44,6468,147,1,0
+2026-06-01,Eye contour,Paris,Boutique,30,3540,118,0,0
+2026-06-01,Cleansing oil,Paris,Boutique,43,2881,67,1,0
+2026-06-01,Gift set,Paris,Boutique,7,1652,236,0,0
+2026-06-01,Serum,Paris,Online,45,8145,181,3,0
+2026-06-01,Night cream,Paris,Online,36,5292,147,3,0
+2026-06-01,Eye contour,Paris,Online,23,2714,118,1,0
+2026-06-01,Cleansing oil,Paris,Online,36,2376,66,2,0
+2026-06-01,Gift set,Paris,Online,4,944,236,0,0
+2026-06-01,Serum,Milan,Boutique,41,7380,180,0,0
+2026-06-01,Night cream,Milan,Boutique,33,4851,147,1,0
+2026-06-01,Eye contour,Milan,Boutique,20,2360,118,0,0
+2026-06-01,Cleansing oil,Milan,Boutique,35,2345,67,0,0
+2026-06-01,Gift set,Milan,Boutique,4,956,239,0,0
+2026-06-01,Serum,Milan,Online,29,5365,185,2,0
+2026-06-01,Night cream,Milan,Online,22,3256,148,1,0
+2026-06-01,Eye contour,Milan,Online,16,1872,117,1,0
+2026-06-01,Cleansing oil,Milan,Online,26,1742,67,1,0
+2026-06-01,Gift set,Milan,Online,4,952,238,0,0
+2026-06-01,Serum,Marseille,Boutique,21,3780,180,0,0
+2026-06-01,Night cream,Marseille,Boutique,18,2664,148,0,0
+2026-06-01,Eye contour,Marseille,Boutique,14,1680,120,0,0
+2026-06-01,Cleansing oil,Marseille,Boutique,18,1224,68,0,0
+2026-06-01,Gift set,Marseille,Boutique,3,717,239,0,0
+2026-06-01,Serum,Marseille,Online,17,3077,181,1,0
+2026-06-01,Night cream,Marseille,Online,13,1924,148,1,0
+2026-06-01,Eye contour,Marseille,Online,8,952,119,0,1
+2026-06-01,Cleansing oil,Marseille,Online,15,990,66,1,0
+2026-06-01,Gift set,Marseille,Online,2,472,236,0,0
+2026-06-01,Serum,Lille,Boutique,19,3477,183,0,0
+2026-06-01,Night cream,Lille,Boutique,10,1490,149,0,0
+2026-06-01,Eye contour,Lille,Boutique,9,1062,118,0,0
+2026-06-01,Cleansing oil,Lille,Boutique,15,1020,68,0,0
+2026-06-01,Gift set,Lille,Boutique,2,478,239,0,0
+2026-06-01,Serum,Lille,Online,12,2208,184,1,0
+2026-06-01,Night cream,Lille,Online,10,1490,149,1,0
+2026-06-01,Eye contour,Lille,Online,6,702,117,0,1
+2026-06-01,Cleansing oil,Lille,Online,12,804,67,1,0
+2026-06-01,Gift set,Lille,Online,2,470,235,0,0
+2026-06-08,Serum,Paris,Boutique,54,9936,184,1,0
+2026-06-08,Night cream,Paris,Boutique,42,6216,148,0,0
+2026-06-08,Eye contour,Paris,Boutique,30,3570,119,0,0
+2026-06-08,Cleansing oil,Paris,Boutique,56,3808,68,1,0
+2026-06-08,Gift set,Paris,Boutique,6,1434,239,0,1
+2026-06-08,Serum,Paris,Online,43,7912,184,3,0
+2026-06-08,Night cream,Paris,Online,34,5066,149,1,0
+2026-06-08,Eye contour,Paris,Online,21,2478,118,2,1
+2026-06-08,Cleansing oil,Paris,Online,36,2412,67,2,0
+2026-06-08,Gift set,Paris,Online,5,1165,233,0,0
+2026-06-08,Serum,Milan,Boutique,39,7020,180,0,0
+2026-06-08,Night cream,Milan,Boutique,33,4818,146,0,0
+2026-06-08,Eye contour,Milan,Boutique,22,2596,118,0,0
+2026-06-08,Cleansing oil,Milan,Boutique,37,2516,68,0,0
+2026-06-08,Gift set,Milan,Boutique,5,1165,233,0,0
+2026-06-08,Serum,Milan,Online,30,5430,181,2,0
+2026-06-08,Night cream,Milan,Online,25,3700,148,2,0
+2026-06-08,Eye contour,Milan,Online,16,1888,118,1,0
+2026-06-08,Cleansing oil,Milan,Online,21,1386,66,1,1
+2026-06-08,Gift set,Milan,Online,3,714,238,0,0
+2026-06-08,Serum,Marseille,Boutique,35,6475,185,0,0
+2026-06-08,Night cream,Marseille,Boutique,24,3504,146,0,0
+2026-06-08,Eye contour,Marseille,Boutique,19,2242,118,0,0
+2026-06-08,Cleansing oil,Marseille,Boutique,29,1943,67,0,0
+2026-06-08,Gift set,Marseille,Boutique,3,708,236,0,0
+2026-06-08,Serum,Marseille,Online,24,4320,180,1,0
+2026-06-08,Night cream,Marseille,Online,20,2980,149,1,0
+2026-06-08,Eye contour,Marseille,Online,11,1287,117,1,0
+2026-06-08,Cleansing oil,Marseille,Online,21,1407,67,1,0
+2026-06-08,Gift set,Marseille,Online,3,699,233,0,0
+2026-06-08,Serum,Lille,Boutique,18,3258,181,0,0
+2026-06-08,Night cream,Lille,Boutique,14,2100,150,0,0
+2026-06-08,Eye contour,Lille,Boutique,9,1053,117,0,0
+2026-06-08,Cleansing oil,Lille,Boutique,15,990,66,0,0
+2026-06-08,Gift set,Lille,Boutique,2,472,236,0,0
+2026-06-08,Serum,Lille,Online,12,2160,180,1,0
+2026-06-08,Night cream,Lille,Online,10,1470,147,1,0
+2026-06-08,Eye contour,Lille,Online,5,600,120,0,0
+2026-06-08,Cleansing oil,Lille,Online,13,884,68,1,0
+2026-06-08,Gift set,Lille,Online,1,237,237,0,0
+2026-06-15,Serum,Paris,Boutique,59,10620,180,0,0
+2026-06-15,Night cream,Paris,Boutique,41,6027,147,0,0
+2026-06-15,Eye contour,Paris,Boutique,30,3540,118,1,0
+2026-06-15,Cleansing oil,Paris,Boutique,51,3468,68,1,0
+2026-06-15,Gift set,Paris,Boutique,7,1680,240,0,0
+2026-06-15,Serum,Paris,Online,38,6954,183,2,0
+2026-06-15,Night cream,Paris,Online,31,4557,147,2,0
+2026-06-15,Eye contour,Paris,Online,21,2478,118,1,0
+2026-06-15,Cleansing oil,Paris,Online,39,2574,66,3,0
+2026-06-15,Gift set,Paris,Online,5,1175,235,0,0
+2026-06-15,Serum,Milan,Boutique,40,7240,181,1,0
+2026-06-15,Night cream,Milan,Boutique,32,4672,146,0,0
+2026-06-15,Eye contour,Milan,Boutique,23,2737,119,0,0
+2026-06-15,Cleansing oil,Milan,Boutique,31,2046,66,0,0
+2026-06-15,Gift set,Milan,Boutique,4,956,239,0,0
+2026-06-15,Serum,Milan,Online,34,6222,183,2,0
+2026-06-15,Night cream,Milan,Online,22,3234,147,2,0
+2026-06-15,Eye contour,Milan,Online,17,2006,118,1,0
+2026-06-15,Cleansing oil,Milan,Online,26,1742,67,1,0
+2026-06-15,Gift set,Milan,Online,3,711,237,0,0
+2026-06-15,Serum,Marseille,Boutique,31,5642,182,0,0
+2026-06-15,Night cream,Marseille,Boutique,25,3700,148,0,0
+2026-06-15,Eye contour,Marseille,Boutique,18,2106,117,0,0
+2026-06-15,Cleansing oil,Marseille,Boutique,32,2144,67,0,0
+2026-06-15,Gift set,Marseille,Boutique,4,932,233,0,0
+2026-06-15,Serum,Marseille,Online,20,3640,182,1,0
+2026-06-15,Night cream,Marseille,Online,20,2960,148,1,0
+2026-06-15,Eye contour,Marseille,Online,13,1521,117,1,0
+2026-06-15,Cleansing oil,Marseille,Online,20,1360,68,1,0
+2026-06-15,Gift set,Marseille,Online,3,708,236,0,0
+2026-06-15,Serum,Lille,Boutique,15,2700,180,0,0
+2026-06-15,Night cream,Lille,Boutique,12,1752,146,0,0
+2026-06-15,Eye contour,Lille,Boutique,9,1071,119,0,0
+2026-06-15,Cleansing oil,Lille,Boutique,16,1056,66,0,0
+2026-06-15,Gift set,Lille,Boutique,2,466,233,0,0
+2026-06-15,Serum,Lille,Online,14,2576,184,1,0
+2026-06-15,Night cream,Lille,Online,9,1332,148,1,0
+2026-06-15,Eye contour,Lille,Online,7,833,119,1,0
+2026-06-15,Cleansing oil,Lille,Online,11,726,66,0,0
+2026-06-15,Gift set,Lille,Online,1,233,233,0,0
+2026-06-22,Serum,Paris,Boutique,52,9464,182,0,1
+2026-06-22,Night cream,Paris,Boutique,42,6174,147,1,0
+2026-06-22,Eye contour,Paris,Boutique,28,3276,117,0,0
+2026-06-22,Cleansing oil,Paris,Boutique,52,3432,66,1,0
+2026-06-22,Gift set,Paris,Boutique,7,1659,237,0,0
+2026-06-22,Serum,Paris,Online,46,8280,180,3,0
+2026-06-22,Night cream,Paris,Online,39,5694,146,3,0
+2026-06-22,Eye contour,Paris,Online,19,2242,118,1,1
+2026-06-22,Cleansing oil,Paris,Online,36,2412,67,3,0
+2026-06-22,Gift set,Paris,Online,5,1180,236,0,0
+2026-06-22,Serum,Milan,Boutique,44,8008,182,0,0
+2026-06-22,Night cream,Milan,Boutique,29,4292,148,0,1
+2026-06-22,Eye contour,Milan,Boutique,22,2596,118,0,0
+2026-06-22,Cleansing oil,Milan,Boutique,36,2412,67,0,0
+2026-06-22,Gift set,Milan,Boutique,5,1200,240,0,0
+2026-06-22,Serum,Milan,Online,34,6188,182,2,0
+2026-06-22,Night cream,Milan,Online,28,4144,148,1,0
+2026-06-22,Eye contour,Milan,Online,17,2040,120,1,0
+2026-06-22,Cleansing oil,Milan,Online,27,1782,66,2,0
+2026-06-22,Gift set,Milan,Online,3,714,238,0,0
+2026-06-22,Serum,Marseille,Boutique,29,5336,184,0,0
+2026-06-22,Night cream,Marseille,Boutique,25,3650,146,0,0
+2026-06-22,Eye contour,Marseille,Boutique,16,1920,120,0,0
+2026-06-22,Cleansing oil,Marseille,Boutique,26,1742,67,0,0
+2026-06-22,Gift set,Marseille,Boutique,4,944,236,0,0
+2026-06-22,Serum,Marseille,Online,23,4255,185,1,0
+2026-06-22,Night cream,Marseille,Online,18,2700,150,1,0
+2026-06-22,Eye contour,Marseille,Online,14,1638,117,1,0
+2026-06-22,Cleansing oil,Marseille,Online,19,1292,68,1,0
+2026-06-22,Gift set,Marseille,Online,3,702,234,0,0
+2026-06-22,Serum,Lille,Boutique,15,2700,180,0,0
+2026-06-22,Night cream,Lille,Boutique,14,2044,146,0,0
+2026-06-22,Eye contour,Lille,Boutique,9,1071,119,0,0
+2026-06-22,Cleansing oil,Lille,Boutique,15,1020,68,0,0
+2026-06-22,Gift set,Lille,Boutique,2,476,238,0,0
+2026-06-22,Serum,Lille,Online,13,2340,180,1,0
+2026-06-22,Night cream,Lille,Online,10,1480,148,1,0
+2026-06-22,Eye contour,Lille,Online,7,833,119,0,0
+2026-06-22,Cleansing oil,Lille,Online,12,804,67,1,0
+2026-06-22,Gift set,Lille,Online,1,234,234,0,0
+2026-06-29,Serum,Paris,Boutique,73,13213,181,0,0
+2026-06-29,Night cream,Paris,Boutique,60,8760,146,0,0
+2026-06-29,Eye contour,Paris,Boutique,43,5031,117,0,0
+2026-06-29,Cleansing oil,Paris,Boutique,74,4884,66,1,0
+2026-06-29,Gift set,Paris,Boutique,9,2097,233,0,0
+2026-06-29,Serum,Paris,Online,40,7240,181,3,0
+2026-06-29,Night cream,Paris,Online,34,4998,147,2,0
+2026-06-29,Eye contour,Paris,Online,25,2925,117,2,0
+2026-06-29,Cleansing oil,Paris,Online,41,2747,67,2,0
+2026-06-29,Gift set,Paris,Online,5,1195,239,0,0
+2026-06-29,Serum,Milan,Boutique,40,7320,183,0,0
+2026-06-29,Night cream,Milan,Boutique,31,4588,148,0,0
+2026-06-29,Eye contour,Milan,Boutique,16,1904,119,0,0
+2026-06-29,Cleansing oil,Milan,Boutique,33,2211,67,0,0
+2026-06-29,Gift set,Milan,Boutique,4,932,233,0,0
+2026-06-29,Serum,Milan,Online,33,6039,183,2,0
+2026-06-29,Night cream,Milan,Online,24,3528,147,1,0
+2026-06-29,Eye contour,Milan,Online,16,1888,118,1,0
+2026-06-29,Cleansing oil,Milan,Online,24,1608,67,2,0
+2026-06-29,Gift set,Milan,Online,3,714,238,0,0
+2026-06-29,Serum,Marseille,Boutique,29,5278,182,0,0
+2026-06-29,Night cream,Marseille,Boutique,24,3504,146,0,0
+2026-06-29,Eye contour,Marseille,Boutique,15,1755,117,0,1
+2026-06-29,Cleansing oil,Marseille,Boutique,30,1980,66,1,0
+2026-06-29,Gift set,Marseille,Boutique,3,708,236,0,0
+2026-06-29,Serum,Marseille,Online,21,3801,181,1,0
+2026-06-29,Night cream,Marseille,Online,17,2516,148,1,1
+2026-06-29,Eye contour,Marseille,Online,12,1404,117,1,0
+2026-06-29,Cleansing oil,Marseille,Online,23,1541,67,1,0
+2026-06-29,Gift set,Marseille,Online,3,708,236,0,0
+2026-06-29,Serum,Lille,Boutique,19,3439,181,0,0
+2026-06-29,Night cream,Lille,Boutique,12,1764,147,0,0
+2026-06-29,Eye contour,Lille,Boutique,9,1071,119,0,0
+2026-06-29,Cleansing oil,Lille,Boutique,14,938,67,0,1
+2026-06-29,Gift set,Lille,Boutique,2,480,240,0,0
+2026-06-29,Serum,Lille,Online,12,2220,185,1,1
+2026-06-29,Night cream,Lille,Online,9,1332,148,1,0
+2026-06-29,Eye contour,Lille,Online,6,708,118,0,0
+2026-06-29,Cleansing oil,Lille,Online,10,660,66,1,1
+2026-06-29,Gift set,Lille,Online,2,476,238,0,0
+2026-07-06,Serum,Paris,Boutique,72,13248,184,0,0
+2026-07-06,Night cream,Paris,Boutique,53,7791,147,1,0
+2026-07-06,Eye contour,Paris,Boutique,40,4800,120,0,0
+2026-07-06,Cleansing oil,Paris,Boutique,62,4092,66,0,0
+2026-07-06,Gift set,Paris,Boutique,8,1912,239,0,1
+2026-07-06,Serum,Paris,Online,39,7215,185,2,0
+2026-07-06,Night cream,Paris,Online,30,4500,150,2,0
+2026-07-06,Eye contour,Paris,Online,24,2808,117,2,0
+2026-07-06,Cleansing oil,Paris,Online,41,2706,66,2,0
+2026-07-06,Gift set,Paris,Online,5,1200,240,0,0
+2026-07-06,Serum,Milan,Boutique,38,6954,183,0,0
+2026-07-06,Night cream,Milan,Boutique,30,4440,148,1,0
+2026-07-06,Eye contour,Milan,Boutique,25,2975,119,0,0
+2026-07-06,Cleansing oil,Milan,Boutique,39,2613,67,0,0
+2026-07-06,Gift set,Milan,Boutique,5,1180,236,0,0
+2026-07-06,Serum,Milan,Online,31,5580,180,1,0
+2026-07-06,Night cream,Milan,Online,21,3129,149,1,0
+2026-07-06,Eye contour,Milan,Online,16,1872,117,1,0
+2026-07-06,Cleansing oil,Milan,Online,26,1716,66,2,0
+2026-07-06,Gift set,Milan,Online,3,705,235,0,0
+2026-07-06,Serum,Marseille,Boutique,27,4887,181,0,0
+2026-07-06,Night cream,Marseille,Boutique,25,3700,148,0,0
+2026-07-06,Eye contour,Marseille,Boutique,16,1888,118,0,0
+2026-07-06,Cleansing oil,Marseille,Boutique,30,2010,67,0,0
+2026-07-06,Gift set,Marseille,Boutique,4,956,239,0,0
+2026-07-06,Serum,Marseille,Online,23,4232,184,2,0
+2026-07-06,Night cream,Marseille,Online,20,2920,146,1,0
+2026-07-06,Eye contour,Marseille,Online,13,1534,118,1,0
+2026-07-06,Cleansing oil,Marseille,Online,23,1541,67,1,0
+2026-07-06,Gift set,Marseille,Online,3,717,239,0,0
+2026-07-06,Serum,Lille,Boutique,16,2896,181,0,0
+2026-07-06,Night cream,Lille,Boutique,14,2044,146,0,0
+2026-07-06,Eye contour,Lille,Boutique,8,936,117,0,0
+2026-07-06,Cleansing oil,Lille,Boutique,17,1139,67,0,0
+2026-07-06,Gift set,Lille,Boutique,2,474,237,0,0
+2026-07-06,Serum,Lille,Online,12,2196,183,1,0
+2026-07-06,Night cream,Lille,Online,10,1460,146,0,0
+2026-07-06,Eye contour,Lille,Online,6,714,119,0,0
+2026-07-06,Cleansing oil,Lille,Online,10,660,66,1,0
+2026-07-06,Gift set,Lille,Online,2,472,236,0,0
+2026-07-13,Serum,Paris,Boutique,74,13320,180,1,0
+2026-07-13,Night cream,Paris,Boutique,61,9089,149,1,0
+2026-07-13,Eye contour,Paris,Boutique,40,4720,118,0,0
+2026-07-13,Cleansing oil,Paris,Boutique,64,4352,68,1,0
+2026-07-13,Gift set,Paris,Boutique,9,2097,233,0,0
+2026-07-13,Serum,Paris,Online,43,7869,183,3,0
+2026-07-13,Night cream,Paris,Online,38,5624,148,2,0
+2026-07-13,Eye contour,Paris,Online,25,2925,117,2,0
+2026-07-13,Cleansing oil,Paris,Online,31,2077,67,2,0
+2026-07-13,Gift set,Paris,Online,5,1170,234,0,0
+2026-07-13,Serum,Milan,Boutique,39,7176,184,0,0
+2026-07-13,Night cream,Milan,Boutique,33,4884,148,0,0
+2026-07-13,Eye contour,Milan,Boutique,26,3068,118,0,0
+2026-07-13,Cleansing oil,Milan,Boutique,39,2574,66,0,0
+2026-07-13,Gift set,Milan,Boutique,5,1175,235,0,0
+2026-07-13,Serum,Milan,Online,30,5520,184,2,0
+2026-07-13,Night cream,Milan,Online,27,3969,147,2,0
+2026-07-13,Eye contour,Milan,Online,16,1904,119,1,0
+2026-07-13,Cleansing oil,Milan,Online,23,1541,67,1,0
+2026-07-13,Gift set,Milan,Online,3,711,237,0,0
+2026-07-13,Serum,Marseille,Boutique,29,5336,184,0,0
+2026-07-13,Night cream,Marseille,Boutique,26,3822,147,0,0
+2026-07-13,Eye contour,Marseille,Boutique,17,2023,119,0,0
+2026-07-13,Cleansing oil,Marseille,Boutique,29,1914,66,0,0
+2026-07-13,Gift set,Marseille,Boutique,4,944,236,0,0
+2026-07-13,Serum,Marseille,Online,24,4344,181,1,0
+2026-07-13,Night cream,Marseille,Online,20,2940,147,1,0
+2026-07-13,Eye contour,Marseille,Online,11,1287,117,1,1
+2026-07-13,Cleansing oil,Marseille,Online,22,1452,66,1,0
+2026-07-13,Gift set,Marseille,Online,3,702,234,0,0
+2026-07-13,Serum,Lille,Boutique,19,3439,181,0,0
+2026-07-13,Night cream,Lille,Boutique,13,1911,147,0,0
+2026-07-13,Eye contour,Lille,Boutique,9,1071,119,0,0
+2026-07-13,Cleansing oil,Lille,Boutique,17,1139,67,0,0
+2026-07-13,Gift set,Lille,Boutique,2,480,240,0,0
+2026-07-13,Serum,Lille,Online,13,2379,183,1,0
+2026-07-13,Night cream,Lille,Online,10,1480,148,1,0
+2026-07-13,Eye contour,Lille,Online,8,944,118,1,0
+2026-07-13,Cleansing oil,Lille,Online,11,737,67,1,0
+2026-07-13,Gift set,Lille,Online,1,236,236,0,0
+2026-07-20,Serum,Paris,Boutique,73,13286,182,1,0
+2026-07-20,Night cream,Paris,Boutique,70,10220,146,0,0
+2026-07-20,Eye contour,Paris,Boutique,45,5355,119,1,0
+2026-07-20,Cleansing oil,Paris,Boutique,73,4891,67,0,0
+2026-07-20,Gift set,Paris,Boutique,9,2142,238,0,0
+2026-07-20,Serum,Paris,Online,43,7740,180,2,0
+2026-07-20,Night cream,Paris,Online,33,4917,149,2,0
+2026-07-20,Eye contour,Paris,Online,23,2737,119,1,0
+2026-07-20,Cleansing oil,Paris,Online,33,2178,66,2,0
+2026-07-20,Gift set,Paris,Online,5,1180,236,0,0
+2026-07-20,Serum,Milan,Boutique,40,7400,185,0,0
+2026-07-20,Night cream,Milan,Boutique,31,4619,149,1,0
+2026-07-20,Eye contour,Milan,Boutique,19,2223,117,0,0
+2026-07-20,Cleansing oil,Milan,Boutique,36,2376,66,1,0
+2026-07-20,Gift set,Milan,Boutique,5,1170,234,0,0
+2026-07-20,Serum,Milan,Online,27,4941,183,1,0
+2026-07-20,Night cream,Milan,Online,22,3278,149,1,0
+2026-07-20,Eye contour,Milan,Online,18,2160,120,1,0
+2026-07-20,Cleansing oil,Milan,Online,24,1632,68,1,0
+2026-07-20,Gift set,Milan,Online,3,720,240,0,0
+2026-07-20,Serum,Marseille,Boutique,31,5642,182,0,0
+2026-07-20,Night cream,Marseille,Boutique,25,3650,146,0,0
+2026-07-20,Eye contour,Marseille,Boutique,16,1888,118,0,0
+2026-07-20,Cleansing oil,Marseille,Boutique,24,1584,66,0,0
+2026-07-20,Gift set,Marseille,Boutique,4,948,237,0,0
+2026-07-20,Serum,Marseille,Online,21,3801,181,1,0
+2026-07-20,Night cream,Marseille,Online,17,2550,150,1,0
+2026-07-20,Eye contour,Marseille,Online,14,1652,118,1,0
+2026-07-20,Cleansing oil,Marseille,Online,23,1518,66,1,0
+2026-07-20,Gift set,Marseille,Online,3,702,234,0,0
+2026-07-20,Serum,Lille,Boutique,18,3294,183,0,0
+2026-07-20,Night cream,Lille,Boutique,13,1937,149,0,0
+2026-07-20,Eye contour,Lille,Boutique,10,1190,119,0,0
+2026-07-20,Cleansing oil,Lille,Boutique,15,1020,68,0,0
+2026-07-20,Gift set,Lille,Boutique,2,470,235,0,0
+2026-07-20,Serum,Lille,Online,13,2366,182,1,0
+2026-07-20,Night cream,Lille,Online,11,1628,148,1,0
+2026-07-20,Eye contour,Lille,Online,5,585,117,0,0
+2026-07-20,Cleansing oil,Lille,Online,11,748,68,1,1
+2026-07-20,Gift set,Lille,Online,1,238,238,0,0
+2026-07-27,Serum,Paris,Boutique,74,13320,180,1,0
+2026-07-27,Night cream,Paris,Boutique,57,8436,148,0,0
+2026-07-27,Eye contour,Paris,Boutique,37,4403,119,1,1
+2026-07-27,Cleansing oil,Paris,Boutique,62,4092,66,1,0
+2026-07-27,Gift set,Paris,Boutique,9,2106,234,0,0
+2026-07-27,Serum,Paris,Online,40,7280,182,2,0
+2026-07-27,Night cream,Paris,Online,34,5066,149,2,0
+2026-07-27,Eye contour,Paris,Online,23,2691,117,1,0
+2026-07-27,Cleansing oil,Paris,Online,38,2508,66,2,0
+2026-07-27,Gift set,Paris,Online,5,1190,238,0,0
+2026-07-27,Serum,Milan,Boutique,40,7280,182,0,0
+2026-07-27,Night cream,Milan,Boutique,32,4672,146,1,0
+2026-07-27,Eye contour,Milan,Boutique,23,2760,120,0,0
+2026-07-27,Cleansing oil,Milan,Boutique,37,2516,68,0,0
+2026-07-27,Gift set,Milan,Boutique,5,1185,237,0,0
+2026-07-27,Serum,Milan,Online,32,5824,182,2,0
+2026-07-27,Night cream,Milan,Online,28,4144,148,2,0
+2026-07-27,Eye contour,Milan,Online,16,1872,117,1,0
+2026-07-27,Cleansing oil,Milan,Online,22,1452,66,2,1
+2026-07-27,Gift set,Milan,Online,4,932,233,0,0
+2026-07-27,Serum,Marseille,Boutique,31,5580,180,0,0
+2026-07-27,Night cream,Marseille,Boutique,24,3576,149,0,0
+2026-07-27,Eye contour,Marseille,Boutique,16,1904,119,0,0
+2026-07-27,Cleansing oil,Marseille,Boutique,24,1584,66,0,0
+2026-07-27,Gift set,Marseille,Boutique,4,944,236,0,0
+2026-07-27,Serum,Marseille,Online,22,4026,183,1,0
+2026-07-27,Night cream,Marseille,Online,19,2831,149,1,0
+2026-07-27,Eye contour,Marseille,Online,12,1404,117,1,0
+2026-07-27,Cleansing oil,Marseille,Online,22,1452,66,2,0
+2026-07-27,Gift set,Marseille,Online,3,702,234,0,1
+2026-07-27,Serum,Lille,Boutique,11,1991,181,0,0
+2026-07-27,Night cream,Lille,Boutique,9,1323,147,0,0
+2026-07-27,Eye contour,Lille,Boutique,6,714,119,0,0
+2026-07-27,Cleansing oil,Lille,Boutique,10,680,68,0,0
+2026-07-27,Gift set,Lille,Boutique,1,238,238,0,0
+2026-07-27,Serum,Lille,Online,9,1647,183,0,0
+2026-07-27,Night cream,Lille,Online,7,1029,147,0,0
+2026-07-27,Eye contour,Lille,Online,4,468,117,0,0
+2026-07-27,Cleansing oil,Lille,Online,7,462,66,0,0
+2026-07-27,Gift set,Lille,Online,1,238,238,0,0
+2026-08-03,Serum,Paris,Boutique,78,14430,185,0,0
+2026-08-03,Night cream,Paris,Boutique,61,9150,150,1,0
+2026-08-03,Eye contour,Paris,Boutique,43,5031,117,1,0
+2026-08-03,Cleansing oil,Paris,Boutique,54,3564,66,0,1
+2026-08-03,Gift set,Paris,Boutique,8,1880,235,0,1
+2026-08-03,Serum,Paris,Online,45,8145,181,3,0
+2026-08-03,Night cream,Paris,Online,33,4818,146,2,0
+2026-08-03,Eye contour,Paris,Online,25,2925,117,1,0
+2026-08-03,Cleansing oil,Paris,Online,35,2310,66,2,0
+2026-08-03,Gift set,Paris,Online,5,1175,235,0,0
+2026-08-03,Serum,Milan,Boutique,24,4320,180,0,0
+2026-08-03,Night cream,Milan,Boutique,17,2550,150,0,0
+2026-08-03,Eye contour,Milan,Boutique,14,1666,119,0,0
+2026-08-03,Cleansing oil,Milan,Boutique,16,1072,67,0,0
+2026-08-03,Gift set,Milan,Boutique,3,699,233,0,0
+2026-08-03,Serum,Milan,Online,17,3094,182,1,0
+2026-08-03,Night cream,Milan,Online,13,1924,148,1,0
+2026-08-03,Eye contour,Milan,Online,9,1062,118,1,0
+2026-08-03,Cleansing oil,Milan,Online,15,1005,67,1,0
+2026-08-03,Gift set,Milan,Online,2,468,234,0,0
+2026-08-03,Serum,Marseille,Boutique,30,5400,180,0,0
+2026-08-03,Night cream,Marseille,Boutique,24,3576,149,0,0
+2026-08-03,Eye contour,Marseille,Boutique,16,1872,117,0,0
+2026-08-03,Cleansing oil,Marseille,Boutique,29,1972,68,0,0
+2026-08-03,Gift set,Marseille,Boutique,3,705,235,0,0
+2026-08-03,Serum,Marseille,Online,19,3496,184,1,1
+2026-08-03,Night cream,Marseille,Online,20,2940,147,1,0
+2026-08-03,Eye contour,Marseille,Online,13,1547,119,1,0
+2026-08-03,Cleansing oil,Marseille,Online,22,1474,67,1,0
+2026-08-03,Gift set,Marseille,Online,3,705,235,0,0
+2026-08-03,Serum,Lille,Boutique,11,2024,184,0,0
+2026-08-03,Night cream,Lille,Boutique,9,1341,149,0,0
+2026-08-03,Eye contour,Lille,Boutique,7,819,117,0,0
+2026-08-03,Cleansing oil,Lille,Boutique,10,670,67,0,0
+2026-08-03,Gift set,Lille,Boutique,1,237,237,0,0
+2026-08-03,Serum,Lille,Online,8,1448,181,0,0
+2026-08-03,Night cream,Lille,Online,7,1022,146,1,0
+2026-08-03,Eye contour,Lille,Online,4,468,117,0,0
+2026-08-03,Cleansing oil,Lille,Online,8,528,66,1,0
+2026-08-03,Gift set,Lille,Online,1,238,238,0,0
+2026-08-10,Serum,Paris,Boutique,61,11102,182,1,0
+2026-08-10,Night cream,Paris,Boutique,62,9176,148,0,0
+2026-08-10,Eye contour,Paris,Boutique,41,4879,119,1,0
+2026-08-10,Cleansing oil,Paris,Boutique,70,4690,67,1,0
+2026-08-10,Gift set,Paris,Boutique,9,2160,240,0,0
+2026-08-10,Serum,Paris,Online,36,6552,182,3,0
+2026-08-10,Night cream,Paris,Online,36,5364,149,2,0
+2026-08-10,Eye contour,Paris,Online,21,2499,119,1,0
+2026-08-10,Cleansing oil,Paris,Online,37,2516,68,3,0
+2026-08-10,Gift set,Paris,Online,6,1404,234,0,0
+2026-08-10,Serum,Milan,Boutique,19,3458,182,0,0
+2026-08-10,Night cream,Milan,Boutique,17,2482,146,0,0
+2026-08-10,Eye contour,Milan,Boutique,11,1309,119,0,0
+2026-08-10,Cleansing oil,Milan,Boutique,17,1139,67,0,0
+2026-08-10,Gift set,Milan,Boutique,3,720,240,0,0
+2026-08-10,Serum,Milan,Online,17,3094,182,1,0
+2026-08-10,Night cream,Milan,Online,13,1924,148,1,0
+2026-08-10,Eye contour,Milan,Online,10,1180,118,1,0
+2026-08-10,Cleansing oil,Milan,Online,15,1020,68,1,0
+2026-08-10,Gift set,Milan,Online,2,468,234,0,0
+2026-08-10,Serum,Marseille,Boutique,31,5580,180,0,0
+2026-08-10,Night cream,Marseille,Boutique,25,3675,147,0,0
+2026-08-10,Eye contour,Marseille,Boutique,17,2040,120,0,0
+2026-08-10,Cleansing oil,Marseille,Boutique,26,1742,67,0,0
+2026-08-10,Gift set,Marseille,Boutique,3,717,239,0,1
+2026-08-10,Serum,Marseille,Online,27,4860,180,2,0
+2026-08-10,Night cream,Marseille,Online,16,2400,150,1,0
+2026-08-10,Eye contour,Marseille,Online,13,1547,119,1,0
+2026-08-10,Cleansing oil,Marseille,Online,24,1632,68,2,0
+2026-08-10,Gift set,Marseille,Online,3,720,240,0,0
+2026-08-10,Serum,Lille,Boutique,9,1638,182,0,1
+2026-08-10,Night cream,Lille,Boutique,9,1350,150,0,0
+2026-08-10,Eye contour,Lille,Boutique,6,708,118,0,0
+2026-08-10,Cleansing oil,Lille,Boutique,10,670,67,0,0
+2026-08-10,Gift set,Lille,Boutique,1,239,239,0,0
+2026-08-10,Serum,Lille,Online,9,1647,183,1,0
+2026-08-10,Night cream,Lille,Online,7,1036,148,0,0
+2026-08-10,Eye contour,Lille,Online,4,476,119,0,0
+2026-08-10,Cleansing oil,Lille,Online,6,402,67,0,1
+2026-08-10,Gift set,Lille,Online,1,240,240,0,0
+2026-08-17,Serum,Paris,Boutique,76,13756,181,1,0
+2026-08-17,Night cream,Paris,Boutique,67,9782,146,1,0
+2026-08-17,Eye contour,Paris,Boutique,35,4200,120,0,0
+2026-08-17,Cleansing oil,Paris,Boutique,68,4488,66,0,0
+2026-08-17,Gift set,Paris,Boutique,8,1896,237,0,0
+2026-08-17,Serum,Paris,Online,39,7098,182,2,0
+2026-08-17,Night cream,Paris,Online,34,5100,150,2,0
+2026-08-17,Eye contour,Paris,Online,23,2714,118,2,0
+2026-08-17,Cleansing oil,Paris,Online,40,2680,67,3,0
+2026-08-17,Gift set,Paris,Online,5,1180,236,0,0
+2026-08-17,Serum,Milan,Boutique,22,3960,180,0,0
+2026-08-17,Night cream,Milan,Boutique,17,2499,147,0,0
+2026-08-17,Eye contour,Milan,Boutique,12,1404,117,0,0
+2026-08-17,Cleansing oil,Milan,Boutique,22,1474,67,0,0
+2026-08-17,Gift set,Milan,Boutique,3,711,237,0,0
+2026-08-17,Serum,Milan,Online,15,2700,180,1,0
+2026-08-17,Night cream,Milan,Online,12,1788,149,1,0
+2026-08-17,Eye contour,Milan,Online,10,1190,119,1,0
+2026-08-17,Cleansing oil,Milan,Online,13,884,68,1,0
+2026-08-17,Gift set,Milan,Online,2,478,239,0,0
+2026-08-17,Serum,Marseille,Boutique,35,6475,185,1,0
+2026-08-17,Night cream,Marseille,Boutique,26,3874,149,0,0
+2026-08-17,Eye contour,Marseille,Boutique,19,2242,118,0,0
+2026-08-17,Cleansing oil,Marseille,Boutique,27,1836,68,0,0
+2026-08-17,Gift set,Marseille,Boutique,3,705,235,0,0
+2026-08-17,Serum,Marseille,Online,27,4914,182,2,0
+2026-08-17,Night cream,Marseille,Online,18,2700,150,1,0
+2026-08-17,Eye contour,Marseille,Online,12,1404,117,1,0
+2026-08-17,Cleansing oil,Marseille,Online,22,1452,66,1,0
+2026-08-17,Gift set,Marseille,Online,3,711,237,0,0
+2026-08-17,Serum,Lille,Boutique,11,2013,183,0,0
+2026-08-17,Night cream,Lille,Boutique,8,1184,148,0,0
+2026-08-17,Eye contour,Lille,Boutique,6,708,118,0,0
+2026-08-17,Cleansing oil,Lille,Boutique,9,603,67,0,0
+2026-08-17,Gift set,Lille,Boutique,1,236,236,0,0
+2026-08-17,Serum,Lille,Online,8,1440,180,0,0
+2026-08-17,Night cream,Lille,Online,7,1043,149,1,0
+2026-08-17,Eye contour,Lille,Online,4,472,118,0,0
+2026-08-17,Cleansing oil,Lille,Online,8,544,68,0,0
+2026-08-17,Gift set,Lille,Online,1,238,238,0,0
+2026-08-24,Serum,Paris,Boutique,53,9699,183,0,0
+2026-08-24,Night cream,Paris,Boutique,33,4884,148,0,0
+2026-08-24,Eye contour,Paris,Boutique,34,4046,119,0,0
+2026-08-24,Cleansing oil,Paris,Boutique,45,2970,66,0,0
+2026-08-24,Gift set,Paris,Boutique,7,1659,237,0,0
+2026-08-24,Serum,Paris,Online,44,7964,181,3,0
+2026-08-24,Night cream,Paris,Online,36,5400,150,3,0
+2026-08-24,Eye contour,Paris,Online,20,2400,120,1,1
+2026-08-24,Cleansing oil,Paris,Online,37,2479,67,2,0
+2026-08-24,Gift set,Paris,Online,5,1170,234,0,0
+2026-08-24,Serum,Milan,Boutique,43,7912,184,0,0
+2026-08-24,Night cream,Milan,Boutique,32,4768,149,0,0
+2026-08-24,Eye contour,Milan,Boutique,20,2340,117,0,0
+2026-08-24,Cleansing oil,Milan,Boutique,32,2144,67,0,1
+2026-08-24,Gift set,Milan,Boutique,4,956,239,0,0
+2026-08-24,Serum,Milan,Online,30,5520,184,2,0
+2026-08-24,Night cream,Milan,Online,26,3874,149,1,0
+2026-08-24,Eye contour,Milan,Online,18,2106,117,1,0
+2026-08-24,Cleansing oil,Milan,Online,24,1608,67,1,1
+2026-08-24,Gift set,Milan,Online,4,940,235,0,0
+2026-08-24,Serum,Marseille,Boutique,27,4887,181,0,0
+2026-08-24,Night cream,Marseille,Boutique,23,3427,149,0,0
+2026-08-24,Eye contour,Marseille,Boutique,16,1888,118,0,0
+2026-08-24,Cleansing oil,Marseille,Boutique,27,1809,67,0,0
+2026-08-24,Gift set,Marseille,Boutique,4,956,239,0,0
+2026-08-24,Serum,Marseille,Online,20,3680,184,1,0
+2026-08-24,Night cream,Marseille,Online,19,2831,149,1,0
+2026-08-24,Eye contour,Marseille,Online,13,1521,117,1,0
+2026-08-24,Cleansing oil,Marseille,Online,19,1254,66,1,1
+2026-08-24,Gift set,Marseille,Online,3,717,239,0,0
+2026-08-24,Serum,Lille,Boutique,17,3128,184,0,0
+2026-08-24,Night cream,Lille,Boutique,12,1788,149,0,0
+2026-08-24,Eye contour,Lille,Boutique,9,1071,119,0,0
+2026-08-24,Cleansing oil,Lille,Boutique,16,1088,68,0,0
+2026-08-24,Gift set,Lille,Boutique,2,470,235,0,0
+2026-08-24,Serum,Lille,Online,12,2184,182,1,0
+2026-08-24,Night cream,Lille,Online,11,1606,146,1,0
+2026-08-24,Eye contour,Lille,Online,6,720,120,0,0
+2026-08-24,Cleansing oil,Lille,Online,13,858,66,1,0
+2026-08-24,Gift set,Lille,Online,2,480,240,0,0
+2026-08-31,Serum,Paris,Boutique,49,8967,183,1,0
+2026-08-31,Night cream,Paris,Boutique,46,6716,146,0,0
+2026-08-31,Eye contour,Paris,Boutique,31,3627,117,0,0
+2026-08-31,Cleansing oil,Paris,Boutique,42,2814,67,0,1
+2026-08-31,Gift set,Paris,Boutique,7,1680,240,0,0
+2026-08-31,Serum,Paris,Online,47,8648,184,3,0
+2026-08-31,Night cream,Paris,Online,36,5292,147,3,0
+2026-08-31,Eye contour,Paris,Online,21,2499,119,2,0
+2026-08-31,Cleansing oil,Paris,Online,41,2747,67,2,0
+2026-08-31,Gift set,Paris,Online,5,1165,233,0,0
+2026-08-31,Serum,Milan,Boutique,37,6660,180,0,0
+2026-08-31,Night cream,Milan,Boutique,25,3725,149,0,0
+2026-08-31,Eye contour,Milan,Boutique,23,2714,118,0,0
+2026-08-31,Cleansing oil,Milan,Boutique,38,2546,67,1,0
+2026-08-31,Gift set,Milan,Boutique,5,1195,239,0,0
+2026-08-31,Serum,Milan,Online,29,5220,180,2,0
+2026-08-31,Night cream,Milan,Online,20,2980,149,1,0
+2026-08-31,Eye contour,Milan,Online,17,1989,117,1,0
+2026-08-31,Cleansing oil,Milan,Online,23,1518,66,2,0
+2026-08-31,Gift set,Milan,Online,4,944,236,0,0
+2026-08-31,Serum,Marseille,Boutique,21,3780,180,0,0
+2026-08-31,Night cream,Marseille,Boutique,16,2352,147,0,0
+2026-08-31,Eye contour,Marseille,Boutique,11,1309,119,0,0
+2026-08-31,Cleansing oil,Marseille,Boutique,18,1206,67,0,0
+2026-08-31,Gift set,Marseille,Boutique,2,472,236,0,0
+2026-08-31,Serum,Marseille,Online,13,2379,183,1,0
+2026-08-31,Night cream,Marseille,Online,12,1752,146,1,0
+2026-08-31,Eye contour,Marseille,Online,8,944,118,0,0
+2026-08-31,Cleansing oil,Marseille,Online,13,871,67,1,1
+2026-08-31,Gift set,Marseille,Online,2,480,240,0,0
+2026-08-31,Serum,Lille,Boutique,17,3094,182,0,0
+2026-08-31,Night cream,Lille,Boutique,15,2190,146,0,0
+2026-08-31,Eye contour,Lille,Boutique,8,936,117,0,0
+2026-08-31,Cleansing oil,Lille,Boutique,14,938,67,0,0
+2026-08-31,Gift set,Lille,Boutique,2,480,240,0,0
+2026-08-31,Serum,Lille,Online,12,2184,182,1,0
+2026-08-31,Night cream,Lille,Online,9,1350,150,0,0
+2026-08-31,Eye contour,Lille,Online,7,826,118,1,0
+2026-08-31,Cleansing oil,Lille,Online,10,680,68,0,0
+2026-08-31,Gift set,Lille,Online,1,237,237,0,0
+2026-09-07,Serum,Paris,Boutique,52,9308,179,0,0
+2026-09-07,Night cream,Paris,Boutique,47,6862,146,1,0
+2026-09-07,Eye contour,Paris,Boutique,29,3393,117,0,0
+2026-09-07,Cleansing oil,Paris,Boutique,55,3685,67,1,0
+2026-09-07,Gift set,Paris,Boutique,6,1410,235,0,0
+2026-09-07,Serum,Paris,Online,39,7215,185,2,0
+2026-09-07,Night cream,Paris,Online,39,5772,148,2,0
+2026-09-07,Eye contour,Paris,Online,26,3042,117,1,0
+2026-09-07,Cleansing oil,Paris,Online,36,2412,67,2,0
+2026-09-07,Gift set,Paris,Online,4,940,235,0,0
+2026-09-07,Serum,Milan,Boutique,37,6660,180,0,0
+2026-09-07,Night cream,Milan,Boutique,30,4410,147,1,0
+2026-09-07,Eye contour,Milan,Boutique,19,2280,120,0,0
+2026-09-07,Cleansing oil,Milan,Boutique,33,2178,66,0,0
+2026-09-07,Gift set,Milan,Boutique,4,936,234,0,0
+2026-09-07,Serum,Milan,Online,30,5400,180,1,0
+2026-09-07,Night cream,Milan,Online,21,3129,149,1,0
+2026-09-07,Eye contour,Milan,Online,16,1872,117,1,0
+2026-09-07,Cleansing oil,Milan,Online,27,1809,67,1,0
+2026-09-07,Gift set,Milan,Online,4,956,239,0,0
+2026-09-07,Serum,Marseille,Boutique,21,3822,182,0,0
+2026-09-07,Night cream,Marseille,Boutique,14,2058,147,0,0
+2026-09-07,Eye contour,Marseille,Boutique,12,1428,119,0,0
+2026-09-07,Cleansing oil,Marseille,Boutique,19,1254,66,0,0
+2026-09-07,Gift set,Marseille,Boutique,2,474,237,0,0
+2026-09-07,Serum,Marseille,Online,16,2928,183,1,0
+2026-09-07,Night cream,Marseille,Online,14,2086,149,1,0
+2026-09-07,Eye contour,Marseille,Online,9,1071,119,1,0
+2026-09-07,Cleansing oil,Marseille,Online,14,938,67,1,0
+2026-09-07,Gift set,Marseille,Online,2,474,237,0,0
+2026-09-07,Serum,Lille,Boutique,15,2715,181,0,0
+2026-09-07,Night cream,Lille,Boutique,13,1911,147,0,0
+2026-09-07,Eye contour,Lille,Boutique,9,1062,118,0,0
+2026-09-07,Cleansing oil,Lille,Boutique,15,990,66,0,0
+2026-09-07,Gift set,Lille,Boutique,2,470,235,0,0
+2026-09-07,Serum,Lille,Online,12,2208,184,1,0
+2026-09-07,Night cream,Lille,Online,11,1606,146,1,0
+2026-09-07,Eye contour,Lille,Online,7,826,118,0,0
+2026-09-07,Cleansing oil,Lille,Online,11,737,67,0,0
+2026-09-07,Gift set,Lille,Online,1,236,236,0,0
+2026-09-14,Serum,Paris,Boutique,55,10175,185,0,0
+2026-09-14,Night cream,Paris,Boutique,39,5733,147,1,0
+2026-09-14,Eye contour,Paris,Boutique,33,3927,119,1,0
+2026-09-14,Cleansing oil,Paris,Boutique,49,3283,67,0,0
+2026-09-14,Gift set,Paris,Boutique,6,1398,233,0,1
+2026-09-14,Serum,Paris,Online,36,6552,182,2,0
+2026-09-14,Night cream,Paris,Online,31,4526,146,2,0
+2026-09-14,Eye contour,Paris,Online,25,2975,119,1,0
+2026-09-14,Cleansing oil,Paris,Online,34,2278,67,2,0
+2026-09-14,Gift set,Paris,Online,5,1170,234,0,0
+2026-09-14,Serum,Milan,Boutique,40,7240,181,0,0
+2026-09-14,Night cream,Milan,Boutique,34,5100,150,0,0
+2026-09-14,Eye contour,Milan,Boutique,22,2596,118,0,0
+2026-09-14,Cleansing oil,Milan,Boutique,29,1914,66,0,1
+2026-09-14,Gift set,Milan,Boutique,5,1180,236,0,0
+2026-09-14,Serum,Milan,Online,30,5490,183,1,0
+2026-09-14,Night cream,Milan,Online,26,3900,150,2,0
+2026-09-14,Eye contour,Milan,Online,18,2142,119,1,0
+2026-09-14,Cleansing oil,Milan,Online,32,2144,67,2,0
+2026-09-14,Gift set,Milan,Online,3,720,240,0,0
+2026-09-14,Serum,Marseille,Boutique,21,3780,180,0,0
+2026-09-14,Night cream,Marseille,Boutique,15,2220,148,0,0
+2026-09-14,Eye contour,Marseille,Boutique,11,1298,118,0,0
+2026-09-14,Cleansing oil,Marseille,Boutique,20,1320,66,0,0
+2026-09-14,Gift set,Marseille,Boutique,2,466,233,0,0
+2026-09-14,Serum,Marseille,Online,17,3094,182,1,0
+2026-09-14,Night cream,Marseille,Online,11,1639,149,1,0
+2026-09-14,Eye contour,Marseille,Online,8,952,119,0,0
+2026-09-14,Cleansing oil,Marseille,Online,15,1005,67,1,0
+2026-09-14,Gift set,Marseille,Online,2,476,238,0,0
+2026-09-14,Serum,Lille,Boutique,18,3240,180,0,0
+2026-09-14,Night cream,Lille,Boutique,13,1924,148,0,0
+2026-09-14,Eye contour,Lille,Boutique,9,1053,117,0,0
+2026-09-14,Cleansing oil,Lille,Boutique,17,1156,68,0,0
+2026-09-14,Gift set,Lille,Boutique,2,470,235,0,0
+2026-09-14,Serum,Lille,Online,12,2220,185,1,0
+2026-09-14,Night cream,Lille,Online,10,1460,146,1,0
+2026-09-14,Eye contour,Lille,Online,7,819,117,0,1
+2026-09-14,Cleansing oil,Lille,Online,10,660,66,1,0
+2026-09-14,Gift set,Lille,Online,2,474,237,0,0
+2026-09-21,Serum,Paris,Boutique,50,9200,184,1,0
+2026-09-21,Night cream,Paris,Boutique,51,7497,147,0,0
+2026-09-21,Eye contour,Paris,Boutique,31,3689,119,0,0
+2026-09-21,Cleansing oil,Paris,Boutique,45,3015,67,0,0
+2026-09-21,Gift set,Paris,Boutique,6,1416,236,0,0
+2026-09-21,Serum,Paris,Online,40,7240,181,3,0
+2026-09-21,Night cream,Paris,Online,35,5145,147,2,0
+2026-09-21,Eye contour,Paris,Online,26,3094,119,2,0
+2026-09-21,Cleansing oil,Paris,Online,41,2747,67,2,0
+2026-09-21,Gift set,Paris,Online,5,1180,236,0,0
+2026-09-21,Serum,Milan,Boutique,39,7137,183,0,0
+2026-09-21,Night cream,Milan,Boutique,33,4851,147,1,0
+2026-09-21,Eye contour,Milan,Boutique,18,2142,119,0,0
+2026-09-21,Cleansing oil,Milan,Boutique,35,2345,67,0,0
+2026-09-21,Gift set,Milan,Boutique,5,1175,235,0,0
+2026-09-21,Serum,Milan,Online,31,5704,184,2,0
+2026-09-21,Night cream,Milan,Online,25,3725,149,1,0
+2026-09-21,Eye contour,Milan,Online,18,2124,118,1,0
+2026-09-21,Cleansing oil,Milan,Online,30,2010,67,2,0
+2026-09-21,Gift set,Milan,Online,4,952,238,0,0
+2026-09-21,Serum,Marseille,Boutique,17,3094,182,0,1
+2026-09-21,Night cream,Marseille,Boutique,15,2205,147,0,0
+2026-09-21,Eye contour,Marseille,Boutique,12,1440,120,0,0
+2026-09-21,Cleansing oil,Marseille,Boutique,20,1320,66,0,0
+2026-09-21,Gift set,Marseille,Boutique,2,478,239,0,0
+2026-09-21,Serum,Marseille,Online,14,2548,182,1,0
+2026-09-21,Night cream,Marseille,Online,13,1937,149,1,0
+2026-09-21,Eye contour,Marseille,Online,10,1190,119,1,0
+2026-09-21,Cleansing oil,Marseille,Online,15,990,66,1,0
+2026-09-21,Gift set,Marseille,Online,2,470,235,0,0
+2026-09-21,Serum,Lille,Boutique,17,3145,185,0,0
+2026-09-21,Night cream,Lille,Boutique,13,1937,149,0,0
+2026-09-21,Eye contour,Lille,Boutique,11,1309,119,0,0
+2026-09-21,Cleansing oil,Lille,Boutique,16,1056,66,0,0
+2026-09-21,Gift set,Lille,Boutique,2,468,234,0,0
+2026-09-21,Serum,Lille,Online,12,2184,182,1,0
+2026-09-21,Night cream,Lille,Online,10,1500,150,1,0
+2026-09-21,Eye contour,Lille,Online,7,826,118,1,0
+2026-09-21,Cleansing oil,Lille,Online,12,804,67,1,0
+2026-09-21,Gift set,Lille,Online,2,474,237,0,0
+2026-09-28,Serum,Paris,Boutique,60,10920,182,1,0
+2026-09-28,Night cream,Paris,Boutique,41,5986,146,0,0
+2026-09-28,Eye contour,Paris,Boutique,27,3213,119,0,1
+2026-09-28,Cleansing oil,Paris,Boutique,53,3551,67,0,0
+2026-09-28,Gift set,Paris,Boutique,6,1422,237,0,0
+2026-09-28,Serum,Paris,Online,42,7644,182,2,0
+2026-09-28,Night cream,Paris,Online,36,5292,147,2,0
+2026-09-28,Eye contour,Paris,Online,24,2808,117,2,0
+2026-09-28,Cleansing oil,Paris,Online,34,2278,67,2,0
+2026-09-28,Gift set,Paris,Online,5,1175,235,0,1
+2026-09-28,Serum,Milan,Boutique,41,7544,184,0,0
+2026-09-28,Night cream,Milan,Boutique,33,4818,146,0,0
+2026-09-28,Eye contour,Milan,Boutique,21,2478,118,0,0
+2026-09-28,Cleansing oil,Milan,Boutique,31,2077,67,1,0
+2026-09-28,Gift set,Milan,Boutique,4,952,238,0,0
+2026-09-28,Serum,Milan,Online,28,5124,183,2,1
+2026-09-28,Night cream,Milan,Online,23,3358,146,2,0
+2026-09-28,Eye contour,Milan,Online,19,2223,117,1,0
+2026-09-28,Cleansing oil,Milan,Online,30,2040,68,2,0
+2026-09-28,Gift set,Milan,Online,3,720,240,0,1
+2026-09-28,Serum,Marseille,Boutique,18,3276,182,0,1
+2026-09-28,Night cream,Marseille,Boutique,14,2086,149,0,0
+2026-09-28,Eye contour,Marseille,Boutique,11,1309,119,0,0
+2026-09-28,Cleansing oil,Marseille,Boutique,18,1224,68,0,0
+2026-09-28,Gift set,Marseille,Boutique,2,478,239,0,0
+2026-09-28,Serum,Marseille,Online,16,2928,183,1,0
+2026-09-28,Night cream,Marseille,Online,12,1752,146,1,0
+2026-09-28,Eye contour,Marseille,Online,9,1062,118,1,0
+2026-09-28,Cleansing oil,Marseille,Online,15,1005,67,1,0
+2026-09-28,Gift set,Marseille,Online,2,470,235,0,0
+2026-09-28,Serum,Lille,Boutique,16,2912,182,0,0
+2026-09-28,Night cream,Lille,Boutique,12,1800,150,0,0
+2026-09-28,Eye contour,Lille,Boutique,9,1071,119,0,0
+2026-09-28,Cleansing oil,Lille,Boutique,16,1088,68,0,0
+2026-09-28,Gift set,Lille,Boutique,2,468,234,0,0
+2026-09-28,Serum,Lille,Online,13,2392,184,1,0
+2026-09-28,Night cream,Lille,Online,11,1606,146,1,0
+2026-09-28,Eye contour,Lille,Online,6,714,119,0,0
+2026-09-28,Cleansing oil,Lille,Online,12,792,66,1,0
+2026-09-28,Gift set,Lille,Online,2,470,235,0,0
+2026-10-05,Serum,Paris,Boutique,53,9699,183,0,0
+2026-10-05,Night cream,Paris,Boutique,43,6321,147,0,0
+2026-10-05,Eye contour,Paris,Boutique,27,3186,118,0,0
+2026-10-05,Cleansing oil,Paris,Boutique,56,3752,67,1,0
+2026-10-05,Gift set,Paris,Boutique,6,1422,237,0,0
+2026-10-05,Serum,Paris,Online,42,7686,183,3,0
+2026-10-05,Night cream,Paris,Online,39,5733,147,2,0
+2026-10-05,Eye contour,Paris,Online,26,3094,119,2,0
+2026-10-05,Cleansing oil,Paris,Online,39,2613,67,3,0
+2026-10-05,Gift set,Paris,Online,6,1416,236,0,0
+2026-10-05,Serum,Milan,Boutique,38,6992,184,0,0
+2026-10-05,Night cream,Milan,Boutique,29,4263,147,0,0
+2026-10-05,Eye contour,Milan,Boutique,21,2478,118,0,0
+2026-10-05,Cleansing oil,Milan,Boutique,34,2278,67,0,1
+2026-10-05,Gift set,Milan,Boutique,5,1185,237,0,0
+2026-10-05,Serum,Milan,Online,28,5152,184,2,0
+2026-10-05,Night cream,Milan,Online,24,3528,147,2,0
+2026-10-05,Eye contour,Milan,Online,17,2040,120,1,0
+2026-10-05,Cleansing oil,Milan,Online,30,2010,67,1,0
+2026-10-05,Gift set,Milan,Online,4,956,239,0,0
+2026-10-05,Serum,Marseille,Boutique,16,2880,180,0,1
+2026-10-05,Night cream,Marseille,Boutique,14,2044,146,0,0
+2026-10-05,Eye contour,Marseille,Boutique,12,1404,117,0,0
+2026-10-05,Cleansing oil,Marseille,Boutique,20,1320,66,0,0
+2026-10-05,Gift set,Marseille,Boutique,3,714,238,0,0
+2026-10-05,Serum,Marseille,Online,16,2928,183,1,0
+2026-10-05,Night cream,Marseille,Online,14,2086,149,1,0
+2026-10-05,Eye contour,Marseille,Online,9,1053,117,0,0
+2026-10-05,Cleansing oil,Marseille,Online,13,884,68,1,0
+2026-10-05,Gift set,Marseille,Online,2,470,235,0,0
+2026-10-05,Serum,Lille,Boutique,17,3077,181,0,0
+2026-10-05,Night cream,Lille,Boutique,12,1752,146,0,0
+2026-10-05,Eye contour,Lille,Boutique,8,944,118,0,0
+2026-10-05,Cleansing oil,Lille,Boutique,13,871,67,0,1
+2026-10-05,Gift set,Lille,Boutique,2,468,234,0,0
+2026-10-05,Serum,Lille,Online,13,2340,180,1,0
+2026-10-05,Night cream,Lille,Online,12,1788,149,1,0
+2026-10-05,Eye contour,Lille,Online,7,826,118,0,0
+2026-10-05,Cleansing oil,Lille,Online,13,871,67,1,0
+2026-10-05,Gift set,Lille,Online,1,239,239,0,0
+2026-10-12,Serum,Paris,Boutique,53,9752,184,1,0
+2026-10-12,Night cream,Paris,Boutique,45,6705,149,1,0
+2026-10-12,Eye contour,Paris,Boutique,25,2975,119,0,0
+2026-10-12,Cleansing oil,Paris,Boutique,45,2970,66,1,0
+2026-10-12,Gift set,Paris,Boutique,5,1180,236,0,1
+2026-10-12,Serum,Paris,Online,47,8601,183,3,0
+2026-10-12,Night cream,Paris,Online,37,5476,148,3,0
+2026-10-12,Eye contour,Paris,Online,25,3000,120,1,0
+2026-10-12,Cleansing oil,Paris,Online,39,2613,67,3,0
+2026-10-12,Gift set,Paris,Online,5,1165,233,0,1
+2026-10-12,Serum,Milan,Boutique,43,7826,182,0,0
+2026-10-12,Night cream,Milan,Boutique,31,4588,148,1,0
+2026-10-12,Eye contour,Milan,Boutique,22,2552,116,0,0
+2026-10-12,Cleansing oil,Milan,Boutique,38,2546,67,0,0
+2026-10-12,Gift set,Milan,Boutique,5,1190,238,0,0
+2026-10-12,Serum,Milan,Online,29,5220,180,2,0
+2026-10-12,Night cream,Milan,Online,26,3796,146,1,0
+2026-10-12,Eye contour,Milan,Online,16,1872,117,1,0
+2026-10-12,Cleansing oil,Milan,Online,28,1848,66,1,0
+2026-10-12,Gift set,Milan,Online,4,952,238,0,0
+2026-10-12,Serum,Marseille,Boutique,18,3312,184,0,1
+2026-10-12,Night cream,Marseille,Boutique,18,2682,149,0,0
+2026-10-12,Eye contour,Marseille,Boutique,12,1428,119,0,0
+2026-10-12,Cleansing oil,Marseille,Boutique,20,1340,67,0,0
+2026-10-12,Gift set,Marseille,Boutique,2,474,237,0,0
+2026-10-12,Serum,Marseille,Online,18,3276,182,1,0
+2026-10-12,Night cream,Marseille,Online,14,2072,148,1,0
+2026-10-12,Eye contour,Marseille,Online,10,1180,118,1,0
+2026-10-12,Cleansing oil,Marseille,Online,13,871,67,1,0
+2026-10-12,Gift set,Marseille,Online,2,468,234,0,0
+2026-10-12,Serum,Lille,Boutique,18,3312,184,0,0
+2026-10-12,Night cream,Lille,Boutique,12,1752,146,0,0
+2026-10-12,Eye contour,Lille,Boutique,8,944,118,0,0
+2026-10-12,Cleansing oil,Lille,Boutique,13,871,67,0,0
+2026-10-12,Gift set,Lille,Boutique,2,480,240,0,0
+2026-10-12,Serum,Lille,Online,12,2160,180,1,0
+2026-10-12,Night cream,Lille,Online,10,1490,149,1,0
+2026-10-12,Eye contour,Lille,Online,8,960,120,1,0
+2026-10-12,Cleansing oil,Lille,Online,11,737,67,1,0
+2026-10-12,Gift set,Lille,Online,2,466,233,0,0
+2026-10-19,Serum,Paris,Boutique,58,10556,182,0,0
+2026-10-19,Night cream,Paris,Boutique,45,6750,150,0,0
+2026-10-19,Eye contour,Paris,Boutique,27,3159,117,0,0
+2026-10-19,Cleansing oil,Paris,Boutique,53,3551,67,1,0
+2026-10-19,Gift set,Paris,Boutique,7,1666,238,0,0
+2026-10-19,Serum,Paris,Online,42,7644,182,2,0
+2026-10-19,Night cream,Paris,Online,37,5513,149,3,0
+2026-10-19,Eye contour,Paris,Online,23,2760,120,1,0
+2026-10-19,Cleansing oil,Paris,Online,39,2574,66,3,0
+2026-10-19,Gift set,Paris,Online,6,1404,234,0,0
+2026-10-19,Serum,Milan,Boutique,41,7421,181,0,0
+2026-10-19,Night cream,Milan,Boutique,31,4557,147,0,0
+2026-10-19,Eye contour,Milan,Boutique,20,2340,117,0,0
+2026-10-19,Cleansing oil,Milan,Boutique,37,2479,67,1,0
+2026-10-19,Gift set,Milan,Boutique,5,1190,238,0,0
+2026-10-19,Serum,Milan,Online,30,5490,183,2,0
+2026-10-19,Night cream,Milan,Online,21,3108,148,1,0
+2026-10-19,Eye contour,Milan,Online,17,2006,118,1,0
+2026-10-19,Cleansing oil,Milan,Online,32,2176,68,2,0
+2026-10-19,Gift set,Milan,Online,4,948,237,0,1
+2026-10-19,Serum,Marseille,Boutique,20,3600,180,0,0
+2026-10-19,Night cream,Marseille,Boutique,18,2628,146,0,0
+2026-10-19,Eye contour,Marseille,Boutique,12,1428,119,0,0
+2026-10-19,Cleansing oil,Marseille,Boutique,19,1292,68,0,0
+2026-10-19,Gift set,Marseille,Boutique,2,472,236,0,0
+2026-10-19,Serum,Marseille,Online,14,2576,184,1,0
+2026-10-19,Night cream,Marseille,Online,14,2086,149,1,0
+2026-10-19,Eye contour,Marseille,Online,10,1180,118,1,0
+2026-10-19,Cleansing oil,Marseille,Online,16,1072,67,1,0
+2026-10-19,Gift set,Marseille,Online,2,472,236,0,0
+2026-10-19,Serum,Lille,Boutique,20,3620,181,0,0
+2026-10-19,Night cream,Lille,Boutique,14,2044,146,0,0
+2026-10-19,Eye contour,Lille,Boutique,9,1062,118,0,0
+2026-10-19,Cleansing oil,Lille,Boutique,14,938,67,0,0
+2026-10-19,Gift set,Lille,Boutique,2,472,236,0,0
+2026-10-19,Serum,Lille,Online,14,2562,183,1,0
+2026-10-19,Night cream,Lille,Online,11,1650,150,1,0
+2026-10-19,Eye contour,Lille,Online,8,952,119,1,0
+2026-10-19,Cleansing oil,Lille,Online,11,748,68,1,0
+2026-10-19,Gift set,Lille,Online,2,474,237,0,0
+2026-10-26,Serum,Paris,Boutique,63,11466,182,1,0
+2026-10-26,Night cream,Paris,Boutique,41,6027,147,0,0
+2026-10-26,Eye contour,Paris,Boutique,28,3332,119,0,0
+2026-10-26,Cleansing oil,Paris,Boutique,54,3618,67,0,0
+2026-10-26,Gift set,Paris,Boutique,7,1638,234,0,0
+2026-10-26,Serum,Paris,Online,47,8601,183,2,0
+2026-10-26,Night cream,Paris,Online,36,5256,146,2,0
+2026-10-26,Eye contour,Paris,Online,26,3042,117,2,0
+2026-10-26,Cleansing oil,Paris,Online,44,2948,67,3,0
+2026-10-26,Gift set,Paris,Online,5,1180,236,0,0
+2026-10-26,Serum,Milan,Boutique,32,5824,182,0,1
+2026-10-26,Night cream,Milan,Boutique,37,5402,146,1,0
+2026-10-26,Eye contour,Milan,Boutique,23,2737,119,0,0
+2026-10-26,Cleansing oil,Milan,Boutique,35,2345,67,0,0
+2026-10-26,Gift set,Milan,Boutique,5,1200,240,0,0
+2026-10-26,Serum,Milan,Online,30,5490,183,1,0
+2026-10-26,Night cream,Milan,Online,22,3256,148,1,0
+2026-10-26,Eye contour,Milan,Online,16,1904,119,1,0
+2026-10-26,Cleansing oil,Milan,Online,24,1608,67,1,0
+2026-10-26,Gift set,Milan,Online,3,717,239,0,0
+2026-10-26,Serum,Marseille,Boutique,22,3982,181,0,0
+2026-10-26,Night cream,Marseille,Boutique,21,3108,148,0,0
+2026-10-26,Eye contour,Marseille,Boutique,12,1440,120,0,1
+2026-10-26,Cleansing oil,Marseille,Boutique,18,1224,68,0,0
+2026-10-26,Gift set,Marseille,Boutique,3,717,239,0,0
+2026-10-26,Serum,Marseille,Online,17,3060,180,1,0
+2026-10-26,Night cream,Marseille,Online,14,2086,149,1,0
+2026-10-26,Eye contour,Marseille,Online,9,1062,118,0,0
+2026-10-26,Cleansing oil,Marseille,Online,16,1072,67,1,0
+2026-10-26,Gift set,Marseille,Online,2,478,239,0,0
+2026-10-26,Serum,Lille,Boutique,18,3294,183,0,0
+2026-10-26,Night cream,Lille,Boutique,15,2250,150,0,0
+2026-10-26,Eye contour,Lille,Boutique,10,1190,119,0,0
+2026-10-26,Cleansing oil,Lille,Boutique,15,990,66,0,0
+2026-10-26,Gift set,Lille,Boutique,2,474,237,0,0
+2026-10-26,Serum,Lille,Online,12,2208,184,1,0
+2026-10-26,Night cream,Lille,Online,10,1490,149,1,0
+2026-10-26,Eye contour,Lille,Online,6,714,119,0,0
+2026-10-26,Cleansing oil,Lille,Online,12,804,67,1,0
+2026-10-26,Gift set,Lille,Online,2,474,237,0,0
+2026-11-02,Serum,Paris,Boutique,55,10065,183,1,0
+2026-11-02,Night cream,Paris,Boutique,50,7400,148,0,0
+2026-11-02,Eye contour,Paris,Boutique,32,3808,119,0,0
+2026-11-02,Cleansing oil,Paris,Boutique,52,3432,66,0,0
+2026-11-02,Gift set,Paris,Boutique,6,1416,236,0,0
+2026-11-02,Serum,Paris,Online,46,8280,180,3,0
+2026-11-02,Night cream,Paris,Online,33,4851,147,2,0
+2026-11-02,Eye contour,Paris,Online,24,2832,118,1,0
+2026-11-02,Cleansing oil,Paris,Online,38,2584,68,2,0
+2026-11-02,Gift set,Paris,Online,5,1185,237,0,0
+2026-11-02,Serum,Milan,Boutique,37,6734,182,1,0
+2026-11-02,Night cream,Milan,Boutique,27,3942,146,0,0
+2026-11-02,Eye contour,Milan,Boutique,21,2520,120,0,0
+2026-11-02,Cleansing oil,Milan,Boutique,38,2584,68,0,0
+2026-11-02,Gift set,Milan,Boutique,5,1190,238,0,0
+2026-11-02,Serum,Milan,Online,33,6072,184,2,0
+2026-11-02,Night cream,Milan,Online,29,4263,147,1,0
+2026-11-02,Eye contour,Milan,Online,17,1989,117,1,0
+2026-11-02,Cleansing oil,Milan,Online,29,1914,66,2,0
+2026-11-02,Gift set,Milan,Online,3,714,238,0,0
+2026-11-02,Serum,Marseille,Boutique,19,3496,184,0,0
+2026-11-02,Night cream,Marseille,Boutique,15,2250,150,0,0
+2026-11-02,Eye contour,Marseille,Boutique,11,1309,119,0,0
+2026-11-02,Cleansing oil,Marseille,Boutique,20,1360,68,0,0
+2026-11-02,Gift set,Marseille,Boutique,2,468,234,0,0
+2026-11-02,Serum,Marseille,Online,15,2730,182,1,0
+2026-11-02,Night cream,Marseille,Online,13,1911,147,1,0
+2026-11-02,Eye contour,Marseille,Online,9,1062,118,0,0
+2026-11-02,Cleansing oil,Marseille,Online,15,1020,68,1,0
+2026-11-02,Gift set,Marseille,Online,2,480,240,0,0
+2026-11-02,Serum,Lille,Boutique,16,2880,180,0,0
+2026-11-02,Night cream,Lille,Boutique,14,2044,146,0,0
+2026-11-02,Eye contour,Lille,Boutique,8,944,118,0,0
+2026-11-02,Cleansing oil,Lille,Boutique,14,952,68,0,0
+2026-11-02,Gift set,Lille,Boutique,2,476,238,0,0
+2026-11-02,Serum,Lille,Online,13,2340,180,1,0
+2026-11-02,Night cream,Lille,Online,11,1650,150,1,0
+2026-11-02,Eye contour,Lille,Online,6,708,118,0,1
+2026-11-02,Cleansing oil,Lille,Online,12,804,67,1,0
+2026-11-02,Gift set,Lille,Online,1,234,234,0,0
+2026-11-09,Serum,Paris,Boutique,55,10010,182,1,0
+2026-11-09,Night cream,Paris,Boutique,41,6027,147,0,0
+2026-11-09,Eye contour,Paris,Boutique,30,3510,117,0,0
+2026-11-09,Cleansing oil,Paris,Boutique,49,3332,68,1,0
+2026-11-09,Gift set,Paris,Boutique,6,1422,237,0,1
+2026-11-09,Serum,Paris,Online,42,7644,182,2,0
+2026-11-09,Night cream,Paris,Online,33,4917,149,2,0
+2026-11-09,Eye contour,Paris,Online,25,2975,119,2,0
+2026-11-09,Cleansing oil,Paris,Online,44,2948,67,2,0
+2026-11-09,Gift set,Paris,Online,5,1180,236,0,0
+2026-11-09,Serum,Milan,Boutique,36,6660,185,0,0
+2026-11-09,Night cream,Milan,Boutique,36,5292,147,1,0
+2026-11-09,Eye contour,Milan,Boutique,21,2457,117,0,0
+2026-11-09,Cleansing oil,Milan,Boutique,31,2046,66,0,0
+2026-11-09,Gift set,Milan,Boutique,4,932,233,0,0
+2026-11-09,Serum,Milan,Online,36,6588,183,2,0
+2026-11-09,Night cream,Milan,Online,26,3796,146,2,0
+2026-11-09,Eye contour,Milan,Online,20,2400,120,1,0
+2026-11-09,Cleansing oil,Milan,Online,28,1904,68,2,0
+2026-11-09,Gift set,Milan,Online,3,705,235,0,0
+2026-11-09,Serum,Marseille,Boutique,20,3700,185,0,0
+2026-11-09,Night cream,Marseille,Boutique,16,2352,147,0,0
+2026-11-09,Eye contour,Marseille,Boutique,11,1287,117,0,0
+2026-11-09,Cleansing oil,Marseille,Boutique,17,1139,67,0,0
+2026-11-09,Gift set,Marseille,Boutique,2,466,233,0,0
+2026-11-09,Serum,Marseille,Online,15,2745,183,1,0
+2026-11-09,Night cream,Marseille,Online,11,1606,146,1,1
+2026-11-09,Eye contour,Marseille,Online,10,1180,118,0,0
+2026-11-09,Cleansing oil,Marseille,Online,14,952,68,1,0
+2026-11-09,Gift set,Marseille,Online,2,468,234,0,0
+2026-11-09,Serum,Lille,Boutique,14,2562,183,0,1
+2026-11-09,Night cream,Lille,Boutique,13,1898,146,0,0
+2026-11-09,Eye contour,Lille,Boutique,8,952,119,0,0
+2026-11-09,Cleansing oil,Lille,Boutique,15,1020,68,0,0
+2026-11-09,Gift set,Lille,Boutique,2,466,233,0,0
+2026-11-09,Serum,Lille,Online,13,2379,183,1,0
+2026-11-09,Night cream,Lille,Online,10,1490,149,1,0
+2026-11-09,Eye contour,Lille,Online,7,826,118,0,0
+2026-11-09,Cleansing oil,Lille,Online,11,748,68,1,0
+2026-11-09,Gift set,Lille,Online,2,476,238,0,0
+2026-11-16,Serum,Paris,Boutique,117,21060,180,2,0
+2026-11-16,Night cream,Paris,Boutique,83,12450,150,2,0
+2026-11-16,Eye contour,Paris,Boutique,58,6786,117,0,0
+2026-11-16,Cleansing oil,Paris,Boutique,99,6633,67,2,0
+2026-11-16,Gift set,Paris,Boutique,57,13452,236,0,0
+2026-11-16,Serum,Paris,Online,78,14040,180,4,0
+2026-11-16,Night cream,Paris,Online,74,11026,149,5,0
+2026-11-16,Eye contour,Paris,Online,44,5236,119,3,0
+2026-11-16,Cleansing oil,Paris,Online,73,4818,66,4,0
+2026-11-16,Gift set,Paris,Online,36,8424,234,2,0
+2026-11-16,Serum,Milan,Boutique,80,14400,180,1,0
+2026-11-16,Night cream,Milan,Boutique,60,8820,147,0,0
+2026-11-16,Eye contour,Milan,Boutique,38,4484,118,1,0
+2026-11-16,Cleansing oil,Milan,Boutique,66,4356,66,0,0
+2026-11-16,Gift set,Milan,Boutique,32,7488,234,0,0
+2026-11-16,Serum,Milan,Online,64,11520,180,4,0
+2026-11-16,Night cream,Milan,Online,52,7696,148,3,0
+2026-11-16,Eye contour,Milan,Online,36,4248,118,2,0
+2026-11-16,Cleansing oil,Milan,Online,47,3149,67,2,0
+2026-11-16,Gift set,Milan,Online,24,5616,234,1,0
+2026-11-16,Serum,Marseille,Boutique,43,7912,184,1,0
+2026-11-16,Night cream,Marseille,Boutique,32,4736,148,0,0
+2026-11-16,Eye contour,Marseille,Boutique,19,2261,119,0,0
+2026-11-16,Cleansing oil,Marseille,Boutique,38,2546,67,1,0
+2026-11-16,Gift set,Marseille,Boutique,17,4012,236,0,0
+2026-11-16,Serum,Marseille,Online,33,6039,183,2,0
+2026-11-16,Night cream,Marseille,Online,29,4292,148,2,0
+2026-11-16,Eye contour,Marseille,Online,16,1920,120,1,0
+2026-11-16,Cleansing oil,Marseille,Online,30,2010,67,2,0
+2026-11-16,Gift set,Marseille,Online,13,3042,234,1,0
+2026-11-16,Serum,Lille,Boutique,30,5550,185,1,0
+2026-11-16,Night cream,Lille,Boutique,24,3600,150,0,0
+2026-11-16,Eye contour,Lille,Boutique,18,2124,118,0,0
+2026-11-16,Cleansing oil,Lille,Boutique,29,1943,67,0,0
+2026-11-16,Gift set,Lille,Boutique,13,3107,239,0,0
+2026-11-16,Serum,Lille,Online,27,4941,183,1,0
+2026-11-16,Night cream,Lille,Online,21,3066,146,1,0
+2026-11-16,Eye contour,Lille,Online,13,1547,119,1,0
+2026-11-16,Cleansing oil,Lille,Online,22,1496,68,1,0
+2026-11-16,Gift set,Lille,Online,12,2880,240,1,0
+2026-11-23,Serum,Paris,Boutique,88,16104,183,1,0
+2026-11-23,Night cream,Paris,Boutique,81,11907,147,0,0
+2026-11-23,Eye contour,Paris,Boutique,59,7021,119,1,0
+2026-11-23,Cleansing oil,Paris,Boutique,97,6596,68,1,0
+2026-11-23,Gift set,Paris,Boutique,48,11376,237,0,0
+2026-11-23,Serum,Paris,Online,106,17278,163,5,0
+2026-11-23,Night cream,Paris,Online,66,8646,131,3,0
+2026-11-23,Eye contour,Paris,Online,46,4876,106,3,0
+2026-11-23,Cleansing oil,Paris,Online,79,4819,61,6,0
+2026-11-23,Gift set,Paris,Online,45,9585,213,2,0
+2026-11-23,Serum,Milan,Boutique,76,13756,181,1,0
+2026-11-23,Night cream,Milan,Boutique,56,8400,150,0,0
+2026-11-23,Eye contour,Milan,Boutique,41,4879,119,0,0
+2026-11-23,Cleansing oil,Milan,Boutique,74,4958,67,0,0
+2026-11-23,Gift set,Milan,Boutique,34,8024,236,0,0
+2026-11-23,Serum,Milan,Online,58,9628,166,3,0
+2026-11-23,Night cream,Milan,Online,46,6164,134,3,0
+2026-11-23,Eye contour,Milan,Online,35,3745,107,2,0
+2026-11-23,Cleansing oil,Milan,Online,56,3304,59,3,0
+2026-11-23,Gift set,Milan,Online,27,5724,212,1,0
+2026-11-23,Serum,Marseille,Boutique,38,7030,185,1,0
+2026-11-23,Night cream,Marseille,Boutique,31,4619,149,0,0
+2026-11-23,Eye contour,Marseille,Boutique,21,2457,117,0,0
+2026-11-23,Cleansing oil,Marseille,Boutique,38,2508,66,0,0
+2026-11-23,Gift set,Marseille,Boutique,17,3961,233,0,0
+2026-11-23,Serum,Marseille,Online,29,4756,164,1,0
+2026-11-23,Night cream,Marseille,Online,27,3618,134,1,0
+2026-11-23,Eye contour,Marseille,Online,14,1470,105,1,0
+2026-11-23,Cleansing oil,Marseille,Online,29,1740,60,2,0
+2026-11-23,Gift set,Marseille,Online,14,3010,215,1,1
+2026-11-23,Serum,Lille,Boutique,28,5152,184,0,0
+2026-11-23,Night cream,Lille,Boutique,25,3675,147,0,0
+2026-11-23,Eye contour,Lille,Boutique,17,2040,120,0,0
+2026-11-23,Cleansing oil,Lille,Boutique,28,1904,68,0,0
+2026-11-23,Gift set,Lille,Boutique,17,4080,240,0,0
+2026-11-23,Serum,Lille,Online,29,4785,165,1,0
+2026-11-23,Night cream,Lille,Online,20,2660,133,1,0
+2026-11-23,Eye contour,Lille,Online,16,1680,105,1,0
+2026-11-23,Cleansing oil,Lille,Online,23,1380,60,2,0
+2026-11-23,Gift set,Lille,Online,11,2365,215,1,1
+2026-11-30,Serum,Paris,Boutique,107,19795,185,0,0
+2026-11-30,Night cream,Paris,Boutique,89,13350,150,0,0
+2026-11-30,Eye contour,Paris,Boutique,61,7320,120,0,0
+2026-11-30,Cleansing oil,Paris,Boutique,87,5829,67,1,0
+2026-11-30,Gift set,Paris,Boutique,31,7223,233,1,3
+2026-11-30,Serum,Paris,Online,89,16020,180,4,0
+2026-11-30,Night cream,Paris,Online,70,10220,146,5,0
+2026-11-30,Eye contour,Paris,Online,51,6120,120,3,0
+2026-11-30,Cleansing oil,Paris,Online,81,5508,68,5,0
+2026-11-30,Gift set,Paris,Online,25,5825,233,2,3
+2026-11-30,Serum,Milan,Boutique,67,12261,183,1,0
+2026-11-30,Night cream,Milan,Boutique,57,8436,148,1,0
+2026-11-30,Eye contour,Milan,Boutique,48,5616,117,1,0
+2026-11-30,Cleansing oil,Milan,Boutique,72,4824,67,1,0
+2026-11-30,Gift set,Milan,Boutique,32,7520,235,0,1
+2026-11-30,Serum,Milan,Online,60,11040,184,3,0
+2026-11-30,Night cream,Milan,Online,49,7301,149,3,0
+2026-11-30,Eye contour,Milan,Online,35,4165,119,2,0
+2026-11-30,Cleansing oil,Milan,Online,54,3564,66,3,0
+2026-11-30,Gift set,Milan,Online,34,7990,235,2,0
+2026-11-30,Serum,Marseille,Boutique,43,7783,181,0,0
+2026-11-30,Night cream,Marseille,Boutique,32,4672,146,0,0
+2026-11-30,Eye contour,Marseille,Boutique,21,2457,117,0,0
+2026-11-30,Cleansing oil,Marseille,Boutique,39,2574,66,0,0
+2026-11-30,Gift set,Marseille,Boutique,21,5019,239,0,0
+2026-11-30,Serum,Marseille,Online,31,5735,185,2,0
+2026-11-30,Night cream,Marseille,Online,24,3576,149,1,0
+2026-11-30,Eye contour,Marseille,Online,18,2142,119,1,0
+2026-11-30,Cleansing oil,Marseille,Online,30,2010,67,2,0
+2026-11-30,Gift set,Marseille,Online,14,3276,234,1,0
+2026-11-30,Serum,Lille,Boutique,25,4550,182,0,0
+2026-11-30,Night cream,Lille,Boutique,23,3404,148,0,0
+2026-11-30,Eye contour,Lille,Boutique,18,2106,117,0,0
+2026-11-30,Cleansing oil,Lille,Boutique,29,1914,66,0,0
+2026-11-30,Gift set,Lille,Boutique,15,3570,238,0,0
+2026-11-30,Serum,Lille,Online,26,4680,180,2,0
+2026-11-30,Night cream,Lille,Online,22,3278,149,1,0
+2026-11-30,Eye contour,Lille,Online,14,1680,120,1,0
+2026-11-30,Cleansing oil,Lille,Online,23,1564,68,2,0
+2026-11-30,Gift set,Lille,Online,12,2880,240,1,0
+2026-12-07,Serum,Paris,Boutique,93,16833,181,1,0
+2026-12-07,Night cream,Paris,Boutique,86,12814,149,1,0
+2026-12-07,Eye contour,Paris,Boutique,58,6902,119,0,0
+2026-12-07,Cleansing oil,Paris,Boutique,113,7571,67,0,0
+2026-12-07,Gift set,Paris,Boutique,40,9560,239,0,2
+2026-12-07,Serum,Paris,Online,96,17472,182,5,0
+2026-12-07,Night cream,Paris,Online,60,8760,146,4,0
+2026-12-07,Eye contour,Paris,Online,48,5616,117,4,0
+2026-12-07,Cleansing oil,Paris,Online,76,5092,67,5,0
+2026-12-07,Gift set,Paris,Online,30,7170,239,2,2
+2026-12-07,Serum,Milan,Boutique,79,14378,182,1,0
+2026-12-07,Night cream,Milan,Boutique,63,9198,146,0,0
+2026-12-07,Eye contour,Milan,Boutique,41,4838,118,1,0
+2026-12-07,Cleansing oil,Milan,Boutique,80,5360,67,0,0
+2026-12-07,Gift set,Milan,Boutique,37,8732,236,0,0
+2026-12-07,Serum,Milan,Online,56,10192,182,3,0
+2026-12-07,Night cream,Milan,Online,46,6808,148,3,0
+2026-12-07,Eye contour,Milan,Online,30,3510,117,2,0
+2026-12-07,Cleansing oil,Milan,Online,58,3886,67,4,0
+2026-12-07,Gift set,Milan,Online,27,6345,235,1,1
+2026-12-07,Serum,Marseille,Boutique,36,6552,182,0,0
+2026-12-07,Night cream,Marseille,Boutique,35,5145,147,0,0
+2026-12-07,Eye contour,Marseille,Boutique,19,2242,118,0,1
+2026-12-07,Cleansing oil,Marseille,Boutique,37,2442,66,0,0
+2026-12-07,Gift set,Marseille,Boutique,19,4503,237,0,0
+2026-12-07,Serum,Marseille,Online,31,5673,183,2,0
+2026-12-07,Night cream,Marseille,Online,24,3504,146,2,0
+2026-12-07,Eye contour,Marseille,Online,20,2340,117,1,0
+2026-12-07,Cleansing oil,Marseille,Online,29,1914,66,1,1
+2026-12-07,Gift set,Marseille,Online,19,4522,238,1,0
+2026-12-07,Serum,Lille,Boutique,31,5611,181,0,0
+2026-12-07,Night cream,Lille,Boutique,25,3650,146,0,0
+2026-12-07,Eye contour,Lille,Boutique,16,1872,117,0,0
+2026-12-07,Cleansing oil,Lille,Boutique,28,1848,66,0,0
+2026-12-07,Gift set,Lille,Boutique,15,3570,238,0,0
+2026-12-07,Serum,Lille,Online,25,4500,180,1,0
+2026-12-07,Night cream,Lille,Online,20,2960,148,1,0
+2026-12-07,Eye contour,Lille,Online,14,1666,119,1,0
+2026-12-07,Cleansing oil,Lille,Online,24,1608,67,1,0
+2026-12-07,Gift set,Lille,Online,12,2808,234,1,0
+2026-12-14,Serum,Paris,Boutique,101,18281,181,2,0
+2026-12-14,Night cream,Paris,Boutique,79,11692,148,1,0
+2026-12-14,Eye contour,Paris,Boutique,55,6380,116,1,0
+2026-12-14,Cleansing oil,Paris,Boutique,96,6528,68,2,0
+2026-12-14,Gift set,Paris,Boutique,26,6188,238,0,3
+2026-12-14,Serum,Paris,Online,89,16287,183,7,0
+2026-12-14,Night cream,Paris,Online,68,10132,149,4,0
+2026-12-14,Eye contour,Paris,Online,40,4680,117,3,0
+2026-12-14,Cleansing oil,Paris,Online,77,5236,68,5,0
+2026-12-14,Gift set,Paris,Online,27,6480,240,1,3
+2026-12-14,Serum,Milan,Boutique,79,14299,181,0,0
+2026-12-14,Night cream,Milan,Boutique,68,10132,149,1,0
+2026-12-14,Eye contour,Milan,Boutique,46,5474,119,0,0
+2026-12-14,Cleansing oil,Milan,Boutique,64,4224,66,1,0
+2026-12-14,Gift set,Milan,Boutique,36,8496,236,0,0
+2026-12-14,Serum,Milan,Online,62,11284,182,3,0
+2026-12-14,Night cream,Milan,Online,48,7008,146,3,0
+2026-12-14,Eye contour,Milan,Online,29,3451,119,1,0
+2026-12-14,Cleansing oil,Milan,Online,59,3953,67,3,0
+2026-12-14,Gift set,Milan,Online,29,6786,234,2,0
+2026-12-14,Serum,Marseille,Boutique,37,6734,182,0,0
+2026-12-14,Night cream,Marseille,Boutique,32,4736,148,0,0
+2026-12-14,Eye contour,Marseille,Boutique,21,2478,118,0,0
+2026-12-14,Cleansing oil,Marseille,Boutique,41,2706,66,0,0
+2026-12-14,Gift set,Marseille,Boutique,21,4998,238,0,0
+2026-12-14,Serum,Marseille,Online,36,6588,183,3,0
+2026-12-14,Night cream,Marseille,Online,25,3725,149,1,0
+2026-12-14,Eye contour,Marseille,Online,15,1785,119,1,1
+2026-12-14,Cleansing oil,Marseille,Online,29,1914,66,1,0
+2026-12-14,Gift set,Marseille,Online,14,3332,238,1,0
+2026-12-14,Serum,Lille,Boutique,28,5068,181,0,0
+2026-12-14,Night cream,Lille,Boutique,18,2682,149,0,1
+2026-12-14,Eye contour,Lille,Boutique,17,2006,118,0,0
+2026-12-14,Cleansing oil,Lille,Boutique,28,1848,66,0,0
+2026-12-14,Gift set,Lille,Boutique,13,3055,235,0,0
+2026-12-14,Serum,Lille,Online,29,5307,183,2,0
+2026-12-14,Night cream,Lille,Online,21,3066,146,1,0
+2026-12-14,Eye contour,Lille,Online,14,1638,117,1,0
+2026-12-14,Cleansing oil,Lille,Online,24,1608,67,1,0
+2026-12-14,Gift set,Lille,Online,13,3081,237,1,0
