@@ -14,15 +14,12 @@ DATA_FILE = Path(__file__).resolve().parent.parent / "data" / "real_companies.cs
 ACCENT = "#7a1f2b"
 GREY = "#b9b9b9"
 
-# Short English labels for the sector column (the CSV keeps the original wording).
+# Sector family from the first word of the sector column.
 FAMILY = {
-    "Luxe": "Luxury",
-    "Beauté": "Beauty",
-    "Grande distribution": "Retail",
-    "Distribution": "Retail",
-    "Prêt-à-porter": "Retail",
-    "Ameublement": "Retail",
-    "Fabricant": "Supplier (manufacturer)",
+    "Luxury": "Luxury",
+    "Beauty": "Beauty",
+    "Retail": "Retail",
+    "Supplier": "Supplier (manufacturer)",
 }
 
 
