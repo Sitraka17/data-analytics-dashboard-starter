@@ -1,0 +1,13 @@
+store_id,store,city,country,format,sales_area_m2
+S01,Paris Marais,Paris,France,Flagship,420
+S02,Paris Saint-Lazare,Paris,France,City,310
+S03,Lyon Bellecour,Lyon,France,City,290
+S04,Bordeaux Sainte-Catherine,Bordeaux,France,City,260
+S05,Lille Grand Place,Lille,France,City,240
+S06,Nantes Graslin,Nantes,France,City,220
+S07,Marseille Prado,Marseille,France,Mall,350
+S08,Nice Massena,Nice,France,City,230
+S09,Milano Brera,Milan,Italy,Flagship,380
+S10,Roma Via del Corso,Rome,Italy,City,330
+S11,Torino Centro,Turin,Italy,City,250
+S12,Bologna Fiera Outlet,Bologna,Italy,Outlet,400

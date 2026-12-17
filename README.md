@@ -2,7 +2,23 @@
 
 A Streamlit dashboard for a business-school data analytics course. Project groups fork it, replace the data with their own, and publish a live dashboard for free.
 
-All bundled data is **fictional**, generated for teaching. Any resemblance to a real company is accidental.
+## Pages and who they are for
+
+Choose a page with the **Programme** selector at the top of the sidebar.
+
+| Page | For | What you practise | Data |
+|---|---|---|---|
+| Session 2 (course) | All groups of the course | The Session 2 dashboard (one question, scorecards, one trend, one breakdown, one filter) and the full analysis with forecasts | Fictional: `data/luxe.csv`, `data/retail.csv` |
+| GEA: management accounting | Bachelor GEA (business management and accounting) | Scorecards, simplified income statement, break-even point and margin of safety, working capital, key ratios, guided exercises | Fictional: `data/gea_monthly.csv` |
+| Purchasing: suppliers | Master Purchasing | ABC (Pareto) analysis, Kraljic matrix, supplier scorecard, total cost of ownership, economic order quantity, guided exercises | Fictional: `data/purchasing_suppliers.csv`, `data/purchasing_orders.csv`, `data/purchasing_tco.csv` |
+| Retail: stores | Master Retail | Store league table, one store against the chain, sales = footfall x conversion x basket, stock cover against markdown, guided exercises | Fictional: `data/retail_stores.csv`, `data/retail_weekly.csv` |
+| Luxury: clienteling | Master Luxury | Repeat purchase and time to return, revenue concentration, clienteling actions and selection bias, price and discount discipline, guided exercises | Fictional: `data/luxury_clients.csv`, `data/luxury_orders.csv` |
+| Real companies | All programmes | Compare revenue, margins, revenue per employee and per store of real groups (LVMH, Kering, Hermes, Richemont, Prada, L'Oreal, Carrefour, Decathlon, Inditex, H&M, Fnac Darty, IKEA Ingka, Groupe SEB) | **Real**: `data/real_companies.csv` |
+
+## Which data is real, which is fictional
+
+- **Real**: only `data/real_companies.csv`. Each row comes from the company's published annual results, with the fiscal year and the link to the source document in the `source_url` column. The `note` column explains each figure. Fiscal years do not all end on 31 December.
+- **Fictional**: everything else. Weekly sales, suppliers, stores, clients and accounts are generated for teaching by the scripts `data/make_*.py`. The companies in these files (for example Maison Aurele, Vellard Home, Brisset Retail) are **invented**. Any resemblance to a real company is accidental.
 
 ## What is inside
 
@@ -24,7 +40,7 @@ The dashboard (`app.py`) shows:
    - Retail only: reorder point per supplier = forecast weekly demand x mean lead time (weeks) + safety stock, where safety stock = 1.65 x standard deviation of weekly demand x square root of lead time (weeks).
 5. **Use your own data**: upload any CSV, pick a date column, a numeric metric and an optional category column, and get the same trend chart and forecast.
 
-The calculations live in `analytics.py`, the page layout in `app.py`.
+The calculations live in `analytics.py`, the page layout in `app.py`. Each programme page is a module in `modules/` (`gea.py`, `purchasing.py`, `retail.py`, `luxury.py`, `real.py`) with a `render()` function.
 
 ## Run it on your computer
 

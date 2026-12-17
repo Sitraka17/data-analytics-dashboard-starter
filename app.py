@@ -1,7 +1,7 @@
 """Data analytics dashboard starter.
 
 Run locally:  streamlit run app.py
-All bundled data is fictional and made for teaching.
+Bundled data is fictional and made for teaching, except data/real_companies.csv (published results, with sources).
 """
 
 import pandas as pd
@@ -70,6 +70,23 @@ def forecast_figure(history: pd.Series, fc: pd.DataFrame, label: str):
 
 
 # Sidebar ------------------------------------------------------------------
+PROGRAMMES = {
+    "Session 2 (course)": None,
+    "GEA: management accounting": "gea",
+    "Purchasing: suppliers": "purchasing",
+    "Retail: stores": "retail",
+    "Luxury: clienteling": "luxury",
+    "Real companies": "real",
+}
+st.sidebar.markdown("### Programme")
+programme = st.sidebar.radio("Programme", list(PROGRAMMES), label_visibility="collapsed",
+                             help="Session 2 is the course dashboard. The other pages are cases for "
+                                  "GEA, Master Purchasing, Master Retail and Master Luxury students.")
+if PROGRAMMES[programme]:
+    import importlib
+    importlib.import_module(f"modules.{PROGRAMMES[programme]}").render()
+    st.stop()
+
 st.sidebar.markdown("### Dataset")
 name = st.sidebar.radio("Choose a dataset", list(DATASETS), label_visibility="collapsed")
 cfg = DATASETS[name]

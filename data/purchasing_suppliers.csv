@@ -1,0 +1,41 @@
+supplier_id,supplier,category,country,supply_risk_score,lead_time_days
+S01,Vellard Home,Home textiles,Portugal,4,8
+S02,Maison Aurele,Leather goods,France,8,12
+S03,Tissages Corbin,Home textiles,France,5,9
+S04,Ostrava Glassworks Kolda,Tableware,Czechia,3,9
+S05,Lumeira Ceramica,Tableware,Portugal,5,20
+S06,Bremond Packaging,Packaging,France,4,9
+S07,Kartonaj Yildem,Packaging,Turkey,3,24
+S08,Saverno Pelletteria,Leather goods,Italy,7,11
+S09,Nordlys Candle Works,Home fragrance,Denmark,6,23
+S10,Ferrand et Mazel,Furniture,France,6,20
+S11,Hollbeck Timber,Furniture,Poland,6,18
+S12,Quanzhou Brightway Textile,Apparel,China,5,53
+S13,Dhaka Rivermill Garments,Apparel,Bangladesh,4,54
+S14,Anadol Knit,Apparel,Turkey,5,20
+S15,Casavel Lighting,Lighting,Spain,4,5
+S16,Lumio Brenner,Lighting,Germany,7,23
+S17,Pradelle Parfums Sud,Home fragrance,France,7,23
+S18,Gessano Marmi,Tableware,Italy,4,24
+S19,Tannerie Vauquois,Leather goods,France,8,10
+S20,Hanoi Greenleaf Rattan,Furniture,Vietnam,8,71
+S21,Mirelle Bijoux,Accessories,France,5,21
+S22,Valdoro Accessori,Accessories,Italy,5,7
+S23,Shenzhen Kelvio Electronics,Small electricals,China,9,58
+S24,Brugmann Elektro,Small electricals,Germany,7,21
+S25,Logistica Ferraz,Transport services,Spain,3,9
+S26,Transports Ollivet,Transport services,France,3,5
+S27,Imprimerie Castagne,Printed media,France,1,19
+S28,Druckhaus Wellner,Printed media,Germany,1,12
+S29,Linhas Amaral,Home textiles,Portugal,3,22
+S30,Sokolov Woodcraft,Furniture,Poland,6,7
+S31,Kanpur Loomcraft,Home textiles,India,5,54
+S32,Ateliers Roussange,Accessories,France,5,6
+S33,Cerámicas Valtierra,Tableware,Spain,6,18
+S34,Ecopak Morvan,Packaging,France,1,11
+S35,Dongguan Yuehai Plastics,Packaging,China,2,46
+S36,Hartwell Cleaning Supplies,Store supplies,United Kingdom,1,7
+S37,Fournitures Daubry,Store supplies,France,1,18
+S38,Securis Gardiennage Lemaire,Store services,France,2,16
+S39,Nettoyage Pradier,Store services,France,3,6
+S40,Kolmar Display Systems,Store fixtures,Germany,8,15
