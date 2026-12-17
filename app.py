@@ -135,7 +135,7 @@ if view == "Session 2 dashboard":
         figb = go.Figure(go.Bar(x=b["revenue"], y=b.index, orientation="h",
                                 marker_color=[ACCENT if c == top_city else "#b9b9b9" for c in b.index],
                                 text=[f"{v / 1e3:,.0f} k" for v in b["revenue"]], textposition="outside"))
-        figb.update_xaxes(visible=False)
+        figb.update_xaxes(visible=False, range=[0, b["revenue"].max() * 1.3])
         st.plotly_chart(style(figb, height=330), width="stretch")
         caption(2, f"Revenue by city, sorted. {top_city} highlighted. Stockout days by city: "
                    + ", ".join(f"{c} {int(v)}" for c, v in by_city['stockout'].sort_values(ascending=False).items()) + ".")
