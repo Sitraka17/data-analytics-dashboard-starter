@@ -144,7 +144,8 @@ def anomalies(df: pd.DataFrame, metric: str, name: str | None = None, window: in
     """Weeks where the metric is more than z std away from its rolling mean."""
     s = df.groupby(pd.Grouper(key="week", freq="W-MON"))[metric].sum()
     mean = s.rolling(window, min_periods=window).mean().shift(1)
-    std = s.rolling(window, min_periods=window).std().shift(1)
+    # A flat history has no spread: no z-score can be computed, so no alert (avoids infinite scores).
+    std = s.rolling(window, min_periods=window).std().shift(1).replace(0, np.nan)
     dev = (s - mean) / std
     flagged = dev[dev.abs() > z].dropna()
     rows = []
@@ -200,4 +201,8 @@ def reorder_suggestions(df: pd.DataFrame, service_z: float = 1.65) -> pd.DataFra
                 "on-time rate": f"{g['on_time'].mean():.0%}",
             }
         )
-    return pd.DataFrame(rows).sort_values("reorder point (units)", ascending=False).reset_index(drop=True)
+    cols = ["supplier", "forecast weekly demand (units)", "mean lead time (weeks)", "safety stock (units)",
+            "reorder point (units)", "on-time rate"]
+    if not rows:
+        return pd.DataFrame(columns=cols)
+    return pd.DataFrame(rows, columns=cols).sort_values("reorder point (units)", ascending=False).reset_index(drop=True)

@@ -20,11 +20,15 @@ from analytics import (
     reorder_suggestions,
     weekly,
 )
+from modules.common import lesson, present
 
 ACCENT = "#7a1f2b"
 PALETTE = ["#7a1f2b", "#1f3a5f", "#5b6b3a", "#8a6d3b", "#4a4a4a", "#9c6b7a", "#2f6f73"]
 
 st.set_page_config(page_title="Data analytics dashboard starter", layout="wide")
+# Long finding titles: keep them readable on a phone.
+st.markdown("<style>@media (max-width: 640px) { h1 { font-size: 1.45rem !important; line-height: 1.25 !important; } "
+            "h2 { font-size: 1.25rem !important; } }</style>", unsafe_allow_html=True)
 
 
 def style(fig, height=380):
@@ -82,6 +86,8 @@ st.sidebar.markdown("### Programme")
 programme = st.sidebar.radio("Programme", list(PROGRAMMES), label_visibility="collapsed",
                              help="Session 2 is the course dashboard. The other pages are cases for "
                                   "GEA, Master Purchasing, Master Retail and Master Luxury students.")
+st.sidebar.caption("Session 2, GEA, Purchasing, Retail and Luxury use fictional companies and fictional data. "
+                   "Real companies uses published annual results, with a source for every row.")
 if PROGRAMMES[programme]:
     import importlib
     importlib.import_module(f"modules.{PROGRAMMES[programme]}").render()
@@ -124,6 +130,11 @@ if view == "Session 2 dashboard":
     st.title(f"{top_city} brings {share:.0%} of {product.lower() if product != 'All products' else 'all'} revenue; "
              f"{worst} has the most empty-shelf days ({int(by_city.loc[worst, 'stockout'])}).")
     st.caption(f"Question: {question}")
+    st.markdown("**Method.** Three scorecards compare the second half of the year with the first half. "
+                "The trend chart adds an 8-week prediction: a straight line fitted on past weeks, with a band "
+                "that shows how far past weeks were from that line. The breakdown ranks cities by revenue, "
+                "and the caption lists empty-shelf (stockout) days by city, so you can see whether the biggest "
+                "city is also the one that loses sales.")
 
     # 2. Two or three scorecards from the top of the tree ---------------
     h1 = d[d["week"] < w_all.index[half]]
@@ -190,6 +201,22 @@ if df.empty:
     st.warning("No rows match the filters. Clear a filter in the sidebar.")
     st.stop()
 
+if name == "Luxury skincare":
+    lesson(st,
+           "Where does the revenue of this fictional skincare brand come from (city, product, channel), "
+           "is it growing, and where do empty shelves and returns cost money?",
+           "Use the sidebar filters to cut the data, then read the scorecards, the weekly trend split by one "
+           "dimension, and two rankings. The second part shows three simple models: a linear trend extended "
+           "8 weeks ahead, an alert on weeks far from their recent average, and the reason read from the same data.")
+else:
+    lesson(st,
+           "Which suppliers of this fictional retailer earn the most margin, which deliver late, and how much "
+           "stock should be reordered from each?",
+           "Use the sidebar filters to cut the data, then read the scorecards, the weekly trend split by one "
+           "dimension, the margin by supplier and the on-time rate by supplier. The second part shows three "
+           "simple models: a linear trend extended 8 weeks ahead, an alert on unusual weeks, and a reorder point "
+           "per supplier (expected demand during the lead time plus a safety stock).")
+
 period = f"{df['week'].min():%d %b %Y} to {df['week'].max():%d %b %Y}"
 st.caption(f"Period: {period}. {len(df):,} rows after filters.")
 
@@ -234,14 +261,15 @@ else:
 with left:
     st.subheader(t2)
     fig2 = go.Figure(go.Bar(x=a.values, y=a.index, orientation="h", marker_color=ACCENT,
-                            text=[f"{v:,.0f}" for v in a.values], textposition="outside"))
+                            text=[f"{v:,.0f}" for v in a.values], textposition="outside", cliponaxis=False))
+    fig2.update_xaxes(range=[min(0, a.min() * 1.3), max(a.max(), 0) * 1.3 or 1])
     st.plotly_chart(style(fig2, 320), width="stretch")
     caption(2, f"{t2}, sorted. Filters applied.")
 with right:
     st.subheader(t3)
     fig3 = go.Figure(go.Bar(x=b.values, y=b.index, orientation="h", marker_color="#1f3a5f",
-                            text=[format(v, fmt3) for v in b.values], textposition="outside"))
-    fig3.update_xaxes(tickformat=fmt3)
+                            text=[format(v, fmt3) for v in b.values], textposition="outside", cliponaxis=False))
+    fig3.update_xaxes(tickformat=fmt3, range=[0, max(b.max() * 1.25, 0.01)])
     st.plotly_chart(style(fig3, 320), width="stretch")
     caption(3, f"{t3}, sorted. Filters applied.")
 
@@ -279,7 +307,10 @@ st.caption(f"**Table 1.** Weeks where {metric_label.lower()} is more than 2 stan
 if name == "Retail purchasing":
     st.subheader("c. Reorder suggestion per supplier")
     ro = reorder_suggestions(df)
-    st.dataframe(ro, hide_index=True, width="stretch")
+    if ro.empty:
+        st.info("At least 3 weeks of sales per supplier are needed for a reorder suggestion.")
+    else:
+        st.dataframe(ro, hide_index=True, width="stretch")
     st.caption("**Table 2.** Reorder point = forecast weekly demand x mean lead time in weeks + safety stock. "
                "Safety stock = 1.65 x std of weekly demand x square root of lead time in weeks "
                "(about 95% service level).")
@@ -323,5 +354,11 @@ if up is not None:
     else:
         st.info("At least 4 weeks of data are needed for a forecast.")
 
-st.markdown("---")
-st.caption("Teaching starter. Fictional data. Fork it, swap the CSV, and make it yours.")
+present(st, [
+    "Read the title aloud: it is the finding. Check that the numbers on screen support it.",
+    "Pick one filter that changes the story (a city, a channel, a supplier) and say what changes.",
+    "Use one model from the second part (forecast, alert or reorder point) and say what decision it supports.",
+    "Name one limit: a straight-line forecast ignores seasons and promotions.",
+], title="Try this, then say it in your presentation")
+st.caption("Teaching starter. Fictional data: the brand, the retailer and the suppliers are invented. "
+           "Fork it, swap the CSV, and make it yours.")

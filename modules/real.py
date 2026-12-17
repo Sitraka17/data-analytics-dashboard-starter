@@ -10,6 +10,8 @@ from pathlib import Path
 import pandas as pd
 import plotly.graph_objects as go
 
+from modules.common import kicker, lesson, present
+
 DATA_FILE = Path(__file__).resolve().parent.parent / "data" / "real_companies.csv"
 ACCENT = "#7a1f2b"
 GREY = "#b9b9b9"
@@ -69,8 +71,7 @@ def render() -> None:
 
     df = load()
 
-    st.markdown(f"<p style='color:{ACCENT};margin-bottom:0;font-size:0.9rem;letter-spacing:0.05em'>"
-                "REAL COMPANIES &middot; PUBLISHED ANNUAL RESULTS</p>", unsafe_allow_html=True)
+    kicker(st, "REAL COMPANIES &middot; PUBLISHED ANNUAL RESULTS, EACH ROW SOURCED")
 
     top_rev = df.loc[df["revenue_m_eur"].idxmax()]
     top_m = df.loc[df["operating_margin_pct"].idxmax()]
@@ -78,8 +79,18 @@ def render() -> None:
     st.title(f"{top_m['company']} earns {top_m['operating_margin_pct']:.0f} cents of operating profit per euro of sales; "
              f"{low_m['company']} earns {low_m['operating_margin_pct']:.1f} cents")
 
-    st.info("These figures are real and come from each company's published results; "
-            "everything else in this app is fictional.")
+    st.info("These figures are real. Each one comes from the company's published annual results, and the "
+            "link to the source document is in Table 1. Everything else in this app is fictional.")
+    lesson(
+        st,
+        "Why does a luxury house such as Hermès keep about 41 cents of operating profit on each euro of sales "
+        "while a food retailer such as Carrefour keeps under 3, and what does each business model need "
+        "(people, stores, stock) to make its revenue?",
+        "We take figures exactly as each company published them, convert nothing except H&M (from SEK), and "
+        "compute only simple ratios: net margin = net income / revenue, revenue per employee, revenue per store. "
+        "Fiscal years and definitions differ between companies (recurring operating income, EBIT, operating "
+        "result from activity), so read the note of each row before you compare two numbers.",
+    )
     st.markdown(
         f"{len(df)} companies: luxury groups, beauty, retailers and one supplier. "
         "Fiscal years do not all end on 31 December (Richemont ends in March, Inditex in January, "
@@ -88,12 +99,17 @@ def render() -> None:
     )
 
     families = ["All"] + sorted(df["family"].unique())
-    fam = st.radio("Filter: sector", families, horizontal=True)
+    fam = st.radio("Filter: sector", families, horizontal=True, key="real_family")
     d = df if fam == "All" else df[df["family"] == fam]
+    if fam != "All":
+        top_rev = d.loc[d["revenue_m_eur"].idxmax()]
+        dm = d.dropna(subset=["operating_margin_pct"])
+        if not dm.empty:
+            top_m = dm.loc[dm["operating_margin_pct"].idxmax()]
+            low_m = dm.loc[dm["operating_margin_pct"].idxmin()]
 
     c1, c2, c3 = st.columns(3)
-    c1.metric("Largest revenue", f"{top_rev['revenue_m_eur'] / 1000:,.1f} bn EUR",
-              help=f"{top_rev['company']}, {top_rev['fiscal_year']}")
+    c1.metric("Largest revenue", f"{top_rev['revenue_m_eur'] / 1000:,.1f} bn EUR")
     c1.caption(f"{top_rev['company']}, {top_rev['fiscal_year']}")
     c2.metric("Highest operating margin", f"{top_m['operating_margin_pct']:.1f} %")
     c2.caption(f"{top_m['company']}, {top_m['fiscal_year']}")
@@ -121,7 +137,8 @@ def render() -> None:
                           textposition="outside", cliponaxis=False))
     fig2.update_layout(barmode="group", showlegend=True,
                        legend=dict(orientation="h", yanchor="bottom", y=1.02, x=0, title=None))
-    fig2.update_xaxes(title="% of revenue", range=[min(0, m["net_margin_pct"].min()) * 1.4, 50])
+    hi = max(m["operating_margin_pct"].max(), m["net_margin_pct"].max())
+    fig2.update_xaxes(title="% of revenue", range=[min(0, m["net_margin_pct"].min()) * 1.6, hi * 1.25])
     _style(fig2, height=55 * len(m) + 100)
     fig2.update_layout(showlegend=True)
     st.plotly_chart(fig2, width="stretch")
@@ -152,7 +169,8 @@ def render() -> None:
         else:
             st.plotly_chart(_hbar(p, lambda v: f"{v:,.1f} m", height=40 * len(p) + 80), width="stretch")
             caption(4, "Revenue per store in million EUR = total revenue / number of stores. "
-                       "Total revenue includes online and wholesale sales, so this overstates what one store sells.")
+                       "Total revenue includes online and wholesale sales, so this overstates what one store sells. "
+                       "Store counts are not defined the same way everywhere (franchised stores, other formats).")
 
     st.divider()
 
@@ -212,7 +230,18 @@ def render() -> None:
             "Ranking (million EUR per store): "
             + ", ".join(f"{c} {v:,.1f}" for c, v in ps.items()) + ". "
             "The ratio mixes very different things: IKEA stores are huge warehouses, Fnac Darty counts "
-            "franchised stores, and LVMH revenue includes wines, spirits, perfumes sold in other shops. "
+            "franchised stores, LVMH revenue includes wines, spirits and perfumes sold in other shops, and "
+            "Prada's year-end store count includes 220 Versace stores whose sales are in revenue for one month only. "
             "To compare like with like you need sales made in own stores only, and sales area in square metres "
             "(sales per square metre, as on the Retail page)."
         )
+
+    present(st, [
+        "Pick two companies with different business models (for example Hermès and Carrefour, or Inditex and H&M) "
+        "and give both margins with their fiscal year.",
+        "Explain the gap with the business model: price level, scarcity, own stores or not, gross margin "
+        "(read the notes in Table 1).",
+        "Add one productivity ratio (revenue per employee or per store) and say what it hides.",
+        "Cite your source: company, document and fiscal year, as in Table 1. Never compare two figures "
+        "without checking that they measure the same thing.",
+    ])

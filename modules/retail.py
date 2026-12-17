@@ -10,6 +10,8 @@ import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
 
+from modules.common import kicker, lesson, present
+
 ACCENT = "#7a1f2b"
 GREY = "#9a9a9a"
 DARK = "#1f3a5f"
@@ -129,11 +131,19 @@ def render():
     dec_bottom, _, _ = lever_decomposition(league_all.loc[bottom], chain_all)
     main_lever = dec_bottom.loc[dec_bottom["Contribution (EUR per week)"].abs().idxmax(), "Lever"]
 
-    st.markdown(f"<p style='color:{ACCENT};margin-bottom:0;font-size:0.9rem;letter-spacing:0.05em'>"
-                f"RETAIL: STORES &middot; {CHAIN} (fictional chain), 12 stores, 52 weeks of 2026</p>",
-                unsafe_allow_html=True)
+    kicker(st, f"RETAIL: STORES &middot; {CHAIN.upper()} (FICTIONAL CHAIN, FICTIONAL DATA), "
+               f"{stores['store_id'].nunique()} STORES, {weekly_all['week'].nunique()} WEEKS OF 2026")
     st.title(f"{top} sells {ratio:.1f} times more per square metre than {bottom}; "
              f"for {bottom}, {main_lever.lower()} is the biggest lever")
+    lesson(
+        st,
+        f"Which {CHAIN} stores under-perform, and for each one, should the area manager work on bringing "
+        "people in, turning visitors into buyers, or selling more to each buyer?",
+        "We compare stores on sales per square metre, so that a small store and a flagship can be ranked together. "
+        "Then we use one identity, sales = footfall x conversion rate x average basket, to split the gap between "
+        "one store and the average store into those three levers (the split uses logarithms so the three parts add "
+        "up exactly to the gap in euros). Ratios are always computed from totals, never by averaging weekly ratios.",
+    )
     st.markdown("**What you will learn:** read a store league table, compare one store with its chain, "
                 "and split a sales gap into footfall, conversion and basket to know which lever to pull.")
 
@@ -185,8 +195,9 @@ def render():
         x=lt["Sales per m2 (EUR/yr)"], y=lt.index, orientation="h",
         marker_color=[ACCENT if s == lt.index[-1] else GREY for s in lt.index],
         text=[f"{v:,.0f}" for v in lt["Sales per m2 (EUR/yr)"]], textposition="outside",
-        name="Sales per m2",
+        name="Sales per m2", cliponaxis=False,
     ))
+    fig1.update_xaxes(range=[0, lt["Sales per m2 (EUR/yr)"].max() * 1.18])
     fig1.add_vline(x=chain["Sales per m2 (EUR/yr)"], line_dash="dot", line_color=DARK,
                    annotation_text="Chain", annotation_position="top")
     fig1.update_layout(showlegend=False, xaxis_title="Sales per m2, EUR per year")
@@ -234,8 +245,9 @@ def render():
     fig2.add_trace(go.Scatter(x=sw.index, y=sw.values, name=store, line=dict(color=ACCENT, width=2.5)))
     fig2.update_layout(yaxis_title="Weekly sales per m2 (EUR)", xaxis_title=None)
     st.plotly_chart(_style(fig2, 360), width="stretch")
-    caption(2, f"Weekly sales per square metre, {store} against the chain. Peaks in January and July are the sales "
-               f"periods, the December peak is Christmas. Fictional data.")
+    caption(2, f"Weekly sales per square metre, {store} against the chain (chain = total sales / total sales area "
+               "of the selection). The December peak is Christmas. The January and summer sales periods show more "
+               "in the markdown share (exercise 3) than in total sales. Fictional data.")
 
     # ---------------- Figure 3: lever decomposition --------------------------
     st.subheader("3. Which lever? Sales = footfall x conversion x basket")
@@ -246,7 +258,10 @@ def render():
         x=d["Contribution (EUR per week)"], y=d["Lever"], orientation="h",
         marker_color=[ACCENT if v < 0 else DARK for v in d["Contribution (EUR per week)"]],
         text=[f"{v:+,.0f}" for v in d["Contribution (EUR per week)"]], textposition="outside",
+        cliponaxis=False,
     ))
+    span = max(d["Contribution (EUR per week)"].abs().max(), 1.0) * 1.35
+    fig3.update_xaxes(range=[-span, span])
     fig3.add_vline(x=0, line_color="#1a1a1a", line_width=1)
     fig3.update_layout(showlegend=False, xaxis_title="Contribution to the weekly sales gap (EUR)")
     st.plotly_chart(_style(fig3, 260), width="stretch")
@@ -325,5 +340,14 @@ def render():
                     f"smaller first quantities for that store and replenish from sell-through, so less stock "
                     f"ends up discounted.")
 
-    st.divider()
-    st.caption("Fictional data for teaching. Company names are invented.")
+    present(st, [
+        f"State the spread: {top} sells {ratio:.1f} times more per square metre than {bottom}.",
+        f"For the store you chose, say which lever (footfall, conversion or basket) explains most of its gap, "
+        "with the euros per week from Figure 3.",
+        "Propose one action that matches that lever: marketing or location for footfall, staffing and stock "
+        "availability for conversion, cross-selling and price architecture for the basket.",
+        "Add one stock message from Figure 4: which store holds too much stock and pays for it in markdowns?",
+        "Say what you would measure to check the action worked, and over how many weeks.",
+    ])
+    st.caption("Fictional data for teaching. Maison Lorient and its stores are invented; "
+               "any resemblance to a real company is accidental.")

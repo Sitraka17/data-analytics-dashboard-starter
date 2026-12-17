@@ -9,6 +9,8 @@ from pathlib import Path
 import pandas as pd
 import plotly.graph_objects as go
 
+from modules.common import kicker, lesson, present
+
 DATA_FILE = Path(__file__).resolve().parent.parent / "data" / "gea_monthly.csv"
 COMPANY = "Vellard Home"
 ACCENT = "#7a1f2b"
@@ -125,7 +127,18 @@ def render() -> None:
     years = list(a.index)
     first = years[0]
 
+    kicker(st, f"GEA: MANAGEMENT ACCOUNTING &middot; {COMPANY.upper()} (FICTIONAL COMPANY, FICTIONAL DATA)")
     st.title(headline(a))
+    lesson(
+        st,
+        f"{COMPANY} sells more every year. Is it also earning more on each euro of sales, "
+        "and how much cash does its growth absorb?",
+        "We rebuild a simplified income statement from 36 months of accounts, then read three things: "
+        "the margins (what is left of each euro after each type of cost), the break-even point "
+        "(the sales level where profit is zero, assuming the cost of goods is the only variable cost) "
+        "and the cash conversion cycle (how many days of activity the company must finance itself). "
+        "Every number is computed from the data, so you can redo it in a spreadsheet.",
+    )
     st.markdown(
         "**What you will learn:** read a simplified income statement, find the "
         "break-even point, measure the cash tied up in working capital and explain "
@@ -211,8 +224,8 @@ def render() -> None:
     ))
     wf.update_yaxes(title="EUR", tickformat=",.0f")
     st.plotly_chart(_style(wf, 420), width="stretch", key="gea_fig1")
-    st.caption(f"Figure 1. From revenue to operating income in {year}. "
-               "Dark bars are subtotals, light bars are costs.")
+    st.caption(f"Figure 1. From revenue to operating income in {year}. Bar labels are in EUR thousand (k), the axis in EUR. "
+               "Dark red bars: revenue and subtotals; light bars: costs.")
 
     m = df.copy()
     m["gross_margin_rate"] = (m["revenue_eur"] - m["cogs_eur"]) / m["revenue_eur"]
@@ -227,9 +240,13 @@ def render() -> None:
     st.plotly_chart(_style(tr), width="stretch", key="gea_fig2")
     g0 = m.loc[m["year"] == first, "gross_margin_rate"].mean()
     g1 = m.loc[m["year"] == years[-1], "gross_margin_rate"].mean()
+    p0, p1 = a.loc[first, "avg_price"], a.loc[years[-1], "avg_price"]
+    u0, u1 = a.loc[first, "unit_var_cost"], a.loc[years[-1], "unit_var_cost"]
+    why = (f"the unit purchase cost rose {u1 / u0 - 1:+.1%} while the average price moved {p1 / p0 - 1:+.1%}"
+           if g1 < g0 else
+           f"the average price moved {p1 / p0 - 1:+.1%} and the unit purchase cost {u1 / u0 - 1:+.1%}")
     st.caption(f"Figure 2. Monthly margins, {first} to {years[-1]}. The average monthly "
-               f"gross margin rate moves from {pct(g0)} to {pct(g1)}: purchase costs rise "
-               "faster than selling prices.")
+               f"gross margin rate moves from {pct(g0)} to {pct(g1)}: {why}.")
 
     # ---- break-even
     st.subheader("3. Break-even point and margin of safety")
@@ -411,5 +428,16 @@ def render() -> None:
             "chase late customers, reduce slow-moving stock, renegotiate supplier terms."
         )
 
-    st.markdown("---")
-    st.caption("Fictional data for teaching. Company names are invented.")
+    present(st, [
+        f"State the finding in one sentence, with numbers: revenue {'grew' if L['revenue_eur'] >= a.loc[first, 'revenue_eur'] else 'fell'} "
+        f"{abs(L['revenue_eur'] / a.loc[first, 'revenue_eur'] - 1):.0%} between {first} and {last}, "
+        f"and the operating margin went from {pct(a.loc[first, 'operating_margin'])} to {pct(L['operating_margin'])}.",
+        "Explain the cause with Figure 2: which moved faster, the selling price or the unit purchase cost?",
+        f"Give the cash consequence with Figure 4: the cash conversion cycle is {L['ccc']:.0f} days in {last}; "
+        "say which component drives it.",
+        "Recommend one action for the finance manager (price, purchasing, stock or customer terms) and say "
+        "which ratio you would watch next month to check it works.",
+        "Name one limit: the break-even model treats every cost except COGS as fixed.",
+    ])
+    st.caption("Fictional data for teaching. Vellard Home is an invented company; "
+               "any resemblance to a real company is accidental.")

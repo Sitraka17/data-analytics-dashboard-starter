@@ -40,7 +40,7 @@ The dashboard (`app.py`) shows:
    - Retail only: reorder point per supplier = forecast weekly demand x mean lead time (weeks) + safety stock, where safety stock = 1.65 x standard deviation of weekly demand x square root of lead time (weeks).
 5. **Use your own data**: upload any CSV, pick a date column, a numeric metric and an optional category column, and get the same trend chart and forecast.
 
-The calculations live in `analytics.py`, the page layout in `app.py`. Each programme page is a module in `modules/` (`gea.py`, `purchasing.py`, `retail.py`, `luxury.py`, `real.py`) with a `render()` function.
+The calculations live in `analytics.py`, the page layout in `app.py`. Each programme page is a module in `modules/` (`gea.py`, `purchasing.py`, `retail.py`, `luxury.py`, `real.py`) with a `render()` function; `modules/common.py` holds the blocks every page shares (business question, method, what to say in your presentation).
 
 ## Run it on your computer
 

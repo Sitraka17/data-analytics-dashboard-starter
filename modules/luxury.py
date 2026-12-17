@@ -14,6 +14,8 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 
+from modules.common import kicker, lesson, present
+
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
 ACCENT = "#7a1f2b"
@@ -82,7 +84,9 @@ def _top_share(revenue: pd.Series, share: float = 0.10) -> float:
 
 def _bias_table(df: pd.DataFrame, col: str) -> pd.DataFrame:
     """Repeat rate with and without the action, inside each segment."""
-    t = df.groupby(["segment", col])["repeat_12m"].mean().unstack(col).reindex(SEGMENT_ORDER)
+    # reindex both axes: a filter can leave a segment, or a whole group, empty
+    t = (df.groupby(["segment", col])["repeat_12m"].mean().unstack(col)
+         .reindex(index=SEGMENT_ORDER, columns=[0, 1]))
     t = t.rename(columns={0: "without", 1: "with"})
     t["gap"] = t["with"] - t["without"]
     t["clients"] = df.groupby("segment").size().reindex(SEGMENT_ORDER)
@@ -113,9 +117,20 @@ def render() -> None:
     seg_rate_all = clients_all.groupby("segment")["repeat_12m"].mean()
     ratio = seg_rate_all["VIC"] / seg_rate_all["New"] if seg_rate_all["New"] else 0
 
+    kicker(st, "LUXURY: CLIENTELING &middot; MAISON AURELE (FICTIONAL COMPANY, FICTIONAL DATA)")
     st.title(
         f"The top 10% of Maison Aurele clients bring {_pct(top10_all)} of revenue, "
         f"and VIC clients come back {ratio:.1f} times as often as new clients"
+    )
+    lesson(
+        st,
+        "Which clients should Maison Aurele's advisors look after first, and do clienteling actions "
+        "(advisor follow-up, private appointments, loyalty programme) really make clients come back?",
+        "We follow each client from the first purchase and check whether a second purchase happens within "
+        "12 months. We compare segments on that repeat rate and on the revenue each client brings. To judge an "
+        "action, we first compare clients with and without it (the naive comparison), then make the same "
+        "comparison inside each segment, so that we compare like with like. The difference between the two "
+        "results is selection bias.",
     )
     st.markdown(
         "**What you will learn:** how to measure repeat purchase and client value, "
@@ -197,9 +212,10 @@ def render() -> None:
                 marker_color=[SEGMENT_COLORS[i] for i in s.index],
                 text=[_pct(v) for v in s["repeat_rate"]],
                 textposition="outside",
+                cliponaxis=False,
             )
         )
-        fig.update_xaxes(tickformat=".0%", range=[0, min(1, s["repeat_rate"].max() * 1.25)], title="Repeat within 12 months")
+        fig.update_xaxes(tickformat=".0%", range=[0, 1], title="Repeat within 12 months")
         st.plotly_chart(_style(fig, 300), width="stretch")
         st.caption(
             "Figure 1. Repeat purchase rate within 12 months by segment, sorted. "
@@ -281,6 +297,9 @@ def render() -> None:
 
     naive = clients.groupby(col)["repeat_12m"].mean().rename({0: "Without the action", 1: "With the action"})
     naive_gap = naive.get("With the action", float("nan")) - naive.get("Without the action", float("nan"))
+    if pd.isna(naive_gap):
+        st.info(f"Every selected client is in the same group for {action_label.lower()}, "
+                "so there is nothing to compare. Add more cities in section 1.")
     table = _bias_table(clients, col)
     within_gap = _weighted_gap(table)
 
@@ -301,7 +320,7 @@ def render() -> None:
         st.plotly_chart(_style(fig, 260), width="stretch")
         st.caption(
             f"Figure 5. Naive comparison for {action_label.lower()}: all clients mixed together. "
-            f"Gap: {naive_gap * 100:+.1f} points."
+            + (f"Gap: {naive_gap * 100:+.1f} points." if pd.notna(naive_gap) else "Gap: n/a.")
         )
     with right:
         long = table[["without", "with"]].reset_index().melt(id_vars="segment", var_name="group", value_name="rate")
@@ -317,7 +336,7 @@ def render() -> None:
             color_discrete_map={"Without the action": GREY, "With the action": ACCENT},
             text=long["rate"].map(lambda v: _pct(v) if pd.notna(v) else ""),
         )
-        fig.update_traces(textposition="outside")
+        fig.update_traces(textposition="outside", cliponaxis=False)
         fig.update_xaxes(tickformat=".0%", range=[0, 1.05], title="Repeat within 12 months")
         fig.update_yaxes(title=None)
         st.plotly_chart(_style(fig, 260), width="stretch")
@@ -328,8 +347,8 @@ def render() -> None:
 
     share = table["share_with_action"]
     st.markdown(
-        f"""
-**Why the two figures disagree.** The naive gap is **{naive_gap * 100:+.1f} points**, the gap inside segments is only
+        "" if pd.isna(naive_gap) else f"""
+**Why the two figures disagree.** The naive gap is **{naive_gap * 100:+.1f} points**, the gap inside segments is
 **{within_gap * 100:+.1f} points**. The action was not given at random: {_pct(share.get('VIC', 0))} of VIC clients received it,
 against {_pct(share.get('New', 0))} of new clients. VIC clients come back often anyway. So the group "with the action" is
 mostly made of clients who would have returned without it. This is **selection bias** (biais de sélection): the
@@ -414,8 +433,9 @@ give the action to half of them, and compare. Only then can you claim an effect.
     with st.expander("Show the answer"):
         st.markdown(
             f"The naive gap is {(naive_loy[1] - naive_loy[0]) * 100:+.1f} points, but inside segments the "
-            f"weighted gap is only {_weighted_gap(t_loy) * 100:+.1f} points. Members are mostly VIC and Core clients "
-            f"({_pct(t_loy.loc['VIC', 'share_with_action'])} of VIC are members, {_pct(t_loy.loc['New', 'share_with_action'])} of new clients). "
+            f"weighted gap is only {_weighted_gap(t_loy) * 100:+.1f} points. Membership is far more common among the clients "
+            f"who come back anyway ({_pct(t_loy.loc['VIC', 'share_with_action'])} of VIC are members, against "
+            f"{_pct(t_loy.loc['New', 'share_with_action'])} of new clients). "
             "The programme may help a little, but most of the naive gap is selection bias. "
             "To know the true effect, invite a random half of eligible new clients and compare after 12 months."
         )
@@ -440,5 +460,15 @@ give the action to half of them, and compare. Only then can you claim an effect.
             "because every visible markdown teaches clients to wait for the next one."
         )
 
-    st.divider()
-    st.caption("Fictional data for teaching. Company names are invented.")
+    present(st, [
+        f"Open with concentration: the top 10% of clients bring {_pct(top10_all)} of revenue, so losing a few "
+        "of them is a business event.",
+        "Show who comes back and how fast (Figures 1 and 2), and the value of one VIC compared with one new client.",
+        "Take one clienteling action and give both numbers: the naive gap and the gap inside segments. Explain "
+        "in one sentence why they differ.",
+        "Recommend a test, not a belief: give the action to a random half of eligible clients and measure the "
+        "repeat rate after 12 months.",
+        "End with discount discipline: name the channel above the guideline and what you would change.",
+    ])
+    st.caption("Fictional data for teaching. Maison Aurele is an invented company; "
+               "any resemblance to a real company is accidental.")

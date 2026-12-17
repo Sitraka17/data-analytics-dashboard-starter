@@ -12,6 +12,8 @@ import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
 
+from modules.common import kicker, lesson, present
+
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 ACCENT = "#7a1f2b"
 GREY = "#8c8c8c"
@@ -113,16 +115,28 @@ def render() -> None:
     a_share = float(abc.loc[abc["abc"] == "A", "share"].sum())
 
     # 1. Title that states a finding
+    kicker(st, f"PURCHASING: SUPPLIERS &middot; {BUYER.upper()} (FICTIONAL COMPANY, FICTIONAL DATA)")
     st.title(
         f"{n_a} of {n_sup} suppliers ({100 * n_a / n_sup:.0f}%) carry "
         f"{100 * a_share:.0f}% of {BUYER}'s 2026 spend"
+    )
+    lesson(
+        st,
+        f"{BUYER} buys from {n_sup} suppliers. Where should the purchasing team spend its negotiation time, "
+        "which suppliers put supply at risk, and is the cheapest offer really the cheapest?",
+        "We rank suppliers by spend and cut the list at 80% and 95% of cumulative spend (ABC, or Pareto, analysis). "
+        "We then place each supplier on two axes, spend and supply risk (Kraljic matrix), to choose a strategy per group. "
+        "Delivery performance comes from comparing each purchase order with what was promised (date, quantity, quality, price). "
+        "Finally, total cost of ownership (TCO) adds every cost of an offer to its price, and the economic order quantity "
+        "(EOQ) balances the cost of ordering against the cost of holding stock.",
     )
     st.markdown(
         "**What you will learn:** how a buyer ranks suppliers by spend (ABC), "
         "positions them by risk (Kraljic), scores their delivery performance, "
         "compares the full cost of an offer (TCO) and sizes an order (EOQ)."
     )
-    st.caption("Fictional data for teaching. Company names are invented.")
+    st.caption("Fictional data for teaching. Brisset Retail and all supplier names are invented; "
+               "any resemblance to a real company is accidental.")
 
     with st.expander("How to read this page"):
         st.markdown(
@@ -153,22 +167,24 @@ def render() -> None:
     st.header("1. ABC analysis: where does the money go?")
     colors = abc["abc"].map({"A": ACCENT, "B": GREY, "C": LIGHT})
     fig = go.Figure()
-    fig.add_bar(x=abc["supplier"], y=abc["spend_eur"], marker_color=colors, name="Spend",
-                hovertemplate="%{x}<br>EUR %{y:,.0f}<extra></extra>")
-    fig.add_scatter(x=abc["supplier"], y=100 * abc["cum_share"], yaxis="y2", mode="lines+markers",
+    fig.add_bar(x=abc["rank"], y=abc["spend_eur"], marker_color=colors, name="Spend",
+                customdata=abc["supplier"],
+                hovertemplate="#%{x} %{customdata}<br>EUR %{y:,.0f}<extra></extra>")
+    fig.add_scatter(x=abc["rank"], y=100 * abc["cum_share"], yaxis="y2", mode="lines+markers",
                     line=dict(color="#222222", width=1.5), marker=dict(size=4), name="Cumulative %",
-                    hovertemplate="%{x}<br>cumulative %{y:.1f}%<extra></extra>")
+                    customdata=abc["supplier"],
+                    hovertemplate="#%{x} %{customdata}<br>cumulative %{y:.1f}%<extra></extra>")
     fig.add_hline(y=80, yref="y2", line_dash="dot", line_color=GREY)
     fig.update_layout(
         yaxis=dict(title="Spend 2026 (EUR)"),
         yaxis2=dict(title="Cumulative share (%)", overlaying="y", side="right", range=[0, 102]),
-        xaxis=dict(tickangle=-60, tickfont=dict(size=10)),
+        xaxis=dict(title="Supplier rank by spend (hover or tap a bar for the name)", dtick=5),
     )
-    st.plotly_chart(_fig_layout(fig, 480), width="stretch")
+    st.plotly_chart(_fig_layout(fig, 420), width="stretch")
     n_b = int((abc["abc"] == "B").sum())
     n_c = int((abc["abc"] == "C").sum())
     st.caption(
-        f"Figure 1. Spend by supplier, sorted from highest to lowest, with the cumulative share (line). "
+        f"Figure 1. Spend by supplier, ranked from highest (1) to lowest ({n_sup}), with the cumulative share (line). "
         f"Dark red = class A ({n_a} suppliers, first 80% of spend), grey = class B ({n_b}), "
         f"light = class C ({n_c}). The dotted line marks 80%."
     )
@@ -233,6 +249,10 @@ def render() -> None:
     s = sc.merge(abc[["supplier_id", "abc"]], on="supplier_id")
     if top_only:
         s = s[s["abc"] == "A"]
+    s = s.dropna(subset=[metric])
+    if s.empty:
+        st.info("No supplier to show for this selection.")
+        return
     lower_is_better = metric in ("Defects (%)", "Price variance (%)")
     worst = s.loc[s[metric].idxmax()] if lower_is_better else s.loc[s[metric].idxmin()]
     s = s.sort_values(metric, ascending=True)
@@ -385,5 +405,14 @@ def render() -> None:
                  "Compare this ranking with the ranking by purchase price alone.")
             )
 
-    st.divider()
+    present(st, [
+        f"Open with the concentration: {n_a} of {n_sup} suppliers carry {100 * a_share:.0f}% of spend, "
+        "so negotiation time should go to them first.",
+        "Name one supplier per Kraljic quadrant that matters (largest Strategic, riskiest Bottleneck) and the "
+        "action you propose for each.",
+        "Use the scorecard to name the weakest supplier on the metric that hurts the business most, with its number.",
+        "Show with the TCO that price alone gives the wrong choice, and give the annual gap in euros.",
+        "Close with one decision for the purchasing manager and one limit of the data (for example, the risk "
+        "score is a judgement, not a measurement).",
+    ])
     st.caption("Fictional data for teaching. Company names are invented.")
