@@ -75,6 +75,80 @@ name = st.sidebar.radio("Choose a dataset", list(DATASETS), label_visibility="co
 cfg = DATASETS[name]
 df_all = cached(name)
 
+view = "Full analysis"
+if name == "Luxury skincare":
+    st.sidebar.markdown("### View")
+    view = st.sidebar.radio("View", ["Session 2 dashboard", "Full analysis"], label_visibility="collapsed",
+                            help="Session 2 dashboard follows the five rules of the course: one question, "
+                                 "two or three scorecards, one trend, one breakdown, one filter, a title that states what you see.")
+
+if view == "Session 2 dashboard":
+    # 1. The one question it answers -------------------------------------
+    st.markdown(f"<p style='color:{ACCENT};margin-bottom:0;font-size:0.9rem'>Luxury skincare, fictional data. "
+                f"Session 2 dashboard</p>", unsafe_allow_html=True)
+    question = st.text_input(
+        "The one question this dashboard answers (type your group's sharpened question)",
+        "Where should the retail director add serum and gift-set stock before the next peak, "
+        "so that no city loses sales to empty shelves?")
+
+    # 3. One filter (placed on the page, not hidden in a sidebar) ---------
+    product = st.selectbox("Filter: product", ["All products"] + sorted(df_all["category"].unique()))
+    d = df_all if product == "All products" else df_all[df_all["category"] == product]
+
+    by_city = d.groupby("city").agg(revenue=("revenue_eur", "sum"), stockout=("stockout_days", "sum"))
+    top_city = by_city["revenue"].idxmax()
+    share = by_city.loc[top_city, "revenue"] / by_city["revenue"].sum()
+    worst = by_city["stockout"].idxmax()
+    w_all = d.groupby("week")["revenue_eur"].sum().sort_index()
+    half = len(w_all) // 2
+    growth = w_all.iloc[half:].mean() / w_all.iloc[:half].mean() - 1
+
+    # 4. A title that states what you see ------------------------------
+    st.title(f"{top_city} brings {share:.0%} of {product.lower() if product != 'All products' else 'all'} revenue; "
+             f"{worst} has the most empty-shelf days ({int(by_city.loc[worst, 'stockout'])}).")
+    st.caption(f"Question: {question}")
+
+    # 2. Two or three scorecards from the top of the tree ---------------
+    h1 = d[d["week"] < w_all.index[half]]
+    h2 = d[d["week"] >= w_all.index[half]]
+    c1, c2, c3 = st.columns(3)
+    c1.metric("Revenue (EUR)", f"{d['revenue_eur'].sum():,.0f}",
+              f"{h2['revenue_eur'].sum() / max(h1['revenue_eur'].sum(), 1) - 1:+.0%} second half vs first")
+    c2.metric("Orders", f"{d['orders'].sum():,.0f}",
+              f"{h2['orders'].sum() / max(h1['orders'].sum(), 1) - 1:+.0%} second half vs first")
+    c3.metric("Stockout days", f"{int(d['stockout_days'].sum())}",
+              f"{int(h2['stockout_days'].sum()) - int(h1['stockout_days'].sum()):+d} second half vs first",
+              delta_color="inverse")
+
+    left, right = st.columns([3, 2])
+    # One trend, with a dotted prediction ----------------------------------
+    with left:
+        st.subheader("Trend: weekly revenue")
+        fc = forecast(w_all, horizon=8)
+        st.plotly_chart(forecast_figure(w_all, fc, "Revenue (EUR)"), width="stretch")
+        caption(1, f"Weekly revenue, {product.lower()}. Dotted line: 8-week prediction (linear trend), "
+                   f"shaded band 95 %. Revenue is {growth:+.0%} higher in the second half of the year.")
+    # One breakdown ---------------------------------------------------------
+    with right:
+        st.subheader("Breakdown: revenue by city")
+        b = by_city.sort_values("revenue")
+        figb = go.Figure(go.Bar(x=b["revenue"], y=b.index, orientation="h",
+                                marker_color=[ACCENT if c == top_city else "#b9b9b9" for c in b.index],
+                                text=[f"{v / 1e3:,.0f} k" for v in b["revenue"]], textposition="outside"))
+        figb.update_xaxes(visible=False)
+        st.plotly_chart(style(figb, height=330), width="stretch")
+        caption(2, f"Revenue by city, sorted. {top_city} highlighted. Stockout days by city: "
+                   + ", ".join(f"{c} {int(v)}" for c, v in by_city['stockout'].sort_values(ascending=False).items()) + ".")
+
+    # 5. One of you shares the screen, all of you decide ----------------
+    st.divider()
+    st.markdown("**Before you present.** One of you shares the screen; all of you decide. "
+                "Check the five rules: (1) the question is at the top, (2) two or three scorecards from the top of your tree, "
+                "(3) one trend, one breakdown, one filter, (4) the title states what you see, "
+                "(5) you can say in one sentence what the director should do.")
+    st.caption("All data is fictional, generated for teaching.")
+    st.stop()
+
 st.sidebar.markdown("### Filters")
 selections = {}
 for col in cfg["filters"]:
