@@ -58,8 +58,13 @@ def forecast_figure(history: pd.Series, fc: pd.DataFrame, label: str):
     ))
     fig.add_trace(go.Scatter(x=history.index, y=history.values, mode="lines",
                              line=dict(color="#1a1a1a", width=2), name="History"))
-    fig.add_trace(go.Scatter(x=fc["week"], y=fc["forecast"], mode="lines+markers",
-                             line=dict(color=ACCENT, width=2, dash="dash"), name="Forecast"))
+    # Dotted prediction line, joined to the last real week so the eye reads one continuous story.
+    fx = [history.index[-1]] + list(fc["week"])
+    fy = [history.values[-1]] + list(fc["forecast"])
+    fig.add_trace(go.Scatter(x=fx, y=fy, mode="lines+markers",
+                             line=dict(color=ACCENT, width=3, dash="dot"),
+                             marker=dict(size=6, color=ACCENT), name="Prediction"))
+    fig.add_vline(x=history.index[-1], line=dict(color="#888888", width=1, dash="dot"))
     fig.update_yaxes(title=label)
     return style(fig)
 
@@ -108,8 +113,19 @@ st.divider()
 st.subheader("Weekly trend")
 w = weekly(df, metric, split=split)
 fig1 = px.line(w, x="week", y=metric, color=split, labels={metric: metric_label, "week": ""})
+# Dotted 8-week prediction for each line, in the same colour as its history.
+colours = {tr.name: tr.line.color for tr in fig1.data}
+for key, part in w.groupby(split):
+    hist_s = part.set_index("week")[metric].sort_index()
+    if len(hist_s) >= 4:
+        f = forecast(hist_s, horizon=8)
+        fig1.add_trace(go.Scatter(
+            x=[hist_s.index[-1]] + list(f["week"]), y=[hist_s.values[-1]] + list(f["forecast"]),
+            mode="lines", line=dict(color=colours.get(str(key)), width=2, dash="dot"),
+            name=f"{key} (prediction)", showlegend=False))
 st.plotly_chart(style(fig1), width="stretch")
-caption(1, f"Weekly {metric_label.lower()} by {split}. Source: fictional {name.lower()} dataset.")
+caption(1, f"Weekly {metric_label.lower()} by {split}; dotted lines are an 8-week prediction (linear trend). "
+           f"Source: fictional {name.lower()} dataset.")
 
 # Figures 2 and 3 ----------------------------------------------------------
 left, right = st.columns(2)
